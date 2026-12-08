@@ -1,100 +1,16 @@
-import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
-import path from 'node:path';
-import dotenv from 'dotenv';
-import { query } from '../db/connection.js';
-import { generateEmbedding } from '../services/embeddingService.js';
+import { prepareKnowledgeIngestion } from './knowledgeCorpus.js';
 
-dotenv.config();
-
-const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const dataDir = path.join(__dirname, '..', 'data');
-
-async function loadJsonFile(filename) {
-  try {
-    const raw = await readFile(path.join(dataDir, filename), 'utf8');
-    return JSON.parse(raw);
-  } catch (err) {
-    console.warn(`[Ingestion] Could not load ${filename}: ${err.message}`);
-    return [];
-  }
-}
-
-function formatChunkText(entry, source) {
-  if (source === 'backendKnowledgeBase' || source === 'debuggingKnowledgeBase') {
-    const title = entry.title || entry.id;
-    const category = entry.category || 'general-debugging';
-    const symptoms = Array.isArray(entry.symptoms) ? entry.symptoms.join('; ') : entry.symptoms || '';
-    const causes = Array.isArray(entry.commonCauses) ? entry.commonCauses.join('; ') : entry.commonCauses || '';
-    const steps = Array.isArray(entry.investigationSteps) ? entry.investigationSteps.join(' -> ') : entry.investigationSteps || '';
-    const evidence = entry.typicalEvidence || '';
-    const fix = entry.typicalFix || '';
-    const hints = Array.isArray(entry.codeSearchHints) ? entry.codeSearchHints.join(', ') : entry.codeSearchHints || '';
-
-    return `Diagnostic Topic: ${title}\nCategory: ${category}\nSymptoms: ${symptoms}\nCommon Causes: ${causes}\nInvestigation Steps: ${steps}\nTypical Evidence: ${evidence}\nTypical Fix: ${fix}\nCode Search Hints: ${hints}`;
-  }
-
-  // General project knowledge
-  const topic = entry.topic || entry.id;
-  const content = entry.content || '';
-  const category = entry.category || 'BRAG Project';
-  const keywords = Array.isArray(entry.keywords) ? entry.keywords.join(', ') : '';
-
-  return `Topic: ${topic}\nCategory: ${category}\nContent: ${content}\nKeywords: ${keywords}`;
-}
-
-export async function runIngestion() {
+export async function runIngestion({ dataDir, loadServices = async () => ({
+  ...(await import('../db/connection.js')),
+  ...(await import('../services/embeddingService.js'))
+}) } = {}) {
   console.log('============================================================');
   console.log('BRAG RAG 2.0: BATCH KNOWLEDGE BASE INGESTION PIPELINE');
   console.log('============================================================\n');
 
-  // 1. Load Knowledge Files
-  const [backendEntries, debuggingEntries, projectEntries] = await Promise.all([
-    loadJsonFile('backendKnowledgeBase.json'),
-    loadJsonFile('debuggingKnowledgeBase.json'),
-    loadJsonFile('knowledgeBase.json')
-  ]);
-
-  console.log(`[Ingestion] Loaded ${backendEntries.length} backend knowledge entries.`);
-  console.log(`[Ingestion] Loaded ${debuggingEntries.length} debugging knowledge entries.`);
-  console.log(`[Ingestion] Loaded ${projectEntries.length} project metadata entries.`);
-
-  const allItems = [];
-
-  for (const entry of backendEntries) {
-    allItems.push({
-      id: entry.id,
-      category: entry.category || 'backend-fundamentals',
-      source: 'backendKnowledgeBase.json',
-      text: formatChunkText(entry, 'backendKnowledgeBase'),
-      metadata: entry
-    });
-  }
-
-  for (const entry of debuggingEntries) {
-    // Avoid duplicate IDs if already present
-    if (!allItems.some(item => item.id === entry.id)) {
-      allItems.push({
-        id: entry.id,
-        category: entry.category || 'debugging-guide',
-        source: 'debuggingKnowledgeBase.json',
-        text: formatChunkText(entry, 'debuggingKnowledgeBase'),
-        metadata: entry
-      });
-    }
-  }
-
-  for (const entry of projectEntries) {
-    if (!allItems.some(item => item.id === entry.id)) {
-      allItems.push({
-        id: entry.id,
-        category: entry.category || 'brag-project',
-        source: 'knowledgeBase.json',
-        text: formatChunkText(entry, 'knowledgeBase'),
-        metadata: entry
-      });
-    }
-  }
+  const allItems = await prepareKnowledgeIngestion(dataDir);
+  const { query, generateEmbedding } = await loadServices();
 
   console.log(`\n[Ingestion] Total normalized chunks to ingest: ${allItems.length}`);
   console.log('[Ingestion] Generating 768-d vector embeddings and upserting into Neon PostgreSQL...');
