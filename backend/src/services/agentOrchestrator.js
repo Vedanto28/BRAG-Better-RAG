@@ -1,4 +1,5 @@
 import { retrieveContext } from './rag.js';
+import { assembleRetrievedContext, attachRetrievedContext, isDiagnosticChunk } from './retrievalContract.js';
 import { generateResponse } from '../providers/providerInterface.js';
 import mcpRegistry from './mcpRegistry.js';
 import { AI_CONFIG } from '../utils/config.js';
@@ -269,32 +270,19 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
   console.log(`[Orchestrator] Retrieving static RAG context for query: "${trimmedMessage}"`);
   const context = await retrieveContext(trimmedMessage);
   
-  const generalMatches = context;
-  const debuggingMatches = context.debuggingMatches || [];
-  const contextFound = generalMatches.length > 0 || debuggingMatches.length > 0;
-
-  let contextText = '';
-  if (generalMatches.length > 0) {
-    contextText += `General BRAG Knowledge:\n` + generalMatches.map((entry) => `${entry.topic}: ${entry.content}`).join('\n');
-  }
-  if (debuggingMatches.length > 0) {
-    if (contextText) contextText += '\n\n';
-    contextText += `General Debugging Hypotheses & Search Hints (guidance only, not confirmed for this repo):\n` +
-      debuggingMatches.map((entry) => {
-        return `ID: ${entry.id}\n` +
-               `Category: ${entry.category}\n` +
-               `Symptoms: ${entry.symptoms.join(', ')}\n` +
-               `Common Causes: ${entry.commonCauses.join(', ')}\n` +
-               `Investigation Steps: ${entry.investigationSteps.join(', ')}\n` +
-               `Code Search Hints: ${entry.codeSearchHints.join(', ')}`;
-      }).join('\n\n');
-  }
-
-  if (contextFound && contextText.length > AI_CONFIG.MAX_CONTEXT_CHARS) {
-    console.warn(`[Orchestrator] Context length (${contextText.length}) exceeded limit. Truncating to ${AI_CONFIG.MAX_CONTEXT_CHARS}`);
-    contextText = contextText.slice(0, AI_CONFIG.MAX_CONTEXT_CHARS) + '\n... [truncated due to size limits]';
-  }
-
+  const generalMatches = context.chunks.filter(chunk => !isDiagnosticChunk(chunk)).map(chunk => ({
+    id: chunk.id, topic: chunk.metadata.topic || chunk.id,
+    content: chunk.metadata.content || chunk.chunk_text
+  }));
+  const debuggingMatches = context.chunks.filter(isDiagnosticChunk).map(chunk => ({
+    id: chunk.id, category: chunk.category,
+    symptoms: Array.isArray(chunk.metadata.symptoms) ? chunk.metadata.symptoms : [],
+    commonCauses: Array.isArray(chunk.metadata.commonCauses) ? chunk.metadata.commonCauses : [],
+    investigationSteps: Array.isArray(chunk.metadata.investigationSteps) ? chunk.metadata.investigationSteps : [],
+    codeSearchHints: Array.isArray(chunk.metadata.codeSearchHints) ? chunk.metadata.codeSearchHints : []
+  }));
+  const contextText = assembleRetrievedContext(context, AI_CONFIG.MAX_CONTEXT_CHARS);
+  const contextFound = Boolean(contextText);
   // Prioritize explicitly passed conversation history (from PostgreSQL persisted messages),
   // otherwise fallback to globalHistory if running standalone/test without DB.
   const historyToUse = Array.isArray(conversationHistory)
@@ -322,9 +310,7 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
 
   const baseSystemInstruction = buildMechamaruSystemInstruction(activeComplexity);
 
-  let fullSystemPrompt = contextFound
-    ? `${baseSystemInstruction}\n\nRetrieved Context:\n${contextText}`
-    : baseSystemInstruction;
+  let fullSystemPrompt = attachRetrievedContext(baseSystemInstruction, context, AI_CONFIG.MAX_CONTEXT_CHARS);
 
   if (needsTool && plan.suggestedPriority && plan.suggestedPriority.length > 0) {
       const advisoryGuidance = `\n\n=== EXECUTION GUIDANCE (ADVISORY ONLY) ===\nPriority Order Hint: ${plan.suggestedPriority.join(" -> ")}\nBudget Guidance: ${plan.suggestedBudgetGuidance}\n\nNote: You retain full authority to select whichever tools are necessary. This is merely a suggestion based on the initial query shape. The 6-call limit still applies.`;
@@ -622,6 +608,14 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
     provider: responseProvider || "unknown",
     usage: cumulativeUsage,
     contextFound,
+    retrieval: {
+      method: context.retrievalMethod,
+      status: context.status,
+      fallbackReason: context.fallbackReason,
+      vectorMatchesCount: context.vectorMatchesCount,
+      keywordMatchesCount: context.keywordMatchesCount,
+      chunkIds: context.chunks.map(chunk => chunk.id)
+    },
     toolUsed,
     mode,
     complexity: activeComplexity.level,
