@@ -1,9 +1,9 @@
-import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { AI_CONFIG } from '../utils/config.js';
 import { formatKnowledgeEntry, normalizeChunk } from './retrievalContract.js';
 import { buildRetrievalResult } from './retrievalEngine.js';
+import { loadKnowledgeCorpus } from '../rag/knowledgeCorpus.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const dataDir = path.join(__dirname, '..', 'data');
@@ -19,16 +19,11 @@ let cachedData = null;
 async function loadAllKnowledge() {
   if (cachedData) return cachedData;
 
-  const [backendRaw, debuggingRaw, projectRaw] = await Promise.all([
-    readFile(path.join(dataDir, 'backendKnowledgeBase.json'), 'utf8').catch(() => '[]'),
-    readFile(path.join(dataDir, 'debuggingKnowledgeBase.json'), 'utf8').catch(() => '[]'),
-    readFile(path.join(dataDir, 'knowledgeBase.json'), 'utf8').catch(() => '[]')
-  ]);
-
+  const { sources } = await loadKnowledgeCorpus(dataDir);
   cachedData = {
-    backend: JSON.parse(backendRaw),
-    debugging: JSON.parse(debuggingRaw),
-    project: JSON.parse(projectRaw)
+    backend: sources['backendKnowledgeBase.json'],
+    debugging: sources['debuggingKnowledgeBase.json'],
+    project: sources['knowledgeBase.json']
   };
   return cachedData;
 }
