@@ -13,6 +13,8 @@
     "test:chunking": "node --test test/testStructureAwareChunking.js",
     "test:metadata": "node --test test/testChunkMetadata.js",
     "test:offline": "node test/runOfflineTests.js",
+    "test:retrieval": "node --import ./test/offlineGuard.js --test test/testRetrievalCorpus.js test/testLexicalRetrieval.js test/testExperimentalHybrid.js test/testExperimentalOrchestrator.js test/testRetrievalEvaluation.js",
+    "eval:retrieval": "node --import ./test/offlineGuard.js src/rag/evaluateExperimentalRetrieval.js --write",
     "preview:metadata": "node src/rag/metadataCorpus.js",
     "measure:metadata": "node src/rag/measureMetadata.js",
     "preview:chunks": "node src/rag/previewChunks.js",
