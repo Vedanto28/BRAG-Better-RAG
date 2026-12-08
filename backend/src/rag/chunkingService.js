@@ -108,7 +108,8 @@ export function chunkStatistics(chunks) {
 export function createChunkManifest(chunks) {
   return chunks.map(chunk => ({ id: chunk.id, parentRecordId: chunk.metadata.parentRecordId,
     source: chunk.source, sectionType: chunk.metadata.sectionType, chunkIndex: chunk.metadata.chunkIndex,
-    chunkCount: chunk.metadata.chunkCount, contentHash: chunk.metadata.contentHash, length: chunk.chunk_text.length }))
+    chunkCount: chunk.metadata.chunkCount, contentHash: chunk.metadata.contentHash,
+    ...(chunk.metadata.metadataHash ? { metadataHash: chunk.metadata.metadataHash } : {}), length: chunk.chunk_text.length }))
     .sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
 }
 
@@ -117,5 +118,8 @@ export function compareChunkManifests(previous, next) {
   const current = new Map(next.map(entry => [entry.id, entry]));
   return { added: [...current.keys()].filter(id => !old.has(id)).sort(),
     removed: [...old.keys()].filter(id => !current.has(id)).sort(),
-    changed: [...current.keys()].filter(id => old.has(id) && old.get(id).contentHash !== current.get(id).contentHash).sort() };
+    changed: [...current.keys()].filter(id => old.has(id) && old.get(id).contentHash !== current.get(id).contentHash).sort(),
+    contentChanged: [...current.keys()].filter(id => old.has(id) && old.get(id).contentHash !== current.get(id).contentHash).sort(),
+    metadataOnlyChanged: [...current.keys()].filter(id => old.has(id) && old.get(id).contentHash === current.get(id).contentHash && old.get(id).metadataHash !== current.get(id).metadataHash).sort(),
+    unchanged: [...current.keys()].filter(id => old.has(id) && old.get(id).contentHash === current.get(id).contentHash && old.get(id).metadataHash === current.get(id).metadataHash).sort() };
 }

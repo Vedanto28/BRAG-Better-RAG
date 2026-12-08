@@ -21,6 +21,11 @@ export function normalizeChunk(match) {
 }
 
 export function isDiagnosticChunk(chunk) {
+  if (['diagnostic', 'general'].includes(chunk.metadata.recordType) &&
+      (chunk.metadata.recordType === 'diagnostic') === Array.isArray(chunk.metadata.symptoms) &&
+      !(chunk.metadata.recordType === 'general' && Array.isArray(chunk.metadata.investigationSteps))) {
+    return chunk.metadata.recordType === 'diagnostic';
+  }
   return Boolean(chunk.metadata.symptoms || chunk.metadata.investigationSteps ||
     /database|auth|node|async|network|docker|websocket|cors|middleware|debugging/.test(chunk.category));
 }

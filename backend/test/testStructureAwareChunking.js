@@ -118,8 +118,7 @@ test('canonical normalization, classification and prompt assembly accept experim
   for (const child of chunks) {
     assert.deepEqual(normalizeChunk(child), child);
     const original = records.find(r => r.id === child.metadata.parentRecordId);
-    const legacyClassification = isDiagnosticChunk(normalizeChunk(original));
-    assert.equal(isDiagnosticChunk(child), legacyClassification);
+    assert.equal(isDiagnosticChunk(child), Array.isArray(original.symptoms));
   }
   const result = buildRetrievalResult({ keywordMatches: [chunks[0]], limit: 1 });
   const prompt = attachRetrievedContext('Base', result);
