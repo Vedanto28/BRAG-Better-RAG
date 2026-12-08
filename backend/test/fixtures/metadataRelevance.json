@@ -1,0 +1,441 @@
+[
+  {
+    "id": "meta-01",
+    "query": "SQLSTATE 40P01",
+    "kind": "exact-error",
+    "relevantParentIds": [
+      "pg-002"
+    ],
+    "rationale": "The record explicitly diagnoses PostgreSQL deadlocks with SQLSTATE 40P01.",
+    "parentLabelStatus": "reviewed-target",
+    "sectionLabels": [],
+    "sectionLabelStatus": "not-labelled"
+  },
+  {
+    "id": "meta-02",
+    "query": "PayloadTooLargeError",
+    "kind": "exact-error",
+    "relevantParentIds": [
+      "rest-001",
+      "mid-004"
+    ],
+    "rationale": "Both describe parser size rejection; rest-001 names the exact error.",
+    "parentLabelStatus": "reviewed-target",
+    "sectionLabels": [],
+    "sectionLabelStatus": "not-labelled"
+  },
+  {
+    "id": "meta-03",
+    "query": "What are embeddings?",
+    "kind": "conceptual",
+    "relevantParentIds": [
+      "embeddings-001"
+    ],
+    "rationale": "The general embedding definition answers the concept; BRAG configuration is not required.",
+    "parentLabelStatus": "reviewed-target",
+    "sectionLabels": [],
+    "sectionLabelStatus": "not-labelled"
+  },
+  {
+    "id": "meta-04",
+    "query": "Redis cache stampede",
+    "kind": "diagnostic",
+    "relevantParentIds": [
+      "redis-002"
+    ],
+    "rationale": "Synchronized cache expiry and concurrent misses are the targeted failure pattern.",
+    "parentLabelStatus": "reviewed-target",
+    "sectionLabels": [],
+    "sectionLabelStatus": "not-labelled"
+  },
+  {
+    "id": "meta-05",
+    "query": "React stale response cleanup",
+    "kind": "diagnostic",
+    "relevantParentIds": [
+      "frontend:effect-race"
+    ],
+    "rationale": "The Effect race record covers obsolete requests overwriting state and cleanup.",
+    "parentLabelStatus": "reviewed-target",
+    "sectionLabels": [],
+    "sectionLabelStatus": "not-labelled"
+  },
+  {
+    "id": "meta-06",
+    "query": "timeout",
+    "kind": "ambiguous",
+    "relevantParentIds": [
+      "pg-001",
+      "db-002",
+      "net-001",
+      "mongo-001",
+      "ws-001",
+      "redis-001"
+    ],
+    "rationale": "Multiple network, pool, replication and heartbeat timeouts are plausible; no single root cause follows from this query.",
+    "parentLabelStatus": "incomplete-ambiguous",
+    "sectionLabels": [],
+    "sectionLabelStatus": "not-labelled"
+  },
+  {
+    "id": "meta-07",
+    "query": "BRAG investigation persistence",
+    "kind": "project",
+    "relevantParentIds": [
+      "project:persistence",
+      "brag-arch-001"
+    ],
+    "rationale": "Both explain the implemented PostgreSQL investigation persistence path.",
+    "parentLabelStatus": "reviewed-target",
+    "sectionLabels": [],
+    "sectionLabelStatus": "not-labelled"
+  },
+  {
+    "id": "meta-08",
+    "query": "EADDRINUSE",
+    "kind": "exact-error",
+    "relevantParentIds": [
+      "node-003"
+    ],
+    "rationale": "This diagnostic describes listener port conflicts.",
+    "parentLabelStatus": "reviewed-target",
+    "sectionLabels": [],
+    "sectionLabelStatus": "not-labelled"
+  },
+  {
+    "id": "meta-09",
+    "query": "banana telescope sonnet",
+    "kind": "irrelevant",
+    "relevantParentIds": [],
+    "rationale": "No governed record addresses this combination.",
+    "parentLabelStatus": "reviewed-no-relevant",
+    "sectionLabels": [],
+    "sectionLabelStatus": "not-labelled"
+  },
+  {
+    "id": "meta-10",
+    "query": "What is the weather in Oslo?",
+    "kind": "irrelevant",
+    "relevantParentIds": [],
+    "rationale": "The software investigation corpus contains no weather data.",
+    "parentLabelStatus": "reviewed-no-relevant",
+    "sectionLabels": [],
+    "sectionLabelStatus": "not-labelled"
+  },
+  {
+    "id": "meta-11",
+    "query": "Which symptoms suggest PostgreSQL pool exhaustion?",
+    "kind": "diagnostic",
+    "relevantParentIds": [
+      "pg-001"
+    ],
+    "rationale": "Pool acquisition timeouts and occupied connections are covered by the symptoms and causes group.",
+    "parentLabelStatus": "reviewed-target",
+    "sectionLabels": [
+      {
+        "parentRecordId": "pg-001",
+        "sectionType": "symptoms-causes",
+        "rationale": "Pool acquisition timeouts and occupied connections are covered by the symptoms and causes group."
+      }
+    ],
+    "sectionLabelStatus": "reviewed-logical-section"
+  },
+  {
+    "id": "meta-12",
+    "query": "How should I inspect pg_stat_activity for pool exhaustion?",
+    "kind": "investigation",
+    "relevantParentIds": [
+      "pg-001"
+    ],
+    "rationale": "The ordered investigation steps explicitly inspect pg_stat_activity and leaked clients.",
+    "parentLabelStatus": "reviewed-target",
+    "sectionLabels": [
+      {
+        "parentRecordId": "pg-001",
+        "sectionType": "investigation-evidence",
+        "rationale": "The ordered investigation steps explicitly inspect pg_stat_activity and leaked clients."
+      }
+    ],
+    "sectionLabelStatus": "reviewed-logical-section"
+  },
+  {
+    "id": "meta-13",
+    "query": "How do I release pool clients reliably?",
+    "kind": "remediation",
+    "relevantParentIds": [
+      "pg-001"
+    ],
+    "rationale": "The fix/search group recommends try/finally release and pool.query for single statements.",
+    "parentLabelStatus": "reviewed-target",
+    "sectionLabels": [
+      {
+        "parentRecordId": "pg-001",
+        "sectionType": "fix-search",
+        "rationale": "The fix/search group recommends try/finally release and pool.query for single statements."
+      }
+    ],
+    "sectionLabelStatus": "reviewed-logical-section"
+  },
+  {
+    "id": "meta-14",
+    "query": "What causes invalid JWT signature errors?",
+    "kind": "exact-error",
+    "relevantParentIds": [
+      "auth-005"
+    ],
+    "rationale": "The causes group lists key mismatch, algorithm mismatch and encoding corruption.",
+    "parentLabelStatus": "reviewed-target",
+    "sectionLabels": [
+      {
+        "parentRecordId": "auth-005",
+        "sectionType": "symptoms-causes",
+        "rationale": "The causes group lists key mismatch, algorithm mismatch and encoding corruption."
+      }
+    ],
+    "sectionLabelStatus": "reviewed-logical-section"
+  },
+  {
+    "id": "meta-15",
+    "query": "How can I inspect a JWT signature failure without uploading the token?",
+    "kind": "investigation",
+    "relevantParentIds": [
+      "auth-005"
+    ],
+    "rationale": "The investigation group recommends local decoding and checking the trusted verification configuration.",
+    "parentLabelStatus": "reviewed-target",
+    "sectionLabels": [
+      {
+        "parentRecordId": "auth-005",
+        "sectionType": "investigation-evidence",
+        "rationale": "The investigation group recommends local decoding and checking the trusted verification configuration."
+      }
+    ],
+    "sectionLabelStatus": "reviewed-logical-section"
+  },
+  {
+    "id": "meta-16",
+    "query": "Should I select the JWT verification algorithm from the untrusted header?",
+    "kind": "remediation",
+    "relevantParentIds": [
+      "auth-005"
+    ],
+    "rationale": "The fix group explicitly warns against selecting algorithms solely from an untrusted header.",
+    "parentLabelStatus": "reviewed-target",
+    "sectionLabels": [
+      {
+        "parentRecordId": "auth-005",
+        "sectionType": "fix-search",
+        "rationale": "The fix group explicitly warns against selecting algorithms solely from an untrusted header."
+      }
+    ],
+    "sectionLabelStatus": "reviewed-logical-section"
+  },
+  {
+    "id": "meta-17",
+    "query": "What lock evidence supports a deadlock diagnosis?",
+    "kind": "investigation",
+    "relevantParentIds": [
+      "pg-002"
+    ],
+    "rationale": "The investigation/evidence group requests lock-wait details and competing queries.",
+    "parentLabelStatus": "reviewed-target",
+    "sectionLabels": [
+      {
+        "parentRecordId": "pg-002",
+        "sectionType": "investigation-evidence",
+        "rationale": "The investigation/evidence group requests lock-wait details and competing queries."
+      }
+    ],
+    "sectionLabelStatus": "reviewed-logical-section"
+  },
+  {
+    "id": "meta-18",
+    "query": "How should I retry PostgreSQL 40P01 transactions?",
+    "kind": "remediation",
+    "relevantParentIds": [
+      "pg-002"
+    ],
+    "rationale": "The fix group requires retrying the complete aborted transaction with a bounded policy.",
+    "parentLabelStatus": "reviewed-target",
+    "sectionLabels": [
+      {
+        "parentRecordId": "pg-002",
+        "sectionType": "fix-search",
+        "rationale": "The fix group requires retrying the complete aborted transaction with a bounded policy."
+      }
+    ],
+    "sectionLabelStatus": "reviewed-logical-section"
+  },
+  {
+    "id": "meta-19",
+    "query": "How can I measure Node event-loop blocking?",
+    "kind": "investigation",
+    "relevantParentIds": [
+      "node-001"
+    ],
+    "rationale": "The investigation group cites perf_hooks and CPU profiles.",
+    "parentLabelStatus": "reviewed-target",
+    "sectionLabels": [
+      {
+        "parentRecordId": "node-001",
+        "sectionType": "investigation-evidence",
+        "rationale": "The investigation group cites perf_hooks and CPU profiles."
+      }
+    ],
+    "sectionLabelStatus": "reviewed-logical-section"
+  },
+  {
+    "id": "meta-20",
+    "query": "How do I move CPU-bound work off the event loop?",
+    "kind": "remediation",
+    "relevantParentIds": [
+      "node-001"
+    ],
+    "rationale": "The fix group discusses worker_threads, streaming and regex optimization.",
+    "parentLabelStatus": "reviewed-target",
+    "sectionLabels": [
+      {
+        "parentRecordId": "node-001",
+        "sectionType": "fix-search",
+        "rationale": "The fix group discusses worker_threads, streaming and regex optimization."
+      }
+    ],
+    "sectionLabelStatus": "reviewed-logical-section"
+  },
+  {
+    "id": "meta-21",
+    "query": "What evidence distinguishes a cache stampede from a Redis connection failure?",
+    "kind": "investigation",
+    "relevantParentIds": [
+      "redis-002",
+      "redis-001"
+    ],
+    "rationale": "Stampede evidence is simultaneous database reads around expiry; connection failures are a separate parent.",
+    "parentLabelStatus": "reviewed-target",
+    "sectionLabels": [
+      {
+        "parentRecordId": "redis-002",
+        "sectionType": "investigation-evidence",
+        "rationale": "Stampede evidence is simultaneous database reads around expiry; connection failures are a separate parent."
+      }
+    ],
+    "sectionLabelStatus": "reviewed-logical-section"
+  },
+  {
+    "id": "meta-22",
+    "query": "How does TTL jitter help prevent stampedes?",
+    "kind": "remediation",
+    "relevantParentIds": [
+      "redis-002"
+    ],
+    "rationale": "The fix group distinguishes spread expirations and coalesced loads from generic locking.",
+    "parentLabelStatus": "reviewed-target",
+    "sectionLabels": [
+      {
+        "parentRecordId": "redis-002",
+        "sectionType": "fix-search",
+        "rationale": "The fix group distinguishes spread expirations and coalesced loads from generic locking."
+      }
+    ],
+    "sectionLabelStatus": "reviewed-logical-section"
+  },
+  {
+    "id": "meta-23",
+    "query": "Does Express 5 forward rejected handler promises automatically?",
+    "kind": "version-sensitive",
+    "relevantParentIds": [
+      "async-004"
+    ],
+    "rationale": "The record explicitly distinguishes Express 4, Express 5 and detached callbacks.",
+    "parentLabelStatus": "reviewed-target",
+    "sectionLabels": [],
+    "sectionLabelStatus": "not-labelled"
+  },
+  {
+    "id": "meta-24",
+    "query": "Is container exit 137 sufficient proof of OOM?",
+    "kind": "diagnostic",
+    "relevantParentIds": [
+      "docker-001"
+    ],
+    "rationale": "This record requires OOMKilled state or host memory-kill evidence beyond SIGKILL exit status.",
+    "parentLabelStatus": "reviewed-target",
+    "sectionLabels": [],
+    "sectionLabelStatus": "not-labelled"
+  },
+  {
+    "id": "meta-25",
+    "query": "Why does localhost inside a Docker container not reach my host database?",
+    "kind": "technology",
+    "relevantParentIds": [
+      "docker-002"
+    ],
+    "rationale": "The Docker network diagnostic separates container loopback from host and service addresses.",
+    "parentLabelStatus": "reviewed-target",
+    "sectionLabels": [],
+    "sectionLabelStatus": "not-labelled"
+  },
+  {
+    "id": "meta-26",
+    "query": "Can I disable TLS certificate verification to fix PostgreSQL SNI errors?",
+    "kind": "diagnostic",
+    "relevantParentIds": [
+      "pg-003"
+    ],
+    "rationale": "The diagnostic calls for trusted CA/hostname repair and keeps certificate verification enabled.",
+    "parentLabelStatus": "reviewed-target",
+    "sectionLabels": [],
+    "sectionLabelStatus": "not-labelled"
+  },
+  {
+    "id": "meta-27",
+    "query": "Why does a database client run before dotenv initialization?",
+    "kind": "version-sensitive",
+    "relevantParentIds": [
+      "env-003",
+      "db-004"
+    ],
+    "rationale": "Environment initialization order and connection readiness provide complementary hypotheses.",
+    "parentLabelStatus": "reviewed-target",
+    "sectionLabels": [],
+    "sectionLabelStatus": "not-labelled"
+  },
+  {
+    "id": "meta-28",
+    "query": "Explain credentialed CORS wildcard origin restrictions.",
+    "kind": "conceptual",
+    "relevantParentIds": [
+      "cors-004",
+      "general:cors-001"
+    ],
+    "rationale": "General CORS context and the credential-specific failure jointly cover this restriction.",
+    "parentLabelStatus": "reviewed-target",
+    "sectionLabels": [],
+    "sectionLabelStatus": "not-labelled"
+  },
+  {
+    "id": "meta-29",
+    "query": "Why is login failing?",
+    "kind": "ambiguous",
+    "relevantParentIds": [
+      "auth-002",
+      "auth-003",
+      "auth-004",
+      "auth-005"
+    ],
+    "rationale": "Insufficient symptom detail: several token and authorization failures are possible and labels are incomplete.",
+    "parentLabelStatus": "incomplete-ambiguous",
+    "sectionLabels": [],
+    "sectionLabelStatus": "not-labelled"
+  },
+  {
+    "id": "meta-30",
+    "query": "Who won yesterday's football match?",
+    "kind": "irrelevant",
+    "relevantParentIds": [],
+    "rationale": "The curated software investigation corpus contains no current sports results.",
+    "parentLabelStatus": "reviewed-no-relevant",
+    "sectionLabels": [],
+    "sectionLabelStatus": "not-labelled"
+  }
+]

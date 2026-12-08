@@ -1,0 +1,153 @@
+{
+  "environment": {
+    "node": "v24.4.1",
+    "platform": "win32",
+    "arch": "x64",
+    "osRelease": "10.0.26300",
+    "cpu": "11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz"
+  },
+  "corpusIdentity": "c8d9a5732dcf8ddf0d3fb8dae9dd0461cdac15343de1b2e40a3683a29802d1cf",
+  "options": {
+    "targetChars": 1200,
+    "maxChars": 2000
+  },
+  "before": {
+    "parents": 88,
+    "chunks": 120,
+    "textCharacters": 63754,
+    "textBytes": 63754,
+    "serializedMetadataBytes": 195923,
+    "searchableProjectionBytes": 0,
+    "manifestBytes": 30958
+  },
+  "after": {
+    "parents": 88,
+    "chunks": 120,
+    "textCharacters": 63754,
+    "textBytes": 63754,
+    "serializedMetadataBytes": 376125,
+    "searchableProjectionBytes": 150589,
+    "manifestBytes": 40798
+  },
+  "timings": {
+    "phase3aPreparation": {
+      "unit": "milliseconds per operation",
+      "iterationsPerSample": 1,
+      "samples": [
+        236.63249999999994,
+        231.38750000000005,
+        178.50279999999998,
+        195.8252,
+        152.6923999999999,
+        155.04300000000012,
+        144.1309000000001
+      ],
+      "min": 144.1309000000001,
+      "median": 178.50279999999998,
+      "max": 236.63249999999994
+    },
+    "phase3bPreparation": {
+      "unit": "milliseconds per operation",
+      "iterationsPerSample": 1,
+      "samples": [
+        213.74419999999964,
+        221.58300000000008,
+        246.4353000000001,
+        297.4515000000001,
+        252.38890000000038,
+        300.0643,
+        239.04040000000032
+      ],
+      "min": 213.74419999999964,
+      "median": 246.4353000000001,
+      "max": 300.0643
+    },
+    "indexBuild": {
+      "unit": "milliseconds per operation",
+      "iterationsPerSample": 1,
+      "samples": [
+        31.638100000000122,
+        44.34469999999965,
+        36.02779999999984,
+        30.526299999999537,
+        22.639799999999923,
+        23.03729999999996,
+        29.831600000000435
+      ],
+      "min": 22.639799999999923,
+      "median": 30.526299999999537,
+      "max": 44.34469999999965
+    },
+    "phase3aLinearLookup": {
+      "unit": "milliseconds per operation",
+      "iterationsPerSample": 1000,
+      "samples": [
+        0.002829499999999825,
+        0.0021880000000001018,
+        0.0012638999999999214,
+        0.000627400000000307,
+        0.0008937999999998283,
+        0.0010903000000007524,
+        0.001984599999999773
+      ],
+      "min": 0.000627400000000307,
+      "median": 0.0012638999999999214,
+      "max": 0.002829499999999825
+    },
+    "phase3bIndexLookupWithCopy": {
+      "unit": "milliseconds per operation",
+      "iterationsPerSample": 1000,
+      "samples": [
+        0.04790409999999974,
+        0.05878859999999986,
+        0.059127700000000005,
+        0.060543899999999665,
+        0.041286699999999656,
+        0.036460399999999935,
+        0.052371700000000604
+      ],
+      "min": 0.036460399999999935,
+      "median": 0.052371700000000604,
+      "max": 0.060543899999999665
+    },
+    "phase3aExactFilter": {
+      "unit": "milliseconds per operation",
+      "iterationsPerSample": 100,
+      "samples": [
+        0.006395999999995183,
+        0.004434000000001106,
+        0.004074000000000524,
+        0.0036489999999957945,
+        0.004187000000001717,
+        0.004178000000001703,
+        0.00856300000000374
+      ],
+      "min": 0.0036489999999957945,
+      "median": 0.004187000000001717,
+      "max": 0.00856300000000374
+    },
+    "phase3bExactFilterWithBuckets": {
+      "unit": "milliseconds per operation",
+      "iterationsPerSample": 100,
+      "samples": [
+        0.06966600000000653,
+        0.048128999999999,
+        0.047648999999992156,
+        0.02528599999999642,
+        0.07439699999999902,
+        0.08372599999999693,
+        0.051716000000005806
+      ],
+      "min": 0.02528599999999642,
+      "median": 0.051716000000005806,
+      "max": 0.08372599999999693
+    }
+  },
+  "limitations": [
+    "Warm filesystem/in-memory corpus; source IO excluded from preparation timings.",
+    "Single process and machine, seven samples after one warmup; timings are observations, not performance gates.",
+    "Phase 3A has no searchable projection, integrity index or filter API; linear baselines do less work.",
+    "Index lookup defensively copies metadata, so tiny-corpus linear lookup can be faster.",
+    "JSON sizes are compact UTF-8 serializations of arrays, without compression or database overhead."
+  ]
+}
