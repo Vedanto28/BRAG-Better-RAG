@@ -27,10 +27,10 @@ async function testRetrievalQuality() {
   console.log('--- TEST 2: Diagnostic Query: Express Payload Too Large ---');
   const q2 = 'Our Express server crashes with PayloadTooLargeError on large request body';
   const h2 = await retrieveHybridContext(q2);
-  console.log(`Hybrid retrieved chunks: ${h2.length}, Retrieval Method: ${h2.retrievalMethod}`);
+  console.log(`Hybrid retrieved chunks: ${h2.chunks.length}, Retrieval Method: ${h2.retrievalMethod}`);
   console.log(`Vector count: ${h2.vectorMatchesCount}, Keyword count: ${h2.keywordMatchesCount}`);
-  assert(h2.length > 0, 'Hybrid retrieval must return matching chunks');
-  const matchedRest = h2.find(c => c.id === 'rest-001' || c.chunk_text.includes('413') || c.chunk_text.includes('PayloadTooLarge'));
+  assert(h2.chunks.length > 0, 'Hybrid retrieval must return matching chunks');
+  const matchedRest = h2.chunks.find(c => c.id === 'rest-001' || c.chunk_text.includes('413') || c.chunk_text.includes('PayloadTooLarge'));
   assert(matchedRest, 'Must retrieve 413 payload too large diagnostic knowledge');
   console.log('✅ PASS: HTTP 413 Payload chunk successfully retrieved via Hybrid RAG.\n');
 
@@ -38,17 +38,17 @@ async function testRetrievalQuality() {
   console.log('--- TEST 3: Diagnostic Query: Redis Cache Stampede ---');
   const q3 = 'How to prevent Redis cache stampede and thundering herd on high traffic TTL expiration?';
   const h3 = await retrieveHybridContext(q3);
-  console.log(`Top retrieved topic: ${h3[0]?.id} - ${h3[0]?.category}`);
-  assert(h3.some(c => c.id === 'redis-002' || c.chunk_text.includes('Stampede') || c.chunk_text.includes('thundering herd')), 'Must retrieve cache stampede topic');
+  console.log(`Top retrieved topic: ${h3.chunks[0]?.id} - ${h3.chunks[0]?.category}`);
+  assert(h3.chunks.some(c => c.id === 'redis-002' || c.chunk_text.includes('Stampede') || c.chunk_text.includes('thundering herd')), 'Must retrieve cache stampede topic');
   console.log('✅ PASS: Redis cache stampede chunk retrieved accurately.\n');
 
   // TEST 4: Keyword Fallback Path
   console.log('--- TEST 4: Keyword Fallback Path Verification ---');
   const kwResult = await retrieveKeywordContext('JWT signature invalid token verification failed');
-  console.log(`Keyword matches found: ${kwResult.allMatches.length}`);
-  assert(kwResult.allMatches.length > 0, 'Keyword search must find matches');
-  console.log(`Top keyword match: ${kwResult.allMatches[0].id} (Score: ${kwResult.allMatches[0].score})`);
-  assert(kwResult.allMatches[0].id.includes('auth'), 'Must match authentication entry');
+  console.log(`Keyword matches found: ${kwResult.chunks.length}`);
+  assert(kwResult.chunks.length > 0, 'Keyword search must find matches');
+  console.log(`Top keyword match: ${kwResult.chunks[0].id} (Score: ${kwResult.chunks[0].score})`);
+  assert(kwResult.chunks[0].id.includes('auth'), 'Must match authentication entry');
   console.log('✅ PASS: Keyword fallback path verified.\n');
 
   // TEST 5: Context Formatting and Token Reduction Measurement

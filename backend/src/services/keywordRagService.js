@@ -2,6 +2,8 @@ import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { AI_CONFIG } from '../utils/config.js';
+import { formatKnowledgeEntry, normalizeChunk } from './retrievalContract.js';
+import { buildRetrievalResult } from './retrievalEngine.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const dataDir = path.join(__dirname, '..', 'data');
@@ -78,12 +80,12 @@ function scoreEntry(queryWords, entry) {
 /**
  * Keyword-based retrieval across all local knowledge files.
  * @param {string} query
- * @returns {Promise<{ allMatches: Array<object>, generalContext: string, debuggingContext: string }>}
+ * @returns {Promise<object>} Canonical retrieval response with normalized chunks.
  */
 export async function retrieveKeywordContext(query) {
   const queryWords = tokenize(query);
   if (queryWords.length === 0) {
-    return { allMatches: [], generalContext: '', debuggingContext: '' };
+    return buildRetrievalResult({});
   }
 
   const { backend, debugging, project } = await loadAllKnowledge();
@@ -108,24 +110,10 @@ export async function retrieveKeywordContext(query) {
   }
 
   scored.sort((a, b) => b.score - a.score);
-  const topMatches = scored.slice(0, AI_CONFIG.MAX_RAG_RESULTS || 4).map(item => ({
-    id: item.entry.id,
-    ...item.entry,
-    score: item.score,
-    source: item.source
+  const topMatches = scored.slice(0, AI_CONFIG.MAX_RAG_RESULTS || 4).map(item => normalizeChunk({
+    ...item.entry, score: item.score, source: `${item.source}.json`,
+    chunk_text: formatKnowledgeEntry(item.entry), metadata: item.entry
   }));
 
-  const generalMatches = topMatches.filter(m => !m.category?.includes('debugging') && !m.symptoms);
-  const debuggingMatches = topMatches.filter(m => m.category?.includes('debugging') || m.symptoms);
-
-  const generalContext = generalMatches.map(m => `${m.topic || m.title}: ${m.content || m.typicalFix || ''}`).join('\n');
-  const debuggingContext = debuggingMatches.map(m => {
-    return `Diagnostic Topic: ${m.title || m.id}\nCategory: ${m.category}\nSymptoms: ${Array.isArray(m.symptoms) ? m.symptoms.join(', ') : m.symptoms || ''}\nCommon Causes: ${Array.isArray(m.commonCauses) ? m.commonCauses.join(', ') : m.commonCauses || ''}\nInvestigation Steps: ${Array.isArray(m.investigationSteps) ? m.investigationSteps.join(' -> ') : m.investigationSteps || ''}\nTypical Evidence: ${m.typicalEvidence || ''}\nTypical Fix: ${m.typicalFix || ''}`;
-  }).join('\n\n');
-
-  return {
-    allMatches: topMatches,
-    generalContext,
-    debuggingContext
-  };
+  return buildRetrievalResult({ keywordMatches: topMatches });
 }

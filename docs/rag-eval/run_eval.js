@@ -40,7 +40,7 @@ async function runEvaluation() {
     try {
       // 1. RAG Retrieval Evaluation
       const ragResults = await retrieveContext(q.query);
-      const chunks = ragResults.retrievedChunks || [];
+      const chunks = ragResults.chunks;
       
       let foundInTop3 = false;
       let foundInTop5 = false;

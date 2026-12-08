@@ -22,7 +22,7 @@ async function calcMetrics() {
     if (q.expectedRagKeywords && q.expectedRagKeywords.length > 0) {
       evaluableCount++;
       const ragResults = await retrieveContext(q.query);
-      const chunks = ragResults.retrievedChunks || [];
+      const chunks = ragResults.chunks;
       
       let firstMatchRank = -1;
       

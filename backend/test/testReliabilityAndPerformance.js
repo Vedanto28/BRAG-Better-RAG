@@ -401,7 +401,7 @@ async function testConcurrency() {
     ];
     const contexts = await Promise.all(queries.map(q => retrieveContext(q)));
     for (let i = 0; i < contexts.length; i++) {
-      assert(Array.isArray(contexts[i]), `RAG context ${i} must be an array`);
+      assert(Array.isArray(contexts[i].chunks), `RAG context ${i} must be an array`);
     }
   }, '4C: Concurrent RAG context retrieval');
 }
@@ -715,7 +715,7 @@ async function testFullRegression() {
   // 9C: RAG retrieval returns results for debugging queries
   await asyncCheck(async () => {
     const context = await retrieveContext('login keeps failing ECONNREFUSED');
-    assert(Array.isArray(context), 'Context must be array');
+    assert(Array.isArray(context.chunks), 'Context must be array');
     // Should have debugging matches for connection-related query
   }, '9C: RAG retrieval returns array for debugging queries');
 
