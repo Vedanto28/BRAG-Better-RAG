@@ -278,7 +278,7 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
   if (experimentalIntegration && context.experimental !== true) throw new Error('Experimental retrieval contract required.');
   const generateForRequest = experimentalIntegration?.generate || generateResponse;
   const fallbackForRequest = () => experimentalIntegration
-    ? `Curated knowledge guidance (not observed repository evidence):\n\n${contextText || 'No relevant curated knowledge was retrieved.'}`
+    ? contextAssembly ? experimentalIntegration.contextFallback(contextAssembly) : `Curated knowledge guidance (not observed repository evidence):\n\n${contextText || 'No relevant curated knowledge was retrieved.'}`
     : buildDeterministicFallback(trimmedMessage, contextText, mode === "normal_chat" ? [] : debuggingMatches, generalMatches);
   
   const generalMatches = context.chunks.filter(chunk => !isDiagnosticChunk(chunk)).map(chunk => ({
@@ -292,8 +292,9 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
     investigationSteps: !experimentalIntegration && Array.isArray(chunk.metadata.investigationSteps) ? chunk.metadata.investigationSteps : [],
     codeSearchHints: !experimentalIntegration && Array.isArray(chunk.metadata.codeSearchHints) ? chunk.metadata.codeSearchHints : []
   }));
-  const contextText = assembleRetrievedContext(context, AI_CONFIG.MAX_CONTEXT_CHARS);
-  const contextFound = Boolean(contextText);
+  let contextAssembly = null;
+  let contextText = assembleRetrievedContext(context, AI_CONFIG.MAX_CONTEXT_CHARS);
+  let contextFound = Boolean(contextText);
   // Prioritize explicitly passed conversation history (from PostgreSQL persisted messages),
   // otherwise fallback to globalHistory if running standalone/test without DB.
   const historyToUse = Array.isArray(conversationHistory)
@@ -325,6 +326,13 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
   const baseSystemInstruction = buildMechamaruSystemInstruction(activeComplexity);
 
   let fullSystemPrompt = attachRetrievedContext(baseSystemInstruction, context, AI_CONFIG.MAX_CONTEXT_CHARS);
+  if (experimentalIntegration?.assemble) {
+    contextAssembly = experimentalIntegration.assemble({query:trimmedMessage,retrieval:context,systemInstructions:baseSystemInstruction,
+      history:historyToUse,signal,limits:{...experimentalIntegration.contextLimits,outputTokens:activeComplexity.maxTokens}});
+    contextText = contextAssembly.renderedContext;
+    contextFound = contextAssembly.knowledgeContextFound;
+    fullSystemPrompt = contextAssembly.systemPrompt;
+  }
 
   if (needsTool && plan.suggestedPriority && plan.suggestedPriority.length > 0) {
       const advisoryGuidance = `\n\n=== EXECUTION GUIDANCE (ADVISORY ONLY) ===\nPriority Order Hint: ${plan.suggestedPriority.join(" -> ")}\nBudget Guidance: ${plan.suggestedBudgetGuidance}\n\nNote: You retain full authority to select whichever tools are necessary. This is merely a suggestion based on the initial query shape. The 6-call limit still applies.`;
@@ -351,6 +359,8 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
   if (!needsTool) {
     console.log(`[Orchestrator] Question classified as ${mode} (Complexity: ${activeComplexity.level}, MaxTokens: ${activeComplexity.maxTokens}). Bypassing MCP tools.`);
     try {
+      if (contextAssembly && !contextAssembly.budget.fits) throw new Error('Experimental input budget exceeded.');
+      if (experimentalIntegration && signal?.aborted) throw new Error('Experimental request cancelled.');
       const tLlmStart = Date.now();
       const result = await generateForRequest({
         messages: sessionMessages,
@@ -367,7 +377,7 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
       finalAnswer = result.text;
       responseProvider = result.provider;
     } catch (error) {
-      console.error("[Orchestrator] Normal chat LLM error, triggering deterministic fallback:", error.message || error);
+      console.error("[Orchestrator] Normal chat LLM error, triggering deterministic fallback:", experimentalIntegration ? 'experimental_generation_failure' : (error.message || error));
       finalAnswer = fallbackForRequest();
       responseProvider = "fallback";
     }
@@ -606,6 +616,16 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
     throw new Error('Failed to generate a valid non-empty response.');
   }
 
+  let contextCitationValidation = null;
+  if (experimentalIntegration && signal?.aborted) throw new Error('Experimental request cancelled.');
+  if (contextAssembly) {
+    contextCitationValidation = experimentalIntegration.validateContextAnswer(finalAnswer, contextAssembly);
+    if (!contextCitationValidation.valid) {
+      finalAnswer = fallbackForRequest();
+      responseProvider = 'fallback';
+    }
+  }
+
   // Redact sensitive data globally
   finalAnswer = redactSensitiveData(finalAnswer, userCredentials);
   
@@ -619,6 +639,7 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
       : "Answered via normal chat/debugging knowledge without tools.";
 
   const finalMetadata = {
+    ...(contextAssembly ? {contextAssembly:experimentalIntegration.contextDiagnostics(contextAssembly),contextCitationValidation,finalContextCitationValidation:experimentalIntegration.validateContextAnswer(finalAnswer,contextAssembly)} : {}),
     provider: responseProvider || "unknown",
     usage: cumulativeUsage,
     contextFound,
@@ -638,7 +659,7 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
     fixAllowed: activeComplexity.fixAllowed,
     toolsUsed: allToolsUsed,
     inspectedPaths: Array.from(inspectedPaths).map(p => redactSensitiveData(p)),
-    debuggingMatches: debuggingMatches.map(m => m.id),
+    debuggingMatches: contextAssembly ? contextAssembly.selectedContextUnits.filter(u=>u.evidenceType==='curated_diagnostic').map(u=>u.id) : debuggingMatches.map(m => m.id),
     commitsInspected: Array.from(commitsInspected),
     logEvidence,
     externalEvidence: externalEvidence.map(ev => ({

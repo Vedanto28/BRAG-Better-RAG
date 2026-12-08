@@ -1,5 +1,5 @@
 import { performance } from 'node:perf_hooks';
-import { createSnapshotLoader, retrievalError, assertRetrievalSnapshot } from './retrievalSnapshot.js';
+import { createSnapshotLoader, retrievalError, assertRetrievalSnapshot, sha256 } from './retrievalSnapshot.js';
 import { embeddingIdentity } from './experimentalEmbeddings.js';
 import { filterExperimentalChunks } from './metadataFilters.js';
 import { tokenizeTechnical } from './lexicalRetrieval.js';
@@ -48,6 +48,7 @@ export async function createExperimentalRetriever({snapshot,vectorStore,lexicalS
       const filterStart=performance.now();let eligibility;
       try{eligibility=filterExperimentalChunks(snapshot.chunks,filters,filterOptions);}catch{return response([],'none','degraded','invalid_filter');}
       telemetry.timings.filterMs=performance.now()-filterStart;telemetry.eligibility={eligible:eligibility.matches.length,unknown:eligibility.unknown.length,mismatches:eligibility.mismatches.length};
+      telemetry.requestIdentity=sha256({query,filters,filterOptions});
       const eligibleIds=eligibility.matches.map(c=>c.id),eligible=new Set(eligibleIds);
       if(!eligibleIds.length)return response([],'none','empty','no_eligible_chunks');
       const activeLanes={vector:true,lexical:true,...lanes};
@@ -68,7 +69,7 @@ export async function createExperimentalRetriever({snapshot,vectorStore,lexicalS
       ]);
       for(const [name,lane]of [['vector',vector],['lexical',lexical]]){
         telemetry.lanes[name]={status:lane.status,reason:lane.reason||null,count:lane.candidates.length,latencyMs:lane.latencyMs};
-        telemetry.candidates[name]=lane.candidates.map(c=>({id:c.id,score:c.score,...(c.lexicalFeatures?{features:c.lexicalFeatures}:{})}));
+        telemetry.candidates[name]=lane.candidates.map(c=>({id:c.id,score:c.score,corpusIdentity:snapshot.corpusIdentity,source:c.source,category:c.category,contentHash:c.metadata.contentHash,metadataHash:c.metadata.metadataHash,...(c.lexicalFeatures?{features:c.lexicalFeatures}:{})}));
       }
       const failures=[['vector',vector],['lexical',lexical]].filter(([,lane])=>lane.status==='failed');
       const fusionStart=performance.now();

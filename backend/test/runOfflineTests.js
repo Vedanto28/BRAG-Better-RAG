@@ -11,6 +11,7 @@ const jobs = [
   { name: 'governance, contract, chunking and metadata', args: ['--test', 'test/testKnowledgeGovernance.js', 'test/testRagContextContract.js', 'test/testStructureAwareChunking.js', 'test/testChunkMetadata.js'] },
   { name: 'experimental retrieval isolation, lexical, hybrid, integration and evaluation', args: ['--test', 'test/testRetrievalCorpus.js', 'test/testLexicalRetrieval.js', 'test/testExperimentalHybrid.js', 'test/testExperimentalOrchestrator.js', 'test/testRetrievalEvaluation.js'] },
   { name: 'mocked provider/security regression', args: ['test/testProviderRouterAndSecurity.js'], mock: true },
+  { name: 'context selection, compression, budgets, citations and injected evidence', args: ['--test', 'test/testContextSelection.js', 'test/testContextCompressionAndBudget.js', 'test/testContextAssembly.js', 'test/testContextIntegration.js', 'test/testContextEvaluation.js'] },
   { name: 'mocked reliability regression', args: ['test/testReliabilityAndPerformance.js'], mock: true }
 ];
 let failures = 0;
