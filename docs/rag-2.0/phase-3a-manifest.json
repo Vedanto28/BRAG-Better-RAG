@@ -1,0 +1,1746 @@
+{
+  "experimental": true,
+  "chunkingVersion": "v1",
+  "limits": {
+    "targetChars": 1200,
+    "maxChars": 2000
+  },
+  "recordCount": 88,
+  "chunkCount": 120,
+  "min": 259,
+  "median": 475,
+  "average": 531.2833333333333,
+  "max": 1187,
+  "totalCharacters": 63754,
+  "countsBySource": {
+    "backendKnowledgeBase.json": 55,
+    "debuggingKnowledgeBase.json": 21,
+    "knowledgeBase.json": 44
+  },
+  "countsBySection": {
+    "record": 72,
+    "symptoms-causes": 16,
+    "investigation-evidence": 16,
+    "fix-search": 16
+  },
+  "oversized": [],
+  "missingProvenance": [],
+  "duplicateIds": 0,
+  "parentToChildren": {
+    "rest-001": [
+      "cmVzdC0wMDE::v1::record::0"
+    ],
+    "rest-002": [
+      "cmVzdC0wMDI::v1::symptoms-causes::0",
+      "cmVzdC0wMDI::v1::investigation-evidence::0",
+      "cmVzdC0wMDI::v1::fix-search::0"
+    ],
+    "auth-005": [
+      "YXV0aC0wMDU::v1::symptoms-causes::0",
+      "YXV0aC0wMDU::v1::investigation-evidence::0",
+      "YXV0aC0wMDU::v1::fix-search::0"
+    ],
+    "auth-006": [
+      "YXV0aC0wMDY::v1::symptoms-causes::0",
+      "YXV0aC0wMDY::v1::investigation-evidence::0",
+      "YXV0aC0wMDY::v1::fix-search::0"
+    ],
+    "pg-001": [
+      "cGctMDAx::v1::symptoms-causes::0",
+      "cGctMDAx::v1::investigation-evidence::0",
+      "cGctMDAx::v1::fix-search::0"
+    ],
+    "pg-002": [
+      "cGctMDAy::v1::symptoms-causes::0",
+      "cGctMDAy::v1::investigation-evidence::0",
+      "cGctMDAy::v1::fix-search::0"
+    ],
+    "pg-003": [
+      "cGctMDAz::v1::symptoms-causes::0",
+      "cGctMDAz::v1::investigation-evidence::0",
+      "cGctMDAz::v1::fix-search::0"
+    ],
+    "redis-001": [
+      "cmVkaXMtMDAx::v1::symptoms-causes::0",
+      "cmVkaXMtMDAx::v1::investigation-evidence::0",
+      "cmVkaXMtMDAx::v1::fix-search::0"
+    ],
+    "redis-002": [
+      "cmVkaXMtMDAy::v1::symptoms-causes::0",
+      "cmVkaXMtMDAy::v1::investigation-evidence::0",
+      "cmVkaXMtMDAy::v1::fix-search::0"
+    ],
+    "mongo-001": [
+      "bW9uZ28tMDAx::v1::symptoms-causes::0",
+      "bW9uZ28tMDAx::v1::investigation-evidence::0",
+      "bW9uZ28tMDAx::v1::fix-search::0"
+    ],
+    "node-001": [
+      "bm9kZS0wMDE::v1::symptoms-causes::0",
+      "bm9kZS0wMDE::v1::investigation-evidence::0",
+      "bm9kZS0wMDE::v1::fix-search::0"
+    ],
+    "node-002": [
+      "bm9kZS0wMDI::v1::symptoms-causes::0",
+      "bm9kZS0wMDI::v1::investigation-evidence::0",
+      "bm9kZS0wMDI::v1::fix-search::0"
+    ],
+    "node-003": [
+      "bm9kZS0wMDM::v1::record::0"
+    ],
+    "async-001": [
+      "YXN5bmMtMDAx::v1::symptoms-causes::0",
+      "YXN5bmMtMDAx::v1::investigation-evidence::0",
+      "YXN5bmMtMDAx::v1::fix-search::0"
+    ],
+    "async-002": [
+      "YXN5bmMtMDAy::v1::record::0"
+    ],
+    "net-001": [
+      "bmV0LTAwMQ::v1::symptoms-causes::0",
+      "bmV0LTAwMQ::v1::investigation-evidence::0",
+      "bmV0LTAwMQ::v1::fix-search::0"
+    ],
+    "docker-001": [
+      "ZG9ja2VyLTAwMQ::v1::symptoms-causes::0",
+      "ZG9ja2VyLTAwMQ::v1::investigation-evidence::0",
+      "ZG9ja2VyLTAwMQ::v1::fix-search::0"
+    ],
+    "docker-002": [
+      "ZG9ja2VyLTAwMg::v1::symptoms-causes::0",
+      "ZG9ja2VyLTAwMg::v1::investigation-evidence::0",
+      "ZG9ja2VyLTAwMg::v1::fix-search::0"
+    ],
+    "ws-001": [
+      "d3MtMDAx::v1::symptoms-causes::0",
+      "d3MtMDAx::v1::investigation-evidence::0",
+      "d3MtMDAx::v1::fix-search::0"
+    ],
+    "frontend:effect-race": [
+      "ZnJvbnRlbmQ6ZWZmZWN0LXJhY2U::v1::record::0"
+    ],
+    "frontend:asset-base": [
+      "ZnJvbnRlbmQ6YXNzZXQtYmFzZQ::v1::record::0"
+    ],
+    "infra:ci-cache-drift": [
+      "aW5mcmE6Y2ktY2FjaGUtZHJpZnQ::v1::record::0"
+    ],
+    "retrieval:empty-vector": [
+      "cmV0cmlldmFsOmVtcHR5LXZlY3Rvcg::v1::record::0"
+    ],
+    "auth-002": [
+      "YXV0aC0wMDI::v1::record::0"
+    ],
+    "auth-003": [
+      "YXV0aC0wMDM::v1::record::0"
+    ],
+    "auth-004": [
+      "YXV0aC0wMDQ::v1::record::0"
+    ],
+    "db-001": [
+      "ZGItMDAx::v1::record::0"
+    ],
+    "db-002": [
+      "ZGItMDAy::v1::record::0"
+    ],
+    "db-004": [
+      "ZGItMDA0::v1::record::0"
+    ],
+    "cors-001": [
+      "Y29ycy0wMDE::v1::record::0"
+    ],
+    "cors-002": [
+      "Y29ycy0wMDI::v1::record::0"
+    ],
+    "cors-003": [
+      "Y29ycy0wMDM::v1::record::0"
+    ],
+    "cors-004": [
+      "Y29ycy0wMDQ::v1::record::0"
+    ],
+    "env-001": [
+      "ZW52LTAwMQ::v1::record::0"
+    ],
+    "env-002": [
+      "ZW52LTAwMg::v1::record::0"
+    ],
+    "env-003": [
+      "ZW52LTAwMw::v1::record::0"
+    ],
+    "env-004": [
+      "ZW52LTAwNA::v1::record::0"
+    ],
+    "debugging:async-002": [
+      "ZGVidWdnaW5nOmFzeW5jLTAwMg::v1::record::0"
+    ],
+    "async-003": [
+      "YXN5bmMtMDAz::v1::record::0"
+    ],
+    "async-004": [
+      "YXN5bmMtMDA0::v1::record::0"
+    ],
+    "mid-001": [
+      "bWlkLTAwMQ::v1::record::0"
+    ],
+    "mid-002": [
+      "bWlkLTAwMg::v1::record::0"
+    ],
+    "mid-003": [
+      "bWlkLTAwMw::v1::record::0"
+    ],
+    "mid-004": [
+      "bWlkLTAwNA::v1::record::0"
+    ],
+    "brag-001": [
+      "YnJhZy0wMDE::v1::record::0"
+    ],
+    "mechamaru-001": [
+      "bWVjaGFtYXJ1LTAwMQ::v1::record::0"
+    ],
+    "brag-arch-001": [
+      "YnJhZy1hcmNoLTAwMQ::v1::record::0"
+    ],
+    "brag-cap-001": [
+      "YnJhZy1jYXAtMDAx::v1::record::0"
+    ],
+    "brag-lim-001": [
+      "YnJhZy1saW0tMDAx::v1::record::0"
+    ],
+    "brag-rag-001": [
+      "YnJhZy1yYWctMDAx::v1::record::0"
+    ],
+    "brag-orch-001": [
+      "YnJhZy1vcmNoLTAwMQ::v1::record::0"
+    ],
+    "brag-prov-001": [
+      "YnJhZy1wcm92LTAwMQ::v1::record::0"
+    ],
+    "brag-mcp-001": [
+      "YnJhZy1tY3AtMDAx::v1::record::0"
+    ],
+    "ai-001": [
+      "YWktMDAx::v1::record::0"
+    ],
+    "ml-001": [
+      "bWwtMDAx::v1::record::0"
+    ],
+    "llm-001": [
+      "bGxtLTAwMQ::v1::record::0"
+    ],
+    "rag-002": [
+      "cmFnLTAwMg::v1::record::0"
+    ],
+    "retrieval-001": [
+      "cmV0cmlldmFsLTAwMQ::v1::record::0"
+    ],
+    "augmentation-001": [
+      "YXVnbWVudGF0aW9uLTAwMQ::v1::record::0"
+    ],
+    "generation-001": [
+      "Z2VuZXJhdGlvbi0wMDE::v1::record::0"
+    ],
+    "hallucination-001": [
+      "aGFsbHVjaW5hdGlvbi0wMDE::v1::record::0"
+    ],
+    "prompt-eng-001": [
+      "cHJvbXB0LWVuZy0wMDE::v1::record::0"
+    ],
+    "context-win-001": [
+      "Y29udGV4dC13aW4tMDAx::v1::record::0"
+    ],
+    "tokens-001": [
+      "dG9rZW5zLTAwMQ::v1::record::0"
+    ],
+    "embeddings-001": [
+      "ZW1iZWRkaW5ncy0wMDE::v1::record::0"
+    ],
+    "semantic-001": [
+      "c2VtYW50aWMtMDAx::v1::record::0"
+    ],
+    "vector-db-001": [
+      "dmVjdG9yLWRiLTAwMQ::v1::record::0"
+    ],
+    "chunking-001": [
+      "Y2h1bmtpbmctMDAx::v1::record::0"
+    ],
+    "dynamic-rag-001": [
+      "ZHluYW1pYy1yYWctMDAx::v1::record::0"
+    ],
+    "agentic-ai-001": [
+      "YWdlbnRpYy1haS0wMDE::v1::record::0"
+    ],
+    "general:node-001": [
+      "Z2VuZXJhbDpub2RlLTAwMQ::v1::record::0"
+    ],
+    "express-001": [
+      "ZXhwcmVzcy0wMDE::v1::record::0"
+    ],
+    "rest-api-001": [
+      "cmVzdC1hcGktMDAx::v1::record::0"
+    ],
+    "middleware-001": [
+      "bWlkZGxld2FyZS0wMDE::v1::record::0"
+    ],
+    "general:cors-001": [
+      "Z2VuZXJhbDpjb3JzLTAwMQ::v1::record::0"
+    ],
+    "env-vars-001": [
+      "ZW52LXZhcnMtMDAx::v1::record::0"
+    ],
+    "api-keys-001": [
+      "YXBpLWtleXMtMDAx::v1::record::0"
+    ],
+    "http-req-001": [
+      "aHR0cC1yZXEtMDAx::v1::record::0"
+    ],
+    "http-res-001": [
+      "aHR0cC1yZXMtMDAx::v1::record::0"
+    ],
+    "json-001": [
+      "anNvbi0wMDE::v1::record::0"
+    ],
+    "react-001": [
+      "cmVhY3QtMDAx::v1::record::0"
+    ],
+    "vite-001": [
+      "dml0ZS0wMDE::v1::record::0"
+    ],
+    "gemini-001": [
+      "Z2VtaW5pLTAwMQ::v1::record::0"
+    ],
+    "openai-002": [
+      "b3BlbmFpLTAwMg::v1::record::0"
+    ],
+    "mcp-002": [
+      "bWNwLTAwMg::v1::record::0"
+    ],
+    "tool-calling-001": [
+      "dG9vbC1jYWxsaW5nLTAwMQ::v1::record::0"
+    ],
+    "project:persistence": [
+      "cHJvamVjdDpwZXJzaXN0ZW5jZQ::v1::record::0"
+    ],
+    "project:evaluation": [
+      "cHJvamVjdDpldmFsdWF0aW9u::v1::record::0"
+    ]
+  },
+  "legacyIdsRequiringReconciliation": [
+    "agentic-ai-001",
+    "ai-001",
+    "api-keys-001",
+    "async-001",
+    "async-002",
+    "async-003",
+    "async-004",
+    "augmentation-001",
+    "auth-002",
+    "auth-003",
+    "auth-004",
+    "auth-005",
+    "auth-006",
+    "brag-001",
+    "brag-arch-001",
+    "brag-cap-001",
+    "brag-lim-001",
+    "brag-mcp-001",
+    "brag-orch-001",
+    "brag-prov-001",
+    "brag-rag-001",
+    "chunking-001",
+    "context-win-001",
+    "cors-001",
+    "cors-002",
+    "cors-003",
+    "cors-004",
+    "db-001",
+    "db-002",
+    "db-004",
+    "debugging:async-002",
+    "docker-001",
+    "docker-002",
+    "dynamic-rag-001",
+    "embeddings-001",
+    "env-001",
+    "env-002",
+    "env-003",
+    "env-004",
+    "env-vars-001",
+    "express-001",
+    "frontend:asset-base",
+    "frontend:effect-race",
+    "gemini-001",
+    "general:cors-001",
+    "general:node-001",
+    "generation-001",
+    "hallucination-001",
+    "http-req-001",
+    "http-res-001",
+    "infra:ci-cache-drift",
+    "json-001",
+    "llm-001",
+    "mcp-002",
+    "mechamaru-001",
+    "mid-001",
+    "mid-002",
+    "mid-003",
+    "mid-004",
+    "middleware-001",
+    "ml-001",
+    "mongo-001",
+    "net-001",
+    "node-001",
+    "node-002",
+    "node-003",
+    "openai-002",
+    "pg-001",
+    "pg-002",
+    "pg-003",
+    "project:evaluation",
+    "project:persistence",
+    "prompt-eng-001",
+    "rag-002",
+    "react-001",
+    "redis-001",
+    "redis-002",
+    "rest-001",
+    "rest-002",
+    "rest-api-001",
+    "retrieval-001",
+    "retrieval:empty-vector",
+    "semantic-001",
+    "tokens-001",
+    "tool-calling-001",
+    "vector-db-001",
+    "vite-001",
+    "ws-001"
+  ],
+  "idComparison": {
+    "legacyCount": 88,
+    "experimentalCount": 120,
+    "sharedIds": [],
+    "addedIds": [
+      "Y29udGV4dC13aW4tMDAx::v1::record::0",
+      "Y29ycy0wMDE::v1::record::0",
+      "Y29ycy0wMDI::v1::record::0",
+      "Y29ycy0wMDM::v1::record::0",
+      "Y29ycy0wMDQ::v1::record::0",
+      "Y2h1bmtpbmctMDAx::v1::record::0",
+      "YWdlbnRpYy1haS0wMDE::v1::record::0",
+      "YWktMDAx::v1::record::0",
+      "YXBpLWtleXMtMDAx::v1::record::0",
+      "YXN5bmMtMDA0::v1::record::0",
+      "YXN5bmMtMDAx::v1::fix-search::0",
+      "YXN5bmMtMDAx::v1::investigation-evidence::0",
+      "YXN5bmMtMDAx::v1::symptoms-causes::0",
+      "YXN5bmMtMDAy::v1::record::0",
+      "YXN5bmMtMDAz::v1::record::0",
+      "YXV0aC0wMDI::v1::record::0",
+      "YXV0aC0wMDM::v1::record::0",
+      "YXV0aC0wMDQ::v1::record::0",
+      "YXV0aC0wMDU::v1::fix-search::0",
+      "YXV0aC0wMDU::v1::investigation-evidence::0",
+      "YXV0aC0wMDU::v1::symptoms-causes::0",
+      "YXV0aC0wMDY::v1::fix-search::0",
+      "YXV0aC0wMDY::v1::investigation-evidence::0",
+      "YXV0aC0wMDY::v1::symptoms-causes::0",
+      "YXVnbWVudGF0aW9uLTAwMQ::v1::record::0",
+      "YnJhZy0wMDE::v1::record::0",
+      "YnJhZy1hcmNoLTAwMQ::v1::record::0",
+      "YnJhZy1jYXAtMDAx::v1::record::0",
+      "YnJhZy1saW0tMDAx::v1::record::0",
+      "YnJhZy1tY3AtMDAx::v1::record::0",
+      "YnJhZy1vcmNoLTAwMQ::v1::record::0",
+      "YnJhZy1wcm92LTAwMQ::v1::record::0",
+      "YnJhZy1yYWctMDAx::v1::record::0",
+      "Z2VtaW5pLTAwMQ::v1::record::0",
+      "Z2VuZXJhbDpjb3JzLTAwMQ::v1::record::0",
+      "Z2VuZXJhbDpub2RlLTAwMQ::v1::record::0",
+      "Z2VuZXJhdGlvbi0wMDE::v1::record::0",
+      "ZG9ja2VyLTAwMQ::v1::fix-search::0",
+      "ZG9ja2VyLTAwMQ::v1::investigation-evidence::0",
+      "ZG9ja2VyLTAwMQ::v1::symptoms-causes::0",
+      "ZG9ja2VyLTAwMg::v1::fix-search::0",
+      "ZG9ja2VyLTAwMg::v1::investigation-evidence::0",
+      "ZG9ja2VyLTAwMg::v1::symptoms-causes::0",
+      "ZGItMDA0::v1::record::0",
+      "ZGItMDAx::v1::record::0",
+      "ZGItMDAy::v1::record::0",
+      "ZGVidWdnaW5nOmFzeW5jLTAwMg::v1::record::0",
+      "ZHluYW1pYy1yYWctMDAx::v1::record::0",
+      "ZW1iZWRkaW5ncy0wMDE::v1::record::0",
+      "ZW52LTAwMQ::v1::record::0",
+      "ZW52LTAwMg::v1::record::0",
+      "ZW52LTAwMw::v1::record::0",
+      "ZW52LTAwNA::v1::record::0",
+      "ZW52LXZhcnMtMDAx::v1::record::0",
+      "ZXhwcmVzcy0wMDE::v1::record::0",
+      "ZnJvbnRlbmQ6YXNzZXQtYmFzZQ::v1::record::0",
+      "ZnJvbnRlbmQ6ZWZmZWN0LXJhY2U::v1::record::0",
+      "aGFsbHVjaW5hdGlvbi0wMDE::v1::record::0",
+      "aHR0cC1yZXEtMDAx::v1::record::0",
+      "aHR0cC1yZXMtMDAx::v1::record::0",
+      "aW5mcmE6Y2ktY2FjaGUtZHJpZnQ::v1::record::0",
+      "anNvbi0wMDE::v1::record::0",
+      "b3BlbmFpLTAwMg::v1::record::0",
+      "bGxtLTAwMQ::v1::record::0",
+      "bW9uZ28tMDAx::v1::fix-search::0",
+      "bW9uZ28tMDAx::v1::investigation-evidence::0",
+      "bW9uZ28tMDAx::v1::symptoms-causes::0",
+      "bWNwLTAwMg::v1::record::0",
+      "bWVjaGFtYXJ1LTAwMQ::v1::record::0",
+      "bWlkLTAwMQ::v1::record::0",
+      "bWlkLTAwMg::v1::record::0",
+      "bWlkLTAwMw::v1::record::0",
+      "bWlkLTAwNA::v1::record::0",
+      "bWlkZGxld2FyZS0wMDE::v1::record::0",
+      "bWwtMDAx::v1::record::0",
+      "bm9kZS0wMDE::v1::fix-search::0",
+      "bm9kZS0wMDE::v1::investigation-evidence::0",
+      "bm9kZS0wMDE::v1::symptoms-causes::0",
+      "bm9kZS0wMDI::v1::fix-search::0",
+      "bm9kZS0wMDI::v1::investigation-evidence::0",
+      "bm9kZS0wMDI::v1::symptoms-causes::0",
+      "bm9kZS0wMDM::v1::record::0",
+      "bmV0LTAwMQ::v1::fix-search::0",
+      "bmV0LTAwMQ::v1::investigation-evidence::0",
+      "bmV0LTAwMQ::v1::symptoms-causes::0",
+      "c2VtYW50aWMtMDAx::v1::record::0",
+      "cGctMDAx::v1::fix-search::0",
+      "cGctMDAx::v1::investigation-evidence::0",
+      "cGctMDAx::v1::symptoms-causes::0",
+      "cGctMDAy::v1::fix-search::0",
+      "cGctMDAy::v1::investigation-evidence::0",
+      "cGctMDAy::v1::symptoms-causes::0",
+      "cGctMDAz::v1::fix-search::0",
+      "cGctMDAz::v1::investigation-evidence::0",
+      "cGctMDAz::v1::symptoms-causes::0",
+      "cHJvamVjdDpldmFsdWF0aW9u::v1::record::0",
+      "cHJvamVjdDpwZXJzaXN0ZW5jZQ::v1::record::0",
+      "cHJvbXB0LWVuZy0wMDE::v1::record::0",
+      "cmFnLTAwMg::v1::record::0",
+      "cmV0cmlldmFsLTAwMQ::v1::record::0",
+      "cmV0cmlldmFsOmVtcHR5LXZlY3Rvcg::v1::record::0",
+      "cmVhY3QtMDAx::v1::record::0",
+      "cmVkaXMtMDAx::v1::fix-search::0",
+      "cmVkaXMtMDAx::v1::investigation-evidence::0",
+      "cmVkaXMtMDAx::v1::symptoms-causes::0",
+      "cmVkaXMtMDAy::v1::fix-search::0",
+      "cmVkaXMtMDAy::v1::investigation-evidence::0",
+      "cmVkaXMtMDAy::v1::symptoms-causes::0",
+      "cmVzdC0wMDE::v1::record::0",
+      "cmVzdC0wMDI::v1::fix-search::0",
+      "cmVzdC0wMDI::v1::investigation-evidence::0",
+      "cmVzdC0wMDI::v1::symptoms-causes::0",
+      "cmVzdC1hcGktMDAx::v1::record::0",
+      "d3MtMDAx::v1::fix-search::0",
+      "d3MtMDAx::v1::investigation-evidence::0",
+      "d3MtMDAx::v1::symptoms-causes::0",
+      "dG9rZW5zLTAwMQ::v1::record::0",
+      "dG9vbC1jYWxsaW5nLTAwMQ::v1::record::0",
+      "dmVjdG9yLWRiLTAwMQ::v1::record::0",
+      "dml0ZS0wMDE::v1::record::0"
+    ]
+  },
+  "manifest": [
+    {
+      "id": "Y29udGV4dC13aW4tMDAx::v1::record::0",
+      "parentRecordId": "context-win-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "959f272d3c488be27c6fd888f5a9735ddc250bbdd22f795d6b7754ea7cf3abfa",
+      "length": 406
+    },
+    {
+      "id": "Y29ycy0wMDE::v1::record::0",
+      "parentRecordId": "cors-001",
+      "source": "debuggingKnowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "8e2b71cac1406078e2fa8181f6399382956b31e40f05d1bbe069766c003f73bc",
+      "length": 814
+    },
+    {
+      "id": "Y29ycy0wMDI::v1::record::0",
+      "parentRecordId": "cors-002",
+      "source": "debuggingKnowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "3c458c4a1de865520a2c5a2265c9418b193875a6bb60a5f7d330d76205a602f6",
+      "length": 740
+    },
+    {
+      "id": "Y29ycy0wMDM::v1::record::0",
+      "parentRecordId": "cors-003",
+      "source": "debuggingKnowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "eda6931f5609ae18bc5bd11f1d9f1aa0f54322506535076a441291a7ea7c7e6a",
+      "length": 889
+    },
+    {
+      "id": "Y29ycy0wMDQ::v1::record::0",
+      "parentRecordId": "cors-004",
+      "source": "debuggingKnowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "d409ef65aa77990deba48d98e0f8e64b6bba23b2c4bd37a73e8b1dd4cee15d22",
+      "length": 895
+    },
+    {
+      "id": "Y2h1bmtpbmctMDAx::v1::record::0",
+      "parentRecordId": "chunking-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "3db617aba8933c5eaf467d295118eb17b5639291e1728cbc346fe38acfcc33f8",
+      "length": 259
+    },
+    {
+      "id": "YWdlbnRpYy1haS0wMDE::v1::record::0",
+      "parentRecordId": "agentic-ai-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "2a0238513c153708b5425d2e077afb8a645769f220558953ac5f5196cf1cf4bb",
+      "length": 275
+    },
+    {
+      "id": "YWktMDAx::v1::record::0",
+      "parentRecordId": "ai-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "9414220f3be567b8fe8cabb191c5d4a98accdb0de705435766fd447361743065",
+      "length": 342
+    },
+    {
+      "id": "YXBpLWtleXMtMDAx::v1::record::0",
+      "parentRecordId": "api-keys-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "6493cf59310f1852e0e5c6af1c6c1b15247ccfc91279560ecba89ec65a84fb2a",
+      "length": 264
+    },
+    {
+      "id": "YXN5bmMtMDA0::v1::record::0",
+      "parentRecordId": "async-004",
+      "source": "debuggingKnowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "d3f2f7e4c6cb6a88b57eb6b0d68d5bfcff1e0eeab9cdd90ee1cb37c84bcce8ba",
+      "length": 1070
+    },
+    {
+      "id": "YXN5bmMtMDAx::v1::fix-search::0",
+      "parentRecordId": "async-001",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "fix-search",
+      "chunkIndex": 2,
+      "chunkCount": 3,
+      "contentHash": "0d10ba91173f19824f7ef6810782e5830e58eae3359fcf20fe2b5610b8b103c6",
+      "length": 536
+    },
+    {
+      "id": "YXN5bmMtMDAx::v1::investigation-evidence::0",
+      "parentRecordId": "async-001",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "investigation-evidence",
+      "chunkIndex": 1,
+      "chunkCount": 3,
+      "contentHash": "ab52f7335990070fdf8bd9ab1e3b7837a97147ecad10e4915d632c81c11472a5",
+      "length": 565
+    },
+    {
+      "id": "YXN5bmMtMDAx::v1::symptoms-causes::0",
+      "parentRecordId": "async-001",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "symptoms-causes",
+      "chunkIndex": 0,
+      "chunkCount": 3,
+      "contentHash": "58a699698c481bcd2e5372f0c515ddb5d07d279b5b3127b67855e529cbbee6e3",
+      "length": 718
+    },
+    {
+      "id": "YXN5bmMtMDAy::v1::record::0",
+      "parentRecordId": "async-002",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "7aa89bd2cf452fc93dcb287c27bb627ca9715135a7980b8e8eea167eb05a5c18",
+      "length": 1187
+    },
+    {
+      "id": "YXN5bmMtMDAz::v1::record::0",
+      "parentRecordId": "async-003",
+      "source": "debuggingKnowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "03e7c90ebeb293c2a341a2ce74dd93461321a2ba99031b5c9418edcb4ef35ed2",
+      "length": 732
+    },
+    {
+      "id": "YXV0aC0wMDI::v1::record::0",
+      "parentRecordId": "auth-002",
+      "source": "debuggingKnowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "47fdab02f51285b3f4eef0c3edfe9ba116b89d47f29955915a1b6a4e86fe25a1",
+      "length": 732
+    },
+    {
+      "id": "YXV0aC0wMDM::v1::record::0",
+      "parentRecordId": "auth-003",
+      "source": "debuggingKnowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "94548970406b53da091be1dfdfadd9d56e896988d88861860736240779e0a434",
+      "length": 914
+    },
+    {
+      "id": "YXV0aC0wMDQ::v1::record::0",
+      "parentRecordId": "auth-004",
+      "source": "debuggingKnowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "df0197ecc45d69464ec6f00379ee6e536c6b396e45416acee2bf812ff35782b0",
+      "length": 827
+    },
+    {
+      "id": "YXV0aC0wMDU::v1::fix-search::0",
+      "parentRecordId": "auth-005",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "fix-search",
+      "chunkIndex": 2,
+      "chunkCount": 3,
+      "contentHash": "eb3ccc520aba9a16509ebcdd369c16d5a96e3636548628b2e596bd33318223b9",
+      "length": 475
+    },
+    {
+      "id": "YXV0aC0wMDU::v1::investigation-evidence::0",
+      "parentRecordId": "auth-005",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "investigation-evidence",
+      "chunkIndex": 1,
+      "chunkCount": 3,
+      "contentHash": "fec9d1638a662aba400cb6a1dd010a6f8236349151661985a1c11f7280b2062e",
+      "length": 776
+    },
+    {
+      "id": "YXV0aC0wMDU::v1::symptoms-causes::0",
+      "parentRecordId": "auth-005",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "symptoms-causes",
+      "chunkIndex": 0,
+      "chunkCount": 3,
+      "contentHash": "728db5e32d0e4bafcd4e71cd8bfc5cba2acb61fad092b1b1d95882cd49500eb9",
+      "length": 654
+    },
+    {
+      "id": "YXV0aC0wMDY::v1::fix-search::0",
+      "parentRecordId": "auth-006",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "fix-search",
+      "chunkIndex": 2,
+      "chunkCount": 3,
+      "contentHash": "70bc46216f63b14aa9698c206547a36130ec4672dab14a5ef12274bb9b794f4e",
+      "length": 401
+    },
+    {
+      "id": "YXV0aC0wMDY::v1::investigation-evidence::0",
+      "parentRecordId": "auth-006",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "investigation-evidence",
+      "chunkIndex": 1,
+      "chunkCount": 3,
+      "contentHash": "06739f9f9ba4cddb07efe27d73615ff6db4201e43d5a00c4bf681344782d6f03",
+      "length": 465
+    },
+    {
+      "id": "YXV0aC0wMDY::v1::symptoms-causes::0",
+      "parentRecordId": "auth-006",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "symptoms-causes",
+      "chunkIndex": 0,
+      "chunkCount": 3,
+      "contentHash": "e5c4a743a5237363c02e21484a682068be277b84098453f1d39cff31438e4a4a",
+      "length": 629
+    },
+    {
+      "id": "YXVnbWVudGF0aW9uLTAwMQ::v1::record::0",
+      "parentRecordId": "augmentation-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "bb4b42872b2be8d1a1809799e1408380bfb771c59a98d12cb4c91a31c7267256",
+      "length": 272
+    },
+    {
+      "id": "YnJhZy0wMDE::v1::record::0",
+      "parentRecordId": "brag-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "37e8efb4220afafb9dc094cd3c2b8729a4e7e70cabfced9aba6a64493480f600",
+      "length": 406
+    },
+    {
+      "id": "YnJhZy1hcmNoLTAwMQ::v1::record::0",
+      "parentRecordId": "brag-arch-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "52ba818ba55564a6ff30c4735ebb2dc420fce39ebe4eb93996ce8695daead61c",
+      "length": 491
+    },
+    {
+      "id": "YnJhZy1jYXAtMDAx::v1::record::0",
+      "parentRecordId": "brag-cap-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "45ad40ecb9598dba907ede30bbe907b0c2eff93eaf7c0fc5a805a120d27495b0",
+      "length": 550
+    },
+    {
+      "id": "YnJhZy1saW0tMDAx::v1::record::0",
+      "parentRecordId": "brag-lim-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "7cb97d9980d8daad8e852fcbfc3d7f32b35f34664e1effc277bdef1610bf7192",
+      "length": 517
+    },
+    {
+      "id": "YnJhZy1tY3AtMDAx::v1::record::0",
+      "parentRecordId": "brag-mcp-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "6a49d343f78fdb34bae76311452e9980afce62dd918298c172b5193372c973e5",
+      "length": 510
+    },
+    {
+      "id": "YnJhZy1vcmNoLTAwMQ::v1::record::0",
+      "parentRecordId": "brag-orch-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "f877ed74625fc9fa6c947a07dcd608a8c7dcd69573f74696d1378e0b48ea121c",
+      "length": 474
+    },
+    {
+      "id": "YnJhZy1wcm92LTAwMQ::v1::record::0",
+      "parentRecordId": "brag-prov-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "23c5d6f8c3ae0fd315e6d220b246d693dd109953ee2942295887124ff3073b6d",
+      "length": 475
+    },
+    {
+      "id": "YnJhZy1yYWctMDAx::v1::record::0",
+      "parentRecordId": "brag-rag-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "45358e7a68aaaea895b27bd9de69b7f9610ecccd66272508a3039fe3ee80f547",
+      "length": 585
+    },
+    {
+      "id": "Z2VtaW5pLTAwMQ::v1::record::0",
+      "parentRecordId": "gemini-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "e61ffd5b615647dd4d26bb37d0d70a1953003a6eeaadc360c6d95548c9eed490",
+      "length": 453
+    },
+    {
+      "id": "Z2VuZXJhbDpjb3JzLTAwMQ::v1::record::0",
+      "parentRecordId": "general:cors-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "eb0e825b7af75464ab5df6669187e428e9231de3483815942b466ba9cb94e889",
+      "length": 301
+    },
+    {
+      "id": "Z2VuZXJhbDpub2RlLTAwMQ::v1::record::0",
+      "parentRecordId": "general:node-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "01ca524d882f212c6d10b489ab70492b33c0e740aab7a90056d8e07a01edd039",
+      "length": 288
+    },
+    {
+      "id": "Z2VuZXJhdGlvbi0wMDE::v1::record::0",
+      "parentRecordId": "generation-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "667d38817a00e32b404baec6d0b8a96f0f125118e51131a387c380015988c59f",
+      "length": 277
+    },
+    {
+      "id": "ZG9ja2VyLTAwMQ::v1::fix-search::0",
+      "parentRecordId": "docker-001",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "fix-search",
+      "chunkIndex": 2,
+      "chunkCount": 3,
+      "contentHash": "6eba3219d8933bc74841a1faff3d8a9e30e70b78e4f125210623281e5e46639e",
+      "length": 457
+    },
+    {
+      "id": "ZG9ja2VyLTAwMQ::v1::investigation-evidence::0",
+      "parentRecordId": "docker-001",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "investigation-evidence",
+      "chunkIndex": 1,
+      "chunkCount": 3,
+      "contentHash": "3cfc93af62bde634f5515bceaa592fc00bddaf90af919a83c3f49db54c5a7a13",
+      "length": 438
+    },
+    {
+      "id": "ZG9ja2VyLTAwMQ::v1::symptoms-causes::0",
+      "parentRecordId": "docker-001",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "symptoms-causes",
+      "chunkIndex": 0,
+      "chunkCount": 3,
+      "contentHash": "156c40158c9db5cc7bee17cd695df720b724932f93350ad85300868d29065d03",
+      "length": 567
+    },
+    {
+      "id": "ZG9ja2VyLTAwMg::v1::fix-search::0",
+      "parentRecordId": "docker-002",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "fix-search",
+      "chunkIndex": 2,
+      "chunkCount": 3,
+      "contentHash": "17698fcaa28ac4f53f355ee89d0e57df8b2442c2e82af52a117659346d36a139",
+      "length": 428
+    },
+    {
+      "id": "ZG9ja2VyLTAwMg::v1::investigation-evidence::0",
+      "parentRecordId": "docker-002",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "investigation-evidence",
+      "chunkIndex": 1,
+      "chunkCount": 3,
+      "contentHash": "a42bdcb3d8693b83b35fc71652e7008fa048eff506c9596df4dd563b370e426f",
+      "length": 452
+    },
+    {
+      "id": "ZG9ja2VyLTAwMg::v1::symptoms-causes::0",
+      "parentRecordId": "docker-002",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "symptoms-causes",
+      "chunkIndex": 0,
+      "chunkCount": 3,
+      "contentHash": "0b6ed4748fe52c89cdeee5edeaeb191513f5fc4e7af4c5b4defa826bd1df7541",
+      "length": 587
+    },
+    {
+      "id": "ZGItMDA0::v1::record::0",
+      "parentRecordId": "db-004",
+      "source": "debuggingKnowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "6b77596c015c1cf72ac4eb0678be069fb2c538e8b02d2d35c6aad0bd8df71b71",
+      "length": 832
+    },
+    {
+      "id": "ZGItMDAx::v1::record::0",
+      "parentRecordId": "db-001",
+      "source": "debuggingKnowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "a487f2a869637145576b4926952c6e091e0d8b0d6c37488ca4ca57b17ee86a56",
+      "length": 914
+    },
+    {
+      "id": "ZGItMDAy::v1::record::0",
+      "parentRecordId": "db-002",
+      "source": "debuggingKnowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "c1e5259de13619f820f052827cfd8a9d34f11e20a4d7593f107af8e6d9ece658",
+      "length": 872
+    },
+    {
+      "id": "ZGVidWdnaW5nOmFzeW5jLTAwMg::v1::record::0",
+      "parentRecordId": "debugging:async-002",
+      "source": "debuggingKnowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "e51978408a54052322be539ccd5eabd10d3260fddc54a94e77d4a7e990ccaf93",
+      "length": 708
+    },
+    {
+      "id": "ZHluYW1pYy1yYWctMDAx::v1::record::0",
+      "parentRecordId": "dynamic-rag-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "ba86918df9656a57aa1fc3c73d98cc02387bea7917bc2bf87d7cafe69fa20db7",
+      "length": 276
+    },
+    {
+      "id": "ZW1iZWRkaW5ncy0wMDE::v1::record::0",
+      "parentRecordId": "embeddings-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "cc7416356fa3b1fd5d4a19da2bd3f97820e213be1f5f6319882bf6cd8be04744",
+      "length": 270
+    },
+    {
+      "id": "ZW52LTAwMQ::v1::record::0",
+      "parentRecordId": "env-001",
+      "source": "debuggingKnowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "59cecb3d0ef47991b2b3cbbd2261a1232e94fe07a492bb37edda11d0d4775d52",
+      "length": 825
+    },
+    {
+      "id": "ZW52LTAwMg::v1::record::0",
+      "parentRecordId": "env-002",
+      "source": "debuggingKnowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "f370509c799f435c2da39035fd60a1f61dfd64424a28a997167225ebda80a39c",
+      "length": 768
+    },
+    {
+      "id": "ZW52LTAwMw::v1::record::0",
+      "parentRecordId": "env-003",
+      "source": "debuggingKnowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "9c4d8974ba606474d48cfed016cf57d247e8af59a496e22d29b1a519a9c9722b",
+      "length": 767
+    },
+    {
+      "id": "ZW52LTAwNA::v1::record::0",
+      "parentRecordId": "env-004",
+      "source": "debuggingKnowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "fbed07ac640a6ee208ba504685cd189e51dd3ab240c9387f413c52d2224898e1",
+      "length": 690
+    },
+    {
+      "id": "ZW52LXZhcnMtMDAx::v1::record::0",
+      "parentRecordId": "env-vars-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "a2969009710e1b0aa0505d3fbc0466badeaf331a11fa9e93ef43d4c2b759fe61",
+      "length": 325
+    },
+    {
+      "id": "ZXhwcmVzcy0wMDE::v1::record::0",
+      "parentRecordId": "express-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "dd7738c8085df3e19b0bc8151692b19e271625a429d68f27c8c80c320dc2df81",
+      "length": 317
+    },
+    {
+      "id": "ZnJvbnRlbmQ6YXNzZXQtYmFzZQ::v1::record::0",
+      "parentRecordId": "frontend:asset-base",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "9826ee91297b04c9c36e38b594c766b0a373def71cb58d7c082d7c75c8d4c856",
+      "length": 717
+    },
+    {
+      "id": "ZnJvbnRlbmQ6ZWZmZWN0LXJhY2U::v1::record::0",
+      "parentRecordId": "frontend:effect-race",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "9e8514126566c824919ff7c8ac4a42008207f0af890c2a6ea11240d5f107fd55",
+      "length": 763
+    },
+    {
+      "id": "aGFsbHVjaW5hdGlvbi0wMDE::v1::record::0",
+      "parentRecordId": "hallucination-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "26ba7696950cc4a4f96dece8d2c6e4f478a8f118c882123546e6b51f85d35634",
+      "length": 288
+    },
+    {
+      "id": "aHR0cC1yZXEtMDAx::v1::record::0",
+      "parentRecordId": "http-req-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "69c2982f3487283c48627b645feb84eeeee298991b3bf485a0971eebe6b975e8",
+      "length": 305
+    },
+    {
+      "id": "aHR0cC1yZXMtMDAx::v1::record::0",
+      "parentRecordId": "http-res-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "e2cf8d2874486482b7a8de1ecfe6346dc6e29f6d7b6f9ef2d09e5a9328927ce1",
+      "length": 300
+    },
+    {
+      "id": "aW5mcmE6Y2ktY2FjaGUtZHJpZnQ::v1::record::0",
+      "parentRecordId": "infra:ci-cache-drift",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "2156d16a91e095de9e08337912db8634d6e4de7f4b0979d7f61975e7374fcab3",
+      "length": 689
+    },
+    {
+      "id": "anNvbi0wMDE::v1::record::0",
+      "parentRecordId": "json-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "04301ca5c78bd35b3428c07ae721f1dc65ced9fa76800fae2f2b710108ec0ee7",
+      "length": 284
+    },
+    {
+      "id": "b3BlbmFpLTAwMg::v1::record::0",
+      "parentRecordId": "openai-002",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "2c5cca08d3a0d18621be0c05f1559715da78a582332fa4d63e117c44159c07bf",
+      "length": 454
+    },
+    {
+      "id": "bGxtLTAwMQ::v1::record::0",
+      "parentRecordId": "llm-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "6687c32ca58ddb88bd58ce6dfdaeae3f89451f170e8b8d036fc549eabd7f87e9",
+      "length": 333
+    },
+    {
+      "id": "bW9uZ28tMDAx::v1::fix-search::0",
+      "parentRecordId": "mongo-001",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "fix-search",
+      "chunkIndex": 2,
+      "chunkCount": 3,
+      "contentHash": "db781cc1c33b4ab2c1d15631893d546033d9a7bae4a6d46242b662fc16dc3d50",
+      "length": 422
+    },
+    {
+      "id": "bW9uZ28tMDAx::v1::investigation-evidence::0",
+      "parentRecordId": "mongo-001",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "investigation-evidence",
+      "chunkIndex": 1,
+      "chunkCount": 3,
+      "contentHash": "e6ce92f0e64ba85367ee59df8d3f13edb849d9e86b8a14160ef6163a70ad40c0",
+      "length": 452
+    },
+    {
+      "id": "bW9uZ28tMDAx::v1::symptoms-causes::0",
+      "parentRecordId": "mongo-001",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "symptoms-causes",
+      "chunkIndex": 0,
+      "chunkCount": 3,
+      "contentHash": "3eef6c637697bbb507d767d446e25ee158b34ea6f0fa3b08a57015314d08cc99",
+      "length": 553
+    },
+    {
+      "id": "bWNwLTAwMg::v1::record::0",
+      "parentRecordId": "mcp-002",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "f8c51ef8768e03a2cf8ae88fa26743e514bd97b24e45bd04082dcb6f02e53794",
+      "length": 283
+    },
+    {
+      "id": "bWVjaGFtYXJ1LTAwMQ::v1::record::0",
+      "parentRecordId": "mechamaru-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "66949099ed35a5881492c29d578568440a4a357217e349cbf647d001102446bd",
+      "length": 358
+    },
+    {
+      "id": "bWlkLTAwMQ::v1::record::0",
+      "parentRecordId": "mid-001",
+      "source": "debuggingKnowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "913e7ea31eb6b2c40909b4b2302b6554891d87ba6ed2adf84b70dca81d851e49",
+      "length": 820
+    },
+    {
+      "id": "bWlkLTAwMg::v1::record::0",
+      "parentRecordId": "mid-002",
+      "source": "debuggingKnowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "f0075e0718572acab88e609aad4787afc1ceb6d5ac27a79fddc6a7a176c58a88",
+      "length": 812
+    },
+    {
+      "id": "bWlkLTAwMw::v1::record::0",
+      "parentRecordId": "mid-003",
+      "source": "debuggingKnowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "ab8713ecbb45795f4adde76cf0e4381e61a49a3de51f3c1ffedeb4b193470edf",
+      "length": 791
+    },
+    {
+      "id": "bWlkLTAwNA::v1::record::0",
+      "parentRecordId": "mid-004",
+      "source": "debuggingKnowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "b653d31edc369b803a93151c3586858c1b1b04b7437d9c64ec532028732da442",
+      "length": 705
+    },
+    {
+      "id": "bWlkZGxld2FyZS0wMDE::v1::record::0",
+      "parentRecordId": "middleware-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "d72c3e223e34d2e45d0b26ec852a8666a85940881593b89b54a93a2356e9b656",
+      "length": 296
+    },
+    {
+      "id": "bWwtMDAx::v1::record::0",
+      "parentRecordId": "ml-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "0782170c27672895d73629af400d77ce7ee4d03fac64e8f3d6e2bfe6be71f002",
+      "length": 307
+    },
+    {
+      "id": "bm9kZS0wMDE::v1::fix-search::0",
+      "parentRecordId": "node-001",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "fix-search",
+      "chunkIndex": 2,
+      "chunkCount": 3,
+      "contentHash": "efc5cee00323518f1cc4436f099ca9892748481da794eb9958d55320de068ac9",
+      "length": 410
+    },
+    {
+      "id": "bm9kZS0wMDE::v1::investigation-evidence::0",
+      "parentRecordId": "node-001",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "investigation-evidence",
+      "chunkIndex": 1,
+      "chunkCount": 3,
+      "contentHash": "562b67a8f8622ab8ba337e08bdef94b0c7a4e6320eb65f63b16b84d433732c6e",
+      "length": 444
+    },
+    {
+      "id": "bm9kZS0wMDE::v1::symptoms-causes::0",
+      "parentRecordId": "node-001",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "symptoms-causes",
+      "chunkIndex": 0,
+      "chunkCount": 3,
+      "contentHash": "9c4da73f758d510e2f4188a825790019a97c812eb0ef96f6e7e673f3b904ff67",
+      "length": 552
+    },
+    {
+      "id": "bm9kZS0wMDI::v1::fix-search::0",
+      "parentRecordId": "node-002",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "fix-search",
+      "chunkIndex": 2,
+      "chunkCount": 3,
+      "contentHash": "bcd69bca78cae417cfa0bfe658727d56dc73ba396c706027048c6f21532bb55f",
+      "length": 458
+    },
+    {
+      "id": "bm9kZS0wMDI::v1::investigation-evidence::0",
+      "parentRecordId": "node-002",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "investigation-evidence",
+      "chunkIndex": 1,
+      "chunkCount": 3,
+      "contentHash": "ab467161dfbc9ac4821d134975ce2f27bb25bf9806832aef58f401d9fc037eeb",
+      "length": 487
+    },
+    {
+      "id": "bm9kZS0wMDI::v1::symptoms-causes::0",
+      "parentRecordId": "node-002",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "symptoms-causes",
+      "chunkIndex": 0,
+      "chunkCount": 3,
+      "contentHash": "3e2b5d00c270d1e2d41359c6245c7b57f80497446631f4aee18078dc7b36862a",
+      "length": 615
+    },
+    {
+      "id": "bm9kZS0wMDM::v1::record::0",
+      "parentRecordId": "node-003",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "500081bc28f9a1ec33e3588db4a179e21b4ff111bfe89487797c36dede4cb9e0",
+      "length": 1150
+    },
+    {
+      "id": "bmV0LTAwMQ::v1::fix-search::0",
+      "parentRecordId": "net-001",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "fix-search",
+      "chunkIndex": 2,
+      "chunkCount": 3,
+      "contentHash": "69ae0c8cb999d8ce9e562d5b83de41dfad2bbcf0f0eac76228defbfae7251904",
+      "length": 404
+    },
+    {
+      "id": "bmV0LTAwMQ::v1::investigation-evidence::0",
+      "parentRecordId": "net-001",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "investigation-evidence",
+      "chunkIndex": 1,
+      "chunkCount": 3,
+      "contentHash": "e342e4303043b0be224d19964041506a93020d0b75e1448283e5c674fea2416b",
+      "length": 449
+    },
+    {
+      "id": "bmV0LTAwMQ::v1::symptoms-causes::0",
+      "parentRecordId": "net-001",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "symptoms-causes",
+      "chunkIndex": 0,
+      "chunkCount": 3,
+      "contentHash": "a6d47a5c8ab884f19d2baee6364044812f97b62181b15f843c1661543f6c5624",
+      "length": 593
+    },
+    {
+      "id": "c2VtYW50aWMtMDAx::v1::record::0",
+      "parentRecordId": "semantic-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "c3a3db51a7b272082fb91b5c885daf6b09dae94127d443a8d6304c1865e3cb99",
+      "length": 301
+    },
+    {
+      "id": "cGctMDAx::v1::fix-search::0",
+      "parentRecordId": "pg-001",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "fix-search",
+      "chunkIndex": 2,
+      "chunkCount": 3,
+      "contentHash": "ab9ced7d439691e223a7f336de526be595578d962e42e503d993f4a0245652b9",
+      "length": 477
+    },
+    {
+      "id": "cGctMDAx::v1::investigation-evidence::0",
+      "parentRecordId": "pg-001",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "investigation-evidence",
+      "chunkIndex": 1,
+      "chunkCount": 3,
+      "contentHash": "294e25337331860ea728b919fdad4f1eba765684e8aa576e4eb79bf6080d5f02",
+      "length": 643
+    },
+    {
+      "id": "cGctMDAx::v1::symptoms-causes::0",
+      "parentRecordId": "pg-001",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "symptoms-causes",
+      "chunkIndex": 0,
+      "chunkCount": 3,
+      "contentHash": "9f9ebae6ed04bbe62b6b1d03fe1c8442b86ce8047a0f060a22a3d4b53ca7fbab",
+      "length": 796
+    },
+    {
+      "id": "cGctMDAy::v1::fix-search::0",
+      "parentRecordId": "pg-002",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "fix-search",
+      "chunkIndex": 2,
+      "chunkCount": 3,
+      "contentHash": "dd3113ab8ee877019b0691c994a8ee4d584f3377fbc6c753d65003ad993b2856",
+      "length": 424
+    },
+    {
+      "id": "cGctMDAy::v1::investigation-evidence::0",
+      "parentRecordId": "pg-002",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "investigation-evidence",
+      "chunkIndex": 1,
+      "chunkCount": 3,
+      "contentHash": "fad6a25252084861ca14ebf4858eb0cbd5b2a09f785ff9725756dbc2b4d5cf3d",
+      "length": 496
+    },
+    {
+      "id": "cGctMDAy::v1::symptoms-causes::0",
+      "parentRecordId": "pg-002",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "symptoms-causes",
+      "chunkIndex": 0,
+      "chunkCount": 3,
+      "contentHash": "13202d585f0d18ef8fd416f8d9532b124f4911494994328e38bfe5c656c3fcff",
+      "length": 472
+    },
+    {
+      "id": "cGctMDAz::v1::fix-search::0",
+      "parentRecordId": "pg-003",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "fix-search",
+      "chunkIndex": 2,
+      "chunkCount": 3,
+      "contentHash": "6f99096d7865edc03d1ac4eecba0da5e3dbb77b23831e3c164f6e2a7f7392bc9",
+      "length": 465
+    },
+    {
+      "id": "cGctMDAz::v1::investigation-evidence::0",
+      "parentRecordId": "pg-003",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "investigation-evidence",
+      "chunkIndex": 1,
+      "chunkCount": 3,
+      "contentHash": "6fc4cdc8ff1a006bb93c09416b5275760cd53572be4ebf3f67c5c647eba4ec13",
+      "length": 485
+    },
+    {
+      "id": "cGctMDAz::v1::symptoms-causes::0",
+      "parentRecordId": "pg-003",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "symptoms-causes",
+      "chunkIndex": 0,
+      "chunkCount": 3,
+      "contentHash": "f2f7aba27934574a3bf6dcb3ddc01cc0794225bdbd3e1b064bf68dc6948f62a5",
+      "length": 498
+    },
+    {
+      "id": "cHJvamVjdDpldmFsdWF0aW9u::v1::record::0",
+      "parentRecordId": "project:evaluation",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "dd03686cd446043ffe375ee340d8209d90969d66c8a21f0aafd2780c08e76a5a",
+      "length": 517
+    },
+    {
+      "id": "cHJvamVjdDpwZXJzaXN0ZW5jZQ::v1::record::0",
+      "parentRecordId": "project:persistence",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "57b5180c58e25d631a28a8961fe34a3b0f52ab2094a8fa33bd33eddc6e890619",
+      "length": 527
+    },
+    {
+      "id": "cHJvbXB0LWVuZy0wMDE::v1::record::0",
+      "parentRecordId": "prompt-eng-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "11eed2e642a53def65b529e866471b4bcbc433b0c979eda91ba21d5066ebce17",
+      "length": 320
+    },
+    {
+      "id": "cmFnLTAwMg::v1::record::0",
+      "parentRecordId": "rag-002",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "544129b2edeedda3740d1d5391e2c23b1b85caca235d9441d65a0b347b2fc494",
+      "length": 288
+    },
+    {
+      "id": "cmV0cmlldmFsLTAwMQ::v1::record::0",
+      "parentRecordId": "retrieval-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "af9b5c83b0f1fd010755af4fe08e0fb2ddac89a71b21bee854d07e6be22c1f02",
+      "length": 292
+    },
+    {
+      "id": "cmV0cmlldmFsOmVtcHR5LXZlY3Rvcg::v1::record::0",
+      "parentRecordId": "retrieval:empty-vector",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "5e36391da63e72c0d763472c1357064074dfd1da159e6ffa470bba2a0d0d45fd",
+      "length": 972
+    },
+    {
+      "id": "cmVhY3QtMDAx::v1::record::0",
+      "parentRecordId": "react-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "9e1b6f7771ded04974d9f3597096e07f578af8579119e28306c95b1f32850261",
+      "length": 292
+    },
+    {
+      "id": "cmVkaXMtMDAx::v1::fix-search::0",
+      "parentRecordId": "redis-001",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "fix-search",
+      "chunkIndex": 2,
+      "chunkCount": 3,
+      "contentHash": "efae9e93315dd9fec657d3a3e1083181915667c900f47711cfc703e9ffb58842",
+      "length": 389
+    },
+    {
+      "id": "cmVkaXMtMDAx::v1::investigation-evidence::0",
+      "parentRecordId": "redis-001",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "investigation-evidence",
+      "chunkIndex": 1,
+      "chunkCount": 3,
+      "contentHash": "a20e1acd3b8221420ef6c3d832e5f82c8a279d09dddb3ae57d7fbec0c8893ef9",
+      "length": 456
+    },
+    {
+      "id": "cmVkaXMtMDAx::v1::symptoms-causes::0",
+      "parentRecordId": "redis-001",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "symptoms-causes",
+      "chunkIndex": 0,
+      "chunkCount": 3,
+      "contentHash": "f7726f09cc7cebc8aecb162222124b61b7e94a6be837ba86ee883e1ea1f1f7f7",
+      "length": 549
+    },
+    {
+      "id": "cmVkaXMtMDAy::v1::fix-search::0",
+      "parentRecordId": "redis-002",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "fix-search",
+      "chunkIndex": 2,
+      "chunkCount": 3,
+      "contentHash": "0b9f72bbad231528860c45ec0c101129559d3d2d1d22255cb513d8d13edb7f29",
+      "length": 423
+    },
+    {
+      "id": "cmVkaXMtMDAy::v1::investigation-evidence::0",
+      "parentRecordId": "redis-002",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "investigation-evidence",
+      "chunkIndex": 1,
+      "chunkCount": 3,
+      "contentHash": "2104de345a687765280532384fd5fd13d0b0775f079296c3df19a5edb289f8fa",
+      "length": 414
+    },
+    {
+      "id": "cmVkaXMtMDAy::v1::symptoms-causes::0",
+      "parentRecordId": "redis-002",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "symptoms-causes",
+      "chunkIndex": 0,
+      "chunkCount": 3,
+      "contentHash": "39aa248d6e4c612c2e01730c7ce3e6907296104ba009aa9f56713a12b378d6d4",
+      "length": 549
+    },
+    {
+      "id": "cmVzdC0wMDE::v1::record::0",
+      "parentRecordId": "rest-001",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "3addc82f85a85831a467f0089683f7fc5de75eb3091e7e71a9d264de25bce76c",
+      "length": 1099
+    },
+    {
+      "id": "cmVzdC0wMDI::v1::fix-search::0",
+      "parentRecordId": "rest-002",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "fix-search",
+      "chunkIndex": 2,
+      "chunkCount": 3,
+      "contentHash": "9b2586642c16e772408940b64c0e07340b2518154af000173a7400683c701ae9",
+      "length": 459
+    },
+    {
+      "id": "cmVzdC0wMDI::v1::investigation-evidence::0",
+      "parentRecordId": "rest-002",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "investigation-evidence",
+      "chunkIndex": 1,
+      "chunkCount": 3,
+      "contentHash": "751faab2ef445afacca63f18d04e02c6e774aeb76f940d4046a8da246419de89",
+      "length": 475
+    },
+    {
+      "id": "cmVzdC0wMDI::v1::symptoms-causes::0",
+      "parentRecordId": "rest-002",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "symptoms-causes",
+      "chunkIndex": 0,
+      "chunkCount": 3,
+      "contentHash": "548344aee3430176df08b62bc403b3f6143999bc1804a2cf2849aa00c84ae737",
+      "length": 479
+    },
+    {
+      "id": "cmVzdC1hcGktMDAx::v1::record::0",
+      "parentRecordId": "rest-api-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "1535b876f1803ec855cb5cd8eea3c666e845b4d92b552dacf823ac70096813e4",
+      "length": 295
+    },
+    {
+      "id": "d3MtMDAx::v1::fix-search::0",
+      "parentRecordId": "ws-001",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "fix-search",
+      "chunkIndex": 2,
+      "chunkCount": 3,
+      "contentHash": "1c6ee789eb72c9b18507fd96d12e4c3599fd0c7505c9f544ac532e81bcdc99d0",
+      "length": 441
+    },
+    {
+      "id": "d3MtMDAx::v1::investigation-evidence::0",
+      "parentRecordId": "ws-001",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "investigation-evidence",
+      "chunkIndex": 1,
+      "chunkCount": 3,
+      "contentHash": "5b1709d0c39df0985564de2682386889c06717f8c196013ac85984208a03f2a3",
+      "length": 459
+    },
+    {
+      "id": "d3MtMDAx::v1::symptoms-causes::0",
+      "parentRecordId": "ws-001",
+      "source": "backendKnowledgeBase.json",
+      "sectionType": "symptoms-causes",
+      "chunkIndex": 0,
+      "chunkCount": 3,
+      "contentHash": "4dd276f9764ed41b80b8946042d8c724870cea05ca1ea73b98b9bb5552b0cab2",
+      "length": 607
+    },
+    {
+      "id": "dG9rZW5zLTAwMQ::v1::record::0",
+      "parentRecordId": "tokens-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "d984be6cf464b936fed1cbac5b3312650403c28bd2745cbcc4a65852683a0b10",
+      "length": 259
+    },
+    {
+      "id": "dG9vbC1jYWxsaW5nLTAwMQ::v1::record::0",
+      "parentRecordId": "tool-calling-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "f216fb5fd78b341fe13b2a6a1b521834620fff13f9a00463c54be836c724d036",
+      "length": 301
+    },
+    {
+      "id": "dmVjdG9yLWRiLTAwMQ::v1::record::0",
+      "parentRecordId": "vector-db-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "597252298ee78161fb808ab9ff094aed49ab6861fdd2f2c0116623ac8383b066",
+      "length": 309
+    },
+    {
+      "id": "dml0ZS0wMDE::v1::record::0",
+      "parentRecordId": "vite-001",
+      "source": "knowledgeBase.json",
+      "sectionType": "record",
+      "chunkIndex": 0,
+      "chunkCount": 1,
+      "contentHash": "e7ab389369dac648c75e9c5eb480ae36876244b60b20e543935e55f9a2caabb7",
+      "length": 375
+    }
+  ]
+}

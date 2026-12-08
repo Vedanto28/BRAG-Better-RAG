@@ -10,6 +10,8 @@
     "ingest:rag": "node src/rag/ingest.js",
     "validate:knowledge": "node src/rag/validateKnowledge.js",
     "test:knowledge": "node --test test/testKnowledgeGovernance.js",
+    "test:chunking": "node --test test/testStructureAwareChunking.js",
+    "preview:chunks": "node src/rag/previewChunks.js",
     "test": "node test/testProviderRouterAndSecurity.js && node test/testHybridRagRetrieval.js && node test/testDiagnosticQualityAndAdaptiveLength.js && node test/testMcpEvidenceLayer.js && node test/testAuthenticationAndOwnership.js && node test/testReliabilityAndPerformance.js",
     "test:phase2": "node test/testProviderRouterAndSecurity.js",
     "test:phase3": "node test/testHybridRagRetrieval.js",
