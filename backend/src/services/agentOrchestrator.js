@@ -238,6 +238,8 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
   let signal = undefined;
   let userCredentials = {};
   let conversationHistory = null;
+  // Local harness injection only. HTTP callers do not forward this option.
+  let experimentalIntegration = null;
   if (optionsOrSignal && typeof optionsOrSignal === 'object') {
     if (optionsOrSignal.aborted !== undefined || typeof optionsOrSignal.addEventListener === 'function') {
       signal = optionsOrSignal;
@@ -245,6 +247,7 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
       signal = optionsOrSignal.signal;
       userCredentials = optionsOrSignal.userCredentials || {};
       conversationHistory = optionsOrSignal.conversationHistory || null;
+      experimentalIntegration = optionsOrSignal.experimentalIntegration || null;
     }
   }
 
@@ -268,18 +271,26 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
   }
 
   console.log(`[Orchestrator] Retrieving static RAG context for query: "${trimmedMessage}"`);
-  const context = await retrieveContext(trimmedMessage);
+  if (experimentalIntegration && (typeof experimentalIntegration.retrieve !== 'function' || typeof experimentalIntegration.generate !== 'function')) {
+    throw new Error('Explicit experimental retrieval and generation functions are required.');
+  }
+  const context = await (experimentalIntegration?.retrieve || retrieveContext)(trimmedMessage, { signal });
+  if (experimentalIntegration && context.experimental !== true) throw new Error('Experimental retrieval contract required.');
+  const generateForRequest = experimentalIntegration?.generate || generateResponse;
+  const fallbackForRequest = () => experimentalIntegration
+    ? `Curated knowledge guidance (not observed repository evidence):\n\n${contextText || 'No relevant curated knowledge was retrieved.'}`
+    : buildDeterministicFallback(trimmedMessage, contextText, mode === "normal_chat" ? [] : debuggingMatches, generalMatches);
   
   const generalMatches = context.chunks.filter(chunk => !isDiagnosticChunk(chunk)).map(chunk => ({
     id: chunk.id, topic: chunk.metadata.topic || chunk.id,
-    content: chunk.metadata.content || chunk.chunk_text
+    content: experimentalIntegration ? chunk.chunk_text : (chunk.metadata.content || chunk.chunk_text)
   }));
   const debuggingMatches = context.chunks.filter(isDiagnosticChunk).map(chunk => ({
     id: chunk.id, category: chunk.category,
-    symptoms: Array.isArray(chunk.metadata.symptoms) ? chunk.metadata.symptoms : [],
-    commonCauses: Array.isArray(chunk.metadata.commonCauses) ? chunk.metadata.commonCauses : [],
-    investigationSteps: Array.isArray(chunk.metadata.investigationSteps) ? chunk.metadata.investigationSteps : [],
-    codeSearchHints: Array.isArray(chunk.metadata.codeSearchHints) ? chunk.metadata.codeSearchHints : []
+    symptoms: !experimentalIntegration && Array.isArray(chunk.metadata.symptoms) ? chunk.metadata.symptoms : [],
+    commonCauses: !experimentalIntegration && Array.isArray(chunk.metadata.commonCauses) ? chunk.metadata.commonCauses : [],
+    investigationSteps: !experimentalIntegration && Array.isArray(chunk.metadata.investigationSteps) ? chunk.metadata.investigationSteps : [],
+    codeSearchHints: !experimentalIntegration && Array.isArray(chunk.metadata.codeSearchHints) ? chunk.metadata.codeSearchHints : []
   }));
   const contextText = assembleRetrievedContext(context, AI_CONFIG.MAX_CONTEXT_CHARS);
   const contextFound = Boolean(contextText);
@@ -296,6 +307,9 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
   // entirely (no tool init, no connection cost).
   const mode = routeRequest(trimmedMessage, debuggingMatches);
   const needsTool = mode !== "normal_chat" && mode !== "knowledge_debugging";
+  if (experimentalIntegration && needsTool) {
+    throw new Error('Experimental knowledge harness does not run repository or MCP investigations.');
+  }
   tPlanningMs = Date.now() - tPlanningStart;
 
   // 1. Initial complexity classification based on query shape & mode
@@ -338,7 +352,7 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
     console.log(`[Orchestrator] Question classified as ${mode} (Complexity: ${activeComplexity.level}, MaxTokens: ${activeComplexity.maxTokens}). Bypassing MCP tools.`);
     try {
       const tLlmStart = Date.now();
-      const result = await generateResponse({
+      const result = await generateForRequest({
         messages: sessionMessages,
         systemPrompt: fullSystemPrompt,
         tools: [],
@@ -354,7 +368,7 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
       responseProvider = result.provider;
     } catch (error) {
       console.error("[Orchestrator] Normal chat LLM error, triggering deterministic fallback:", error.message || error);
-      finalAnswer = buildDeterministicFallback(trimmedMessage, contextText, mode === "normal_chat" ? [] : debuggingMatches, generalMatches);
+      finalAnswer = fallbackForRequest();
       responseProvider = "fallback";
     }
   } else {
@@ -390,7 +404,7 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
         });
 
         const tLlmStart = Date.now();
-        const result = await generateResponse({
+        const result = await generateForRequest({
           messages: sessionMessages,
           systemPrompt: fullSystemPrompt,
           tools: mcpTools,
@@ -560,7 +574,7 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
       }
     } catch (error) {
       console.error("[Orchestrator] Agent loop error, triggering deterministic fallback:", error.message || error);
-      finalAnswer = buildDeterministicFallback(trimmedMessage, contextText, mode === "normal_chat" ? [] : debuggingMatches, generalMatches);
+      finalAnswer = fallbackForRequest();
       responseProvider = "fallback";
     }
   }

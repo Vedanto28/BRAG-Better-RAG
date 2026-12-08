@@ -1,0 +1,14 @@
+{
+  "version": "3c-fixed-before-evaluation-1",
+  "labelPolicy": "Original reviewed-target labels are not exhaustive. Hit/MRR measure known targets; precision, recall and nDCG are unavailable without complete judgments. No labels were generated from rankings.",
+  "development": ["meta-01", "meta-02", "meta-03", "meta-07", "meta-08", "meta-11", "meta-12", "meta-13", "meta-17", "meta-18", "meta-19", "meta-20", "meta-27"],
+  "heldOut": ["meta-04", "meta-05", "meta-14", "meta-15", "meta-16", "meta-21", "meta-22", "meta-23", "meta-24", "meta-25", "meta-26", "meta-28"],
+  "ambiguous": ["meta-06", "meta-29"],
+  "noRelevant": ["meta-09", "meta-10", "meta-30"],
+  "topicGroups": [
+    ["meta-01", "meta-17", "meta-18"], ["meta-11", "meta-12", "meta-13"],
+    ["meta-14", "meta-15", "meta-16"], ["meta-04", "meta-21", "meta-22"],
+    ["meta-19", "meta-20"], ["meta-24", "meta-25"]
+  ],
+  "note": "Related siblings and Docker queries stay in one split. Generic timeouts/login are quarantined. Broad conceptual overlap across the small corpus remains; this is a fixed comparison, not evidence of generalization or tuning on unseen data."
+}
