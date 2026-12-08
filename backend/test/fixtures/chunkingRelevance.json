@@ -1,0 +1,12 @@
+[
+  {"query":"SQLSTATE 40P01","kind":"exact-error","relevantParentIds":["pg-002"],"rationale":"The record explicitly diagnoses PostgreSQL deadlocks with SQLSTATE 40P01."},
+  {"query":"PayloadTooLargeError","kind":"exact-error","relevantParentIds":["rest-001","mid-004"],"rationale":"Both describe parser size rejection; rest-001 names the exact error."},
+  {"query":"What are embeddings?","kind":"conceptual","relevantParentIds":["embeddings-001"],"rationale":"The general embedding definition answers the concept; BRAG configuration is not required."},
+  {"query":"Redis cache stampede","kind":"diagnostic","relevantParentIds":["redis-002"],"rationale":"Synchronized cache expiry and concurrent misses are the targeted failure pattern."},
+  {"query":"React stale response cleanup","kind":"diagnostic","relevantParentIds":["frontend:effect-race"],"rationale":"The Effect race record covers obsolete requests overwriting state and cleanup."},
+  {"query":"timeout","kind":"ambiguous","relevantParentIds":["pg-001","db-002","net-001","mongo-001","ws-001","redis-001"],"rationale":"Multiple network, pool, replication and heartbeat timeouts are plausible; no single root cause follows from this query."},
+  {"query":"BRAG investigation persistence","kind":"project","relevantParentIds":["project:persistence","brag-arch-001"],"rationale":"Both explain the implemented PostgreSQL investigation persistence path."},
+  {"query":"EADDRINUSE","kind":"exact-error","relevantParentIds":["node-003"],"rationale":"This diagnostic describes listener port conflicts."},
+  {"query":"banana telescope sonnet","kind":"irrelevant","relevantParentIds":[],"rationale":"No governed record addresses this combination."},
+  {"query":"What is the weather in Oslo?","kind":"irrelevant","relevantParentIds":[],"rationale":"The software investigation corpus contains no weather data."}
+]

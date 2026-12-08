@@ -1,0 +1,613 @@
+{
+  "commit": "4c113c67801613e48f4515cb651235998e8adda5",
+  "recordCounts": {
+    "backendKnowledgeBase.json": 23,
+    "debuggingKnowledgeBase.json": 21,
+    "knowledgeBase.json": 44
+  },
+  "chunkCount": 88,
+  "min": 226,
+  "median": 544.5,
+  "average": 611.4204545454545,
+  "max": 1611,
+  "totalCharacters": 53805,
+  "largest": "auth-005",
+  "records": [
+    {
+      "id": "rest-001",
+      "source": "backendKnowledgeBase.json",
+      "title": "HTTP 413 Payload Too Large / Request Entity Too Large",
+      "length": 958
+    },
+    {
+      "id": "rest-002",
+      "source": "backendKnowledgeBase.json",
+      "title": "Non-Idempotent Retry Storms & Duplicate Side Effects",
+      "length": 1123
+    },
+    {
+      "id": "auth-005",
+      "source": "backendKnowledgeBase.json",
+      "title": "JWT Token Signature Verification Failure / Secret Mismatch",
+      "length": 1611
+    },
+    {
+      "id": "auth-006",
+      "source": "backendKnowledgeBase.json",
+      "title": "CORS Preflight (OPTIONS) 401/403 Blocking Authenticated Requests",
+      "length": 1175
+    },
+    {
+      "id": "pg-001",
+      "source": "backendKnowledgeBase.json",
+      "title": "PostgreSQL Connection Pool Exhaustion & Client Timeout",
+      "length": 1597
+    },
+    {
+      "id": "pg-002",
+      "source": "backendKnowledgeBase.json",
+      "title": "PostgreSQL Transaction Deadlock Detected (40P01)",
+      "length": 1106
+    },
+    {
+      "id": "pg-003",
+      "source": "backendKnowledgeBase.json",
+      "title": "PostgreSQL DNS Resolution & SSL SNI Failure (ENOTFOUND / Servername)",
+      "length": 1095
+    },
+    {
+      "id": "redis-001",
+      "source": "backendKnowledgeBase.json",
+      "title": "Redis Connection Refused / Command Timeout / ECONNREFUSED",
+      "length": 1099
+    },
+    {
+      "id": "redis-002",
+      "source": "backendKnowledgeBase.json",
+      "title": "Cache Stampede / Thundering Herd on TTL Expiration",
+      "length": 1116
+    },
+    {
+      "id": "mongo-001",
+      "source": "backendKnowledgeBase.json",
+      "title": "MongoDB Write Concern Timeout / Buffering Timed Out",
+      "length": 1124
+    },
+    {
+      "id": "node-001",
+      "source": "backendKnowledgeBase.json",
+      "title": "Node.js Event Loop Lag & CPU-Bound Blocking Operations",
+      "length": 1110
+    },
+    {
+      "id": "node-002",
+      "source": "backendKnowledgeBase.json",
+      "title": "Process Heap Out of Memory (OOM) & Garbage Collection Thrashing",
+      "length": 1237
+    },
+    {
+      "id": "node-003",
+      "source": "backendKnowledgeBase.json",
+      "title": "Port Conflict / EADDRINUSE Error on Server Startup",
+      "length": 1036
+    },
+    {
+      "id": "async-001",
+      "source": "backendKnowledgeBase.json",
+      "title": "Unhandled Promise Rejections in Background Tasks & Process Crash",
+      "length": 1461
+    },
+    {
+      "id": "async-002",
+      "source": "backendKnowledgeBase.json",
+      "title": "Concurrent Async State Mutation Race Conditions",
+      "length": 1072
+    },
+    {
+      "id": "net-001",
+      "source": "backendKnowledgeBase.json",
+      "title": "ECONNRESET / Socket Hang Up on Upstream HTTP Service",
+      "length": 1158
+    },
+    {
+      "id": "docker-001",
+      "source": "backendKnowledgeBase.json",
+      "title": "Container Exit Code 137 (OOMKilled) & Memory Limit Exceeded",
+      "length": 1149
+    },
+    {
+      "id": "docker-002",
+      "source": "backendKnowledgeBase.json",
+      "title": "Docker Host Resolution Failure (Connecting to localhost inside Container)",
+      "length": 1115
+    },
+    {
+      "id": "ws-001",
+      "source": "backendKnowledgeBase.json",
+      "title": "WebSocket Connection Drops & Heartbeat Timeout (Silent Disconnect)",
+      "length": 1178
+    },
+    {
+      "id": "frontend:effect-race",
+      "source": "backendKnowledgeBase.json",
+      "title": "React Effect request race and cleanup",
+      "length": 659
+    },
+    {
+      "id": "frontend:asset-base",
+      "source": "backendKnowledgeBase.json",
+      "title": "Vite deployed asset path failure",
+      "length": 629
+    },
+    {
+      "id": "infra:ci-cache-drift",
+      "source": "backendKnowledgeBase.json",
+      "title": "Dependency cache and lockfile drift in CI",
+      "length": 591
+    },
+    {
+      "id": "retrieval:empty-vector",
+      "source": "backendKnowledgeBase.json",
+      "title": "Empty vector retrieval versus unavailable vector store",
+      "length": 835
+    },
+    {
+      "id": "auth-002",
+      "source": "debuggingKnowledgeBase.json",
+      "title": "Expired Token",
+      "length": 660
+    },
+    {
+      "id": "auth-003",
+      "source": "debuggingKnowledgeBase.json",
+      "title": "Missing Authentication Token",
+      "length": 816
+    },
+    {
+      "id": "auth-004",
+      "source": "debuggingKnowledgeBase.json",
+      "title": "Authorization Middleware Failure",
+      "length": 736
+    },
+    {
+      "id": "db-001",
+      "source": "debuggingKnowledgeBase.json",
+      "title": "Econnrefused Database Connection",
+      "length": 802
+    },
+    {
+      "id": "db-002",
+      "source": "debuggingKnowledgeBase.json",
+      "title": "Database Connection Timeout",
+      "length": 762
+    },
+    {
+      "id": "db-004",
+      "source": "debuggingKnowledgeBase.json",
+      "title": "Client Used Before Initialization",
+      "length": 720
+    },
+    {
+      "id": "cors-001",
+      "source": "debuggingKnowledgeBase.json",
+      "title": "Missing Allow-Origin Header",
+      "length": 720
+    },
+    {
+      "id": "cors-002",
+      "source": "debuggingKnowledgeBase.json",
+      "title": "Origin Mismatch Cors",
+      "length": 664
+    },
+    {
+      "id": "cors-003",
+      "source": "debuggingKnowledgeBase.json",
+      "title": "Failed Options Preflight Cors",
+      "length": 789
+    },
+    {
+      "id": "cors-004",
+      "source": "debuggingKnowledgeBase.json",
+      "title": "Credentials Mismatch Cors",
+      "length": 801
+    },
+    {
+      "id": "env-001",
+      "source": "debuggingKnowledgeBase.json",
+      "title": "Missing Env Variable",
+      "length": 732
+    },
+    {
+      "id": "env-002",
+      "source": "debuggingKnowledgeBase.json",
+      "title": "Incorrect Env Path",
+      "length": 677
+    },
+    {
+      "id": "env-003",
+      "source": "debuggingKnowledgeBase.json",
+      "title": "Dotenv Loaded Too Late",
+      "length": 670
+    },
+    {
+      "id": "env-004",
+      "source": "debuggingKnowledgeBase.json",
+      "title": "Variable-Name Mismatch Env",
+      "length": 604
+    },
+    {
+      "id": "debugging:async-002",
+      "source": "debuggingKnowledgeBase.json",
+      "title": "Missing Await In Async Function",
+      "length": 616
+    },
+    {
+      "id": "async-003",
+      "source": "debuggingKnowledgeBase.json",
+      "title": "Rejected Promise Not Propagated",
+      "length": 631
+    },
+    {
+      "id": "async-004",
+      "source": "debuggingKnowledgeBase.json",
+      "title": "Async Express Handler Failure",
+      "length": 973
+    },
+    {
+      "id": "mid-001",
+      "source": "debuggingKnowledgeBase.json",
+      "title": "Incorrect Middleware Order",
+      "length": 710
+    },
+    {
+      "id": "mid-002",
+      "source": "debuggingKnowledgeBase.json",
+      "title": "Invalid Error-Handler Signature",
+      "length": 710
+    },
+    {
+      "id": "mid-003",
+      "source": "debuggingKnowledgeBase.json",
+      "title": "Auth Middleware On Wrong Route",
+      "length": 685
+    },
+    {
+      "id": "mid-004",
+      "source": "debuggingKnowledgeBase.json",
+      "title": "Missing Late Body Parser",
+      "length": 619
+    },
+    {
+      "id": "brag-001",
+      "source": "knowledgeBase.json",
+      "title": "BRAG investigation platform",
+      "length": 335
+    },
+    {
+      "id": "mechamaru-001",
+      "source": "knowledgeBase.json",
+      "title": "Mechamaru",
+      "length": 323
+    },
+    {
+      "id": "brag-arch-001",
+      "source": "knowledgeBase.json",
+      "title": "BRAG architecture",
+      "length": 440
+    },
+    {
+      "id": "brag-cap-001",
+      "source": "knowledgeBase.json",
+      "title": "Implemented capabilities and verification scope",
+      "length": 439
+    },
+    {
+      "id": "brag-lim-001",
+      "source": "knowledgeBase.json",
+      "title": "Known implementation limits",
+      "length": 446
+    },
+    {
+      "id": "brag-rag-001",
+      "source": "knowledgeBase.json",
+      "title": "Canonical hybrid retrieval contract",
+      "length": 498
+    },
+    {
+      "id": "brag-orch-001",
+      "source": "knowledgeBase.json",
+      "title": "Mechamaru context assembly",
+      "length": 405
+    },
+    {
+      "id": "brag-prov-001",
+      "source": "knowledgeBase.json",
+      "title": "Provider routing",
+      "length": 426
+    },
+    {
+      "id": "brag-mcp-001",
+      "source": "knowledgeBase.json",
+      "title": "MCP evidence integration",
+      "length": 445
+    },
+    {
+      "id": "ai-001",
+      "source": "knowledgeBase.json",
+      "title": "artificial intelligence",
+      "length": 279
+    },
+    {
+      "id": "ml-001",
+      "source": "knowledgeBase.json",
+      "title": "machine learning",
+      "length": 258
+    },
+    {
+      "id": "llm-001",
+      "source": "knowledgeBase.json",
+      "title": "large language models",
+      "length": 275
+    },
+    {
+      "id": "rag-002",
+      "source": "knowledgeBase.json",
+      "title": "RAG",
+      "length": 265
+    },
+    {
+      "id": "retrieval-001",
+      "source": "knowledgeBase.json",
+      "title": "retrieval",
+      "length": 257
+    },
+    {
+      "id": "augmentation-001",
+      "source": "knowledgeBase.json",
+      "title": "augmentation",
+      "length": 231
+    },
+    {
+      "id": "generation-001",
+      "source": "knowledgeBase.json",
+      "title": "generation",
+      "length": 240
+    },
+    {
+      "id": "hallucination-001",
+      "source": "knowledgeBase.json",
+      "title": "hallucination",
+      "length": 245
+    },
+    {
+      "id": "prompt-eng-001",
+      "source": "knowledgeBase.json",
+      "title": "prompt engineering",
+      "length": 267
+    },
+    {
+      "id": "context-win-001",
+      "source": "knowledgeBase.json",
+      "title": "context window",
+      "length": 361
+    },
+    {
+      "id": "tokens-001",
+      "source": "knowledgeBase.json",
+      "title": "tokens",
+      "length": 230
+    },
+    {
+      "id": "embeddings-001",
+      "source": "knowledgeBase.json",
+      "title": "embeddings",
+      "length": 233
+    },
+    {
+      "id": "semantic-001",
+      "source": "knowledgeBase.json",
+      "title": "semantic search",
+      "length": 254
+    },
+    {
+      "id": "vector-db-001",
+      "source": "knowledgeBase.json",
+      "title": "vector database",
+      "length": 263
+    },
+    {
+      "id": "chunking-001",
+      "source": "knowledgeBase.json",
+      "title": "chunking",
+      "length": 226
+    },
+    {
+      "id": "dynamic-rag-001",
+      "source": "knowledgeBase.json",
+      "title": "dynamic RAG",
+      "length": 237
+    },
+    {
+      "id": "agentic-ai-001",
+      "source": "knowledgeBase.json",
+      "title": "agentic AI",
+      "length": 238
+    },
+    {
+      "id": "general:node-001",
+      "source": "knowledgeBase.json",
+      "title": "Node.js",
+      "length": 258
+    },
+    {
+      "id": "express-001",
+      "source": "knowledgeBase.json",
+      "title": "Express.js",
+      "length": 280
+    },
+    {
+      "id": "rest-api-001",
+      "source": "knowledgeBase.json",
+      "title": "REST API",
+      "length": 262
+    },
+    {
+      "id": "middleware-001",
+      "source": "knowledgeBase.json",
+      "title": "middleware",
+      "length": 258
+    },
+    {
+      "id": "general:cors-001",
+      "source": "knowledgeBase.json",
+      "title": "CORS",
+      "length": 276
+    },
+    {
+      "id": "env-vars-001",
+      "source": "knowledgeBase.json",
+      "title": "environment variables",
+      "length": 267
+    },
+    {
+      "id": "api-keys-001",
+      "source": "knowledgeBase.json",
+      "title": "API keys",
+      "length": 231
+    },
+    {
+      "id": "http-req-001",
+      "source": "knowledgeBase.json",
+      "title": "HTTP request",
+      "length": 264
+    },
+    {
+      "id": "http-res-001",
+      "source": "knowledgeBase.json",
+      "title": "HTTP response",
+      "length": 257
+    },
+    {
+      "id": "json-001",
+      "source": "knowledgeBase.json",
+      "title": "JSON",
+      "length": 259
+    },
+    {
+      "id": "react-001",
+      "source": "knowledgeBase.json",
+      "title": "React",
+      "length": 266
+    },
+    {
+      "id": "vite-001",
+      "source": "knowledgeBase.json",
+      "title": "Vite",
+      "length": 351
+    },
+    {
+      "id": "gemini-001",
+      "source": "knowledgeBase.json",
+      "title": "Gemini adapter and embeddings",
+      "length": 379
+    },
+    {
+      "id": "openai-002",
+      "source": "knowledgeBase.json",
+      "title": "OpenAI-compatible provider transport",
+      "length": 365
+    },
+    {
+      "id": "mcp-002",
+      "source": "knowledgeBase.json",
+      "title": "MCP",
+      "length": 261
+    },
+    {
+      "id": "tool-calling-001",
+      "source": "knowledgeBase.json",
+      "title": "tool calling",
+      "length": 260
+    },
+    {
+      "id": "project:persistence",
+      "source": "knowledgeBase.json",
+      "title": "Investigation persistence and ownership",
+      "length": 431
+    },
+    {
+      "id": "project:evaluation",
+      "source": "knowledgeBase.json",
+      "title": "Evaluation and reliability limits",
+      "length": 433
+    }
+  ],
+  "queries": [
+    {
+      "query": "SQLSTATE 40P01",
+      "ids": [
+        "pg-002"
+      ]
+    },
+    {
+      "query": "PayloadTooLargeError",
+      "ids": [
+        "rest-001"
+      ]
+    },
+    {
+      "query": "What are embeddings?",
+      "ids": [
+        "embeddings-001",
+        "gemini-001",
+        "brag-arch-001"
+      ]
+    },
+    {
+      "query": "Redis cache stampede",
+      "ids": [
+        "redis-002",
+        "redis-001",
+        "infra:ci-cache-drift"
+      ]
+    },
+    {
+      "query": "React stale response cleanup",
+      "ids": [
+        "frontend:effect-race",
+        "http-res-001",
+        "react-001"
+      ]
+    },
+    {
+      "query": "timeout",
+      "ids": [
+        "net-001",
+        "mongo-001",
+        "ws-001"
+      ]
+    },
+    {
+      "query": "BRAG investigation persistence",
+      "ids": [
+        "project:persistence",
+        "brag-001",
+        "brag-arch-001"
+      ]
+    },
+    {
+      "query": "EADDRINUSE",
+      "ids": [
+        "node-003"
+      ]
+    },
+    {
+      "query": "banana telescope sonnet",
+      "ids": []
+    },
+    {
+      "query": "What is the weather in Oslo?",
+      "ids": []
+    }
+  ]
+}
