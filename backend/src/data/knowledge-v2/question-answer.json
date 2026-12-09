@@ -5718,5 +5718,335 @@
     ],
     "comparisonTargets": [],
     "relatedQuestions": []
+  },
+  {
+    "id": "qa:node-express:event-loop-phases",
+    "question": "What are Node event loop phases?",
+    "variations": [
+      "Which event loop phase handles setImmediate callbacks?",
+      "Why can a Node timer run later than its delay?",
+      "What does the Node event loop poll phase process?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "Node event loop phases"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:node-express:event-loop-phases",
+        "field": "content",
+        "start": 0,
+        "end": 256,
+        "contentHash": "e2245f3376b6459e592c2d4537208f77579c2dc5197494084ddd545fb59129d9"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:node-express:nexttick-microtasks",
+    "question": "How does Node schedule nextTick and promise callbacks?",
+    "variations": [
+      "Why can recursive process.nextTick calls starve I/O?",
+      "Are promise callbacks and process.nextTick in the same queue?",
+      "Is top-level nextTick ordering identical in every module context?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "Node nextTick and microtasks"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:node-express:nexttick-microtasks",
+        "field": "content",
+        "start": 0,
+        "end": 332,
+        "contentHash": "6dc481746db00c608a5c2b8e077f6b710b974c62361bbf29caf02c05fb5c5c05"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:node-express:worker-purpose",
+    "question": "When should Node worker threads be used?",
+    "variations": [
+      "Are Node workers useful for CPU-intensive JavaScript?",
+      "Should every asynchronous I/O operation get its own worker?",
+      "How do Node worker threads exchange data?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "Node worker threads for CPU work"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:node-express:worker-purpose",
+        "field": "content",
+        "start": 0,
+        "end": 297,
+        "contentHash": "6666b85d2663a6b35caf1cf1a9df2056f2cef40a6e150edfeaa4a585bf05aee6"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:node-express:shutdown-drain",
+    "question": "What is graceful shutdown for an Express service?",
+    "variations": [
+      "What should an Express app do when it receives SIGTERM?",
+      "Why drain active requests before stopping an Express server?",
+      "Which resources should a service release during shutdown?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "Express graceful shutdown"
+    ],
+    "technologies": [
+      "Express"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:node-express:shutdown-drain",
+        "field": "content",
+        "start": 0,
+        "end": 341,
+        "contentHash": "da4c5ed128dd7b29a9d1a35ea4e6041504de4be9cada4c4d81ca5fac632a6d79"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:node-express:express-router",
+    "question": "What is an Express Router?",
+    "variations": [
+      "How can Express group related routes under a prefix?",
+      "Can an Express router contain middleware and routes?",
+      "What must an Express route handler do after matching a request?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "Express Router"
+    ],
+    "technologies": [
+      "Express"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:node-express:express-router",
+        "field": "content",
+        "start": 0,
+        "end": 266,
+        "contentHash": "c5c09ed70c8da5f2feb287f5832514f285d8116ed3abdfc266224609c83ea8ca"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:node-express:express-route-params",
+    "question": "How do Express route parameters work?",
+    "variations": [
+      "Where does Express expose a named URL parameter?",
+      "What does a users route with :userId capture?",
+      "Why should an Express route parameter be validated?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "Express route parameters"
+    ],
+    "technologies": [
+      "Express"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:node-express:express-route-params",
+        "field": "content",
+        "start": 0,
+        "end": 281,
+        "contentHash": "f2e70cc13d9227b568a65273dcb1f73667bf719b019cd91d3fdc7829b77a885b"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:node-express:express-middleware-chain",
+    "question": "How does Express middleware control flow work?",
+    "variations": [
+      "What does next() do in Express middleware?",
+      "Why can a request hang when middleware neither responds nor calls next?",
+      "Does Express middleware registration order matter?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "Express middleware control flow"
+    ],
+    "technologies": [
+      "Express"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:node-express:express-middleware-chain",
+        "field": "content",
+        "start": 0,
+        "end": 315,
+        "contentHash": "00347bf19011c09b6e0c9097e6c19b2f33122d04fb06daae5e30896153abdc36"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:node-express:response-headers-sent",
+    "question": "What does Node response.headersSent indicate?",
+    "variations": [
+      "Why can a handler not replace headers after sending them?",
+      "How can duplicate response sends be avoided?",
+      "What should an Express handler consider when an error happens after headers are sent?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "Node HTTP response header state"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:node-express:response-headers-sent",
+        "field": "content",
+        "start": 0,
+        "end": 312,
+        "contentHash": "733f863e3298b22de56f9cec4434839de0fd7076fd5c93e571c7428fbd6f4f13"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:node-express:eventemitter-sync",
+    "question": "How are Node EventEmitter listeners executed?",
+    "variations": [
+      "Are EventEmitter listeners called synchronously?",
+      "In what order does EventEmitter invoke registered listeners?",
+      "Why can a slow event listener delay the emitter?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "EventEmitter listener execution"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:node-express:eventemitter-sync",
+        "field": "content",
+        "start": 0,
+        "end": 308,
+        "contentHash": "c72af3044c2c583656ba64864973f7a79f701c9269d86e9892561d9d643cca4e"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:node-express:async-io-worker-pool",
+    "question": "How does Node handle asynchronous I/O?",
+    "variations": [
+      "Does async I/O mean a JavaScript callback cannot block the event loop?",
+      "What kinds of Node operations can use the worker pool?",
+      "Does Node handle all network I/O by creating a JavaScript worker thread?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "Node asynchronous I/O and worker pool"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:node-express:async-io-worker-pool",
+        "field": "content",
+        "start": 0,
+        "end": 320,
+        "contentHash": "0cb59474168abd74008796798d6fb049a2fc2cfe8527959103f59226de10c503"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
   }
 ]

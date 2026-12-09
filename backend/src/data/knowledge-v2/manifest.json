@@ -18,7 +18,7 @@
     {
       "id": "node-express",
       "path": "domains/node-express.json",
-      "sha256": "0fdfd1f017f276f8b3a4e29d5e4b12748acfe234135f5175b97fe66c0d3430f7"
+      "sha256": "6060a077c2767c7c2391aa313f3e124c08ea897f95e12ed4604860bbe4e71874"
     },
     {
       "id": "react-frontend",
@@ -118,10 +118,10 @@
   ],
   "sources": {
     "path": "sources.json",
-    "sha256": "ee6e0d6966f9f9a0723e275e7446f99bbab8426341023626d21b751458143843"
+    "sha256": "95efc10ab2605e7db092685ae60dd84efeb14a65895a31206e9d137e0ec148f8"
   },
   "answers": {
     "path": "question-answer.json",
-    "sha256": "f0c6de0e393a6d1480cb9c6c1dda2a3e86599eafa506db4b01694ba6efe9a659"
+    "sha256": "3c9b48ecc8ae7093b1bf3d314ae003f112ffb80e43ecd7e9a9049a1977290a15"
   }
 }

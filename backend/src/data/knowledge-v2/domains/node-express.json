@@ -178,5 +178,305 @@
         "verifiedAt": "2026-12-09"
       }
     ]
+  },
+  {
+    "id": "ki:node-express:event-loop-phases",
+    "title": "Node event loop phases",
+    "topic": "Node event loop phases",
+    "category": "Backend",
+    "domain": "node-express",
+    "knowledgeType": "concept",
+    "content": "Node runs event-loop phases that include timers, poll and check. Poll processes I/O events, while setImmediate callbacks run in the check phase. A timer specifies a minimum threshold, not an exact execution time; busy callbacks and other work can delay it.",
+    "keywords": [
+      "Node event loop phases",
+      "Node",
+      "event loop phases"
+    ],
+    "applicability": {
+      "technology": "Node",
+      "versionScope": "Node.js documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "backend-node-event-loop-phases",
+        "title": "The Node.js Event Loop",
+        "publisher": "Node",
+        "url": "https://nodejs.org/learn/asynchronous-work/event-loop-timers-and-nexttick",
+        "section": "The Node.js Event Loop",
+        "version": "Node.js documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:node-express:nexttick-microtasks",
+    "title": "Node nextTick and microtasks",
+    "topic": "Node nextTick and microtasks",
+    "category": "Backend",
+    "domain": "node-express",
+    "knowledgeType": "concept",
+    "content": "Node processes the process.nextTick queue before allowing the event loop to continue; promise callbacks use the microtask queue. Recursively scheduling nextTick callbacks can starve I/O. Ordering can depend on execution context, including whether code is evaluated as an ES module, so do not assume one universal top-level ordering.",
+    "keywords": [
+      "Node nextTick and microtasks",
+      "Node",
+      "nexttick microtasks"
+    ],
+    "applicability": {
+      "technology": "Node",
+      "versionScope": "Node.js documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "backend-node-nexttick-microtasks",
+        "title": "process.nextTick",
+        "publisher": "Node",
+        "url": "https://nodejs.org/learn/asynchronous-work/event-loop-timers-and-nexttick",
+        "section": "process.nextTick",
+        "version": "Node.js documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:node-express:worker-purpose",
+    "title": "Node worker threads for CPU work",
+    "topic": "Node worker threads for CPU work",
+    "category": "Backend",
+    "domain": "node-express",
+    "knowledgeType": "concept",
+    "content": "Node worker threads execute JavaScript in parallel and are useful for CPU-intensive JavaScript operations. Built-in asynchronous I/O is generally more efficient for I/O-heavy work than creating workers for it. Workers communicate through message passing and can transfer or share supported memory.",
+    "keywords": [
+      "Node worker threads for CPU work",
+      "Node",
+      "worker purpose"
+    ],
+    "applicability": {
+      "technology": "Node",
+      "versionScope": "Node.js documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "backend-node-worker-purpose",
+        "title": "Worker threads",
+        "publisher": "Node",
+        "url": "https://nodejs.org/api/worker_threads.html",
+        "section": "Worker threads",
+        "version": "Node.js documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:node-express:shutdown-drain",
+    "title": "Express graceful shutdown",
+    "topic": "Express graceful shutdown",
+    "category": "Backend",
+    "domain": "node-express",
+    "knowledgeType": "concept",
+    "content": "When a process manager requests shutdown, an Express service should stop accepting new work, allow ongoing requests to finish and release resources such as database connections before exiting. A practical deployment also needs a bounded shutdown policy appropriate to its platform so an indefinitely stuck request cannot prevent termination.",
+    "keywords": [
+      "Express graceful shutdown",
+      "Express",
+      "shutdown drain"
+    ],
+    "applicability": {
+      "technology": "Express",
+      "versionScope": "Express 5 documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "backend-node-shutdown-drain",
+        "title": "Graceful shutdown",
+        "publisher": "Express",
+        "url": "https://expressjs.com/en/advanced/healthcheck-graceful-shutdown/",
+        "section": "Graceful shutdown",
+        "version": "Express 5 documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:node-express:express-router",
+    "title": "Express Router",
+    "topic": "Express Router",
+    "category": "Backend",
+    "domain": "node-express",
+    "knowledgeType": "concept",
+    "content": "express.Router creates a modular, mountable set of middleware and routes. A router can be mounted at a path prefix so related endpoints share a boundary. Middleware order still matters: matching handlers must either end the response or pass control onward with next.",
+    "keywords": [
+      "Express Router",
+      "Express",
+      "express router"
+    ],
+    "applicability": {
+      "technology": "Express",
+      "versionScope": "Express 5 documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "backend-node-express-router",
+        "title": "express.Router",
+        "publisher": "Express",
+        "url": "https://expressjs.com/en/guide/routing/",
+        "section": "express.Router",
+        "version": "Express 5 documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:node-express:express-route-params",
+    "title": "Express route parameters",
+    "topic": "Express route parameters",
+    "category": "Backend",
+    "domain": "node-express",
+    "knowledgeType": "concept",
+    "content": "Named route segments capture parts of the URL into req.params. For example, a route with /users/:userId exposes the matched userId parameter to its handler. Route parameters are client-controlled strings, so validate their format and authorization before using them to select data.",
+    "keywords": [
+      "Express route parameters",
+      "Express",
+      "express route params"
+    ],
+    "applicability": {
+      "technology": "Express",
+      "versionScope": "Express 5 documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "backend-node-express-route-params",
+        "title": "Route parameters",
+        "publisher": "Express",
+        "url": "https://expressjs.com/en/guide/routing/",
+        "section": "Route parameters",
+        "version": "Express 5 documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:node-express:express-middleware-chain",
+    "title": "Express middleware control flow",
+    "topic": "Express middleware control flow",
+    "category": "Backend",
+    "domain": "node-express",
+    "knowledgeType": "concept",
+    "content": "Express middleware runs in registration order when its path matches. A middleware function can end the response or call next() to pass control to the next matching function. If it does neither, the request can remain pending; a middleware ordering mistake can also leave later handlers without the data they expect.",
+    "keywords": [
+      "Express middleware control flow",
+      "Express",
+      "express middleware chain"
+    ],
+    "applicability": {
+      "technology": "Express",
+      "versionScope": "Express 5 documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "backend-node-express-middleware-chain",
+        "title": "Using middleware",
+        "publisher": "Express",
+        "url": "https://expressjs.com/en/guide/using-middleware.html",
+        "section": "Using middleware",
+        "version": "Express 5 documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:node-express:response-headers-sent",
+    "title": "Node HTTP response header state",
+    "topic": "Node HTTP response header state",
+    "category": "Backend",
+    "domain": "node-express",
+    "knowledgeType": "concept",
+    "content": "The HTTP response headersSent property indicates whether response headers have been sent. Once they are sent, a handler cannot safely replace the response status and headers with a new response. Check control flow for duplicate sends, return after sending, and delegate late errors to appropriate error handling.",
+    "keywords": [
+      "Node HTTP response header state",
+      "Node",
+      "response headers sent"
+    ],
+    "applicability": {
+      "technology": "Node",
+      "versionScope": "Node.js documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "backend-node-response-headers-sent",
+        "title": "response.headersSent",
+        "publisher": "Node",
+        "url": "https://nodejs.org/api/http.html",
+        "section": "response.headersSent",
+        "version": "Node.js documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:node-express:eventemitter-sync",
+    "title": "EventEmitter listener execution",
+    "topic": "EventEmitter listener execution",
+    "category": "Backend",
+    "domain": "node-express",
+    "knowledgeType": "concept",
+    "content": "EventEmitter invokes registered listeners synchronously in registration order when emit is called. A slow listener therefore delays the emitting code; a listener can explicitly schedule later work when appropriate. Removing or limiting listeners is also important for avoiding unintended retained references.",
+    "keywords": [
+      "EventEmitter listener execution",
+      "Node",
+      "eventemitter sync"
+    ],
+    "applicability": {
+      "technology": "Node",
+      "versionScope": "Node.js documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "backend-node-eventemitter-sync",
+        "title": "Asynchronous vs. synchronous",
+        "publisher": "Node",
+        "url": "https://nodejs.org/api/events.html",
+        "section": "Asynchronous vs. synchronous",
+        "version": "Node.js documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:node-express:async-io-worker-pool",
+    "title": "Node asynchronous I/O and worker pool",
+    "topic": "Node asynchronous I/O and worker pool",
+    "category": "Backend",
+    "domain": "node-express",
+    "knowledgeType": "concept",
+    "content": "Node handles many network operations using operating-system facilities and uses a worker pool for selected expensive operations such as some filesystem and cryptographic tasks. Asynchronous APIs prevent the calling JavaScript from waiting synchronously, but expensive JavaScript callbacks can still block the event loop.",
+    "keywords": [
+      "Node asynchronous I/O and worker pool",
+      "Node",
+      "async io worker pool"
+    ],
+    "applicability": {
+      "technology": "Node",
+      "versionScope": "Node.js documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "backend-node-async-io-worker-pool",
+        "title": "What code runs on the Worker Pool?",
+        "publisher": "Node",
+        "url": "https://nodejs.org/learn/asynchronous-work/dont-block-the-event-loop",
+        "section": "What code runs on the Worker Pool?",
+        "version": "Node.js documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
   }
 ]
