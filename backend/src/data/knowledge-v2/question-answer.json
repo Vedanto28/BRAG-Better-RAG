@@ -6048,5 +6048,335 @@
     ],
     "comparisonTargets": [],
     "relatedQuestions": []
+  },
+  {
+    "id": "qa:postgresql-sql:inner-left-join",
+    "question": "How do inner and left joins differ?",
+    "variations": [
+      "Which rows does a LEFT JOIN preserve without a match?",
+      "What does an INNER JOIN return?",
+      "Why can a WHERE condition remove unmatched left join rows?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "PostgreSQL inner and left joins"
+    ],
+    "technologies": [
+      "PostgreSQL"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:postgresql-sql:inner-left-join",
+        "field": "content",
+        "start": 0,
+        "end": 284,
+        "contentHash": "9c00e7c0b1ff1b2b409b92c3086ecd3fdbf26f9fb284bd6b2fe862cf475ca263"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:postgresql-sql:primary-key",
+    "question": "What does a PostgreSQL primary key enforce?",
+    "variations": [
+      "Can a primary key contain null values?",
+      "Does PostgreSQL create an index for a primary key?",
+      "Can a primary key consist of multiple columns?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "PostgreSQL primary keys"
+    ],
+    "technologies": [
+      "PostgreSQL"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:postgresql-sql:primary-key",
+        "field": "content",
+        "start": 0,
+        "end": 246,
+        "contentHash": "c4e77b92c1580c4e500292b053f35e46fa5dbc6f7ab344b68d8fa97cb76b4499"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:postgresql-sql:foreign-key",
+    "question": "What does a PostgreSQL foreign key enforce?",
+    "variations": [
+      "How does a foreign key protect references between tables?",
+      "Does PostgreSQL automatically index referencing foreign key columns?",
+      "Why can an index on referencing columns matter during deletion?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "PostgreSQL foreign keys"
+    ],
+    "technologies": [
+      "PostgreSQL"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:postgresql-sql:foreign-key",
+        "field": "content",
+        "start": 0,
+        "end": 301,
+        "contentHash": "ca72e372bc67e443eb0005d7b1cd003b4ad3dec69de4bcd476967ec268f32754"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:postgresql-sql:unique-null",
+    "question": "How does a PostgreSQL unique constraint handle nulls?",
+    "variations": [
+      "Can a unique constraint allow more than one null by default?",
+      "What does NULLS NOT DISTINCT change for uniqueness?",
+      "Can a unique constraint cover multiple columns?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "PostgreSQL unique constraints and nulls"
+    ],
+    "technologies": [
+      "PostgreSQL"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:postgresql-sql:unique-null",
+        "field": "content",
+        "start": 0,
+        "end": 256,
+        "contentHash": "385f4099187a869f938297862cd045b89157baec1a1fc32f446da466abf4ec43"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:postgresql-sql:transaction-rollback",
+    "question": "What does rollback do in PostgreSQL?",
+    "variations": [
+      "How can a transaction cancel its changes?",
+      "What is the difference between COMMIT and ROLLBACK?",
+      "How can a savepoint undo part of a transaction?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "PostgreSQL transaction rollback"
+    ],
+    "technologies": [
+      "PostgreSQL"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:postgresql-sql:transaction-rollback",
+        "field": "content",
+        "start": 0,
+        "end": 267,
+        "contentHash": "7ecdf72c718d9f3bcf9e270c4eb0662441ec6007596e3f19ed18c917cc5bbc4e"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:postgresql-sql:btree-range",
+    "question": "When is a PostgreSQL B-tree index useful?",
+    "variations": [
+      "Can a B-tree index support range comparisons?",
+      "Does PostgreSQL always choose a B-tree index when one exists?",
+      "What write cost can an index add?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "PostgreSQL B-tree indexes"
+    ],
+    "technologies": [
+      "PostgreSQL"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:postgresql-sql:btree-range",
+        "field": "content",
+        "start": 0,
+        "end": 289,
+        "contentHash": "513cada8d1d6a0d2f9e24c6d4de8213ebfabf50fef0b3947f3f82d6536b78630"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:postgresql-sql:explain-analyze",
+    "question": "What does PostgreSQL EXPLAIN ANALYZE do?",
+    "variations": [
+      "Does EXPLAIN ANALYZE actually execute the statement?",
+      "How can actual rows be compared with planner estimates?",
+      "Can EXPLAIN ANALYZE on an update change data?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "PostgreSQL EXPLAIN ANALYZE"
+    ],
+    "technologies": [
+      "PostgreSQL"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:postgresql-sql:explain-analyze",
+        "field": "content",
+        "start": 0,
+        "end": 347,
+        "contentHash": "772ee5ebac71bf49f7419dd7a973a5f57189417e738f9d6b66198591e14fb6f7"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:postgresql-sql:offset-pagination",
+    "question": "How does PostgreSQL OFFSET pagination work?",
+    "variations": [
+      "Why is ORDER BY needed for predictable LIMIT pages?",
+      "Why can a large OFFSET be inefficient?",
+      "What does LIMIT do after an OFFSET?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "PostgreSQL LIMIT and OFFSET"
+    ],
+    "technologies": [
+      "PostgreSQL"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:postgresql-sql:offset-pagination",
+        "field": "content",
+        "start": 0,
+        "end": 269,
+        "contentHash": "7b31f7beb9bab1b992c329a5a287d4c56ebb3430f89b99a33ab32f7d657b8bfd"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:postgresql-sql:keyset-pagination",
+    "question": "How does PostgreSQL keyset pagination work?",
+    "variations": [
+      "How can a last-seen timestamp and id select the next page?",
+      "Why use a unique tie-breaker in keyset pagination?",
+      "Does keyset pagination guarantee an unchanged dataset between requests?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "PostgreSQL keyset pagination"
+    ],
+    "technologies": [
+      "PostgreSQL"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:postgresql-sql:keyset-pagination",
+        "field": "content",
+        "start": 0,
+        "end": 343,
+        "contentHash": "52bfc929f0802de43954eb8faf67ee5afd4169cef283eef7826525080532644c"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:postgresql-sql:check-constraint",
+    "question": "How does a PostgreSQL CHECK constraint handle null?",
+    "variations": [
+      "Does a null check expression reject a row?",
+      "Why might CHECK need a separate NOT NULL constraint?",
+      "When is a PostgreSQL check constraint evaluated?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "PostgreSQL check constraints"
+    ],
+    "technologies": [
+      "PostgreSQL"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:postgresql-sql:check-constraint",
+        "field": "content",
+        "start": 0,
+        "end": 288,
+        "contentHash": "598bb94b81fea04e8438b8ddabfa7073ace4725683cef8751b81bf14d1bf4fbc"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
   }
 ]

@@ -33,7 +33,7 @@
     {
       "id": "postgresql-sql",
       "path": "domains/postgresql-sql.json",
-      "sha256": "9ff74fe1dcf5229e035a557d782d7c7a5345a89c3763677f8993525928ee5f73"
+      "sha256": "cb0c8876908b461a539a4db82a5bf8a4d9f3d071684c2ef36ccc081c9be9ded1"
     },
     {
       "id": "mongodb-redis",
@@ -118,10 +118,10 @@
   ],
   "sources": {
     "path": "sources.json",
-    "sha256": "95efc10ab2605e7db092685ae60dd84efeb14a65895a31206e9d137e0ec148f8"
+    "sha256": "0bf3b5d47f90a75cad8c65d586844a175ead499b225cb6be3b354d9db295e80d"
   },
   "answers": {
     "path": "question-answer.json",
-    "sha256": "3c9b48ecc8ae7093b1bf3d314ae003f112ffb80e43ecd7e9a9049a1977290a15"
+    "sha256": "4e3e33dc1af203088c8154f2ba388b86a5fd434f3c657c3d47bc5d467aa71d3b"
   }
 }
