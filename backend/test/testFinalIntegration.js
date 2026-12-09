@@ -68,6 +68,14 @@ test('atomic publication pins overlapping request generations and rollback rejec
   await assert.rejects(runtime.publish({...bundle,vectorStore:{...vectorStore,verifyGeneration:async()=>({ready:false})}}),/incomplete/);
   await assert.rejects(runtime.publish({...bundle,vectorStore:{...vectorStore,corpusIdentity:'stale'}}),/invalid/);
 });
+test('production default stays legacy and shadow compares retrieval without a second generation',async()=>{
+  let retrievalCalls=0;const runtime=createRagRuntime();
+  await runtime.publish({...bundle,retriever:Object.freeze({...retriever,retrieve:(...args)=>{retrievalCalls++;return retriever.retrieve(...args);}})});
+  const normal=await runConfiguredAgent('What are embeddings?',{}, {runtime,registry,generate:()=>assert.fail('Legacy must not use V2 generator')});
+  assert.equal(normal.metadata.ragV2,undefined);assert.equal(retrievalCalls,0);
+  const shadow=await runConfiguredAgent('What are embeddings?',{}, {runtime,mode:'shadow',registry,generate:()=>assert.fail('Shadow must not generate twice')});
+  assert.equal(retrievalCalls,1);assert.equal(shadow.metadata.shadow.extraGenerationCalls,0);assert.equal(shadow.metadata.ragV2,undefined);
+});
 test('common Mechamaru receives actual curated text, bounded provider framing, and isolated per-request citation ledgers',async()=>{
   const runtime=await runtimeFor(),prompts=[];
   const generate=async input=>{const p=await input.prepareForProvider(candidate);prompts.push(p.systemPrompt);return generated(input);};

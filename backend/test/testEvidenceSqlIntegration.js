@@ -32,6 +32,13 @@ test('real isolated transactional investigation persistence and ownership',async
       assert.deepEqual(restored.contextAssembly.selectedContextUnits.map(u=>u.text),assembly.selectedContextUnits.map(u=>u.text));
       assert.equal(restored.finalContextCitationValidation.semanticSupportVerified,false);
       console.log(JSON.stringify({measurement:'persistence_and_hydration',milliseconds:performance.now()-start,realSQL:true,fixtureGeneration:true}));
+      const samples=[];
+      for(let i=0;i<5;i++){
+        const started=performance.now();
+        const turn=await recordChatInteraction({userId:'fixture-alice',userMessage:'Repeated persistence fixture',assistantResult:response(`measurement-${i}`)},database);
+        await getInvestigationMessages(turn.investigationId,'fixture-alice',pool.query.bind(pool));samples.push(performance.now()-started);
+      }
+      console.log(JSON.stringify({measurement:'persistence_and_hydration_repeated',milliseconds:samples,realSQL:true,fixtureGeneration:true}));
     });
     await t.test('ownership blocks other users and unauthenticated reads/writes',async()=>{
       for(const userId of ['fixture-bob',null]){

@@ -6,7 +6,7 @@
 
 [![Live](https://img.shields.io/badge/live-brag--better--rag.vercel.app-A78BFA?style=flat-square&labelColor=0A0E1A)](https://brag-better-rag.vercel.app)
 [![API](https://img.shields.io/badge/api-render-38BDF8?style=flat-square&labelColor=0A0E1A)](https://brag-better-rag.onrender.com/api/health)
-[![Tests](https://img.shields.io/badge/tests-19%2F19%20passing-34D399?style=flat-square&labelColor=0A0E1A)](#engineering-proof)
+[![Offline CI](https://github.com/Vedanto28/BRAG-Better-RAG/actions/workflows/offline-regression.yml/badge.svg)](https://github.com/Vedanto28/BRAG-Better-RAG/actions/workflows/offline-regression.yml)
 [![Retrieval](https://img.shields.io/badge/retrieval-hybrid%20RAG%20%2B%20RRF-A78BFA?style=flat-square&labelColor=0A0E1A)](#hybrid-rag)
 [![Evidence](https://img.shields.io/badge/evidence-MCP%20gated-38BDF8?style=flat-square&labelColor=0A0E1A)](#the-evidence-gate)
 [![Providers](https://img.shields.io/badge/LLM-multi--provider%20%2B%20BYOK-FBBF24?style=flat-square&labelColor=0A0E1A)](#multi-provider--byok)
@@ -24,6 +24,12 @@
 </div>
 
 ---
+
+## RAG 2.0 implementation status
+
+RAG 2.0 now has an explicitly selectable integration through the common Mechamaru orchestrator, fingerprinted keyword/vector corpora, bounded typed context, provider-aware budgets and citation-history persistence. **Legacy remains the production default.** Real isolated PostgreSQL/pgvector and offline integration checks pass; live embeddings, semantic hybrid quality and independent answer review remain unverified. Production rollout is **NO-GO** pending the gates in the [Phase 3E report](docs/rag-2.0/phase-3e-final-integration.md).
+
+See the [current architecture](docs/rag-2.0/architecture.md) and [environment / Render configuration checklist](docs/rag-2.0/environment-configuration.md). Existing illustrated benchmark figures below are historical evidence, not a claim that the new corpus has been activated. Reproduce current checks with `cd backend`, `npm run test:offline` and `npm run eval:final`; the safe `npm run check:env` reports presence without values.
 
 ## What BRAG is
 
