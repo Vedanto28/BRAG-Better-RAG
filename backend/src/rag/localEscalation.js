@@ -10,7 +10,7 @@ export async function escalateLocalAnswer(message,local,engine,options,{registry
   if(decision==='external_evidence_required'&&!/^[-\w.]+\/[-\w.]+$/.test(repositoryIdentity||'')){
     local.metadata.localAnswer.reason='authorized_repository_identity_required';return local;
   }
-  const synthesis=decision==='synthesis_required',documentation=decision==='current_information_required';
+  const synthesis=['synthesis_required','insufficient_local_knowledge'].includes(decision),documentation=decision==='current_information_required';
   let scopedRegistry=registry;
   if(!scopedRegistry&&!synthesis){
     const {default:shared,McpCapabilityRegistry}=await import('../services/mcpRegistry.js');

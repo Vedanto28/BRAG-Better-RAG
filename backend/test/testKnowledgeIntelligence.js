@@ -25,6 +25,11 @@ test('manifest loads 21 domains, owns immutable source data and preserves the or
   assert.equal((await createSnapshotLoader()()).chunks.length,120);assert.equal(release.snapshot.chunks.length,246);
   assert.throws(()=>{release.records[0].title='mutated';},TypeError);assert.throws(()=>assertKnowledgeRelease({...release}),/Validated/);
 });
+test('every expanded chunk cites its actual governed domain manifest file',async()=>{
+  const manifest=JSON.parse(await readFile(new URL('../src/data/knowledge-v2/manifest.json',import.meta.url),'utf8'));
+  const paths=new Map(manifest.domains.map(d=>[d.id,`knowledge-v2/${d.path}`]));
+  for(const record of release.records.filter(r=>r.domain))for(const chunk of release.snapshot.index.getChildren(record.id))assert.equal(chunk.source,paths.get(record.domain));
+});
 test('manifest rejects modified files, traversal and mismatched domain references',async()=>{
   const directory=await mkdtemp(path.join(tmpdir(),'brag-release-test-'));
   try{
@@ -149,6 +154,13 @@ test('repository escalation fails closed without a server-authorized repository 
   const result=await escalateLocalAnswer('Investigate my repository database timeout',local,engine,{},
     {repositoryIdentity:'',registry:{getToolsForMode:()=>assert.fail()},generate:()=>assert.fail()});
   assert.equal(result.metadata.localAnswer.reason,'authorized_repository_identity_required');
+});
+
+test('authorized general knowledge miss never discovers MCP',async()=>{
+  let calls=0;
+  const result=await runConfiguredAgent('What is a mango cheesecake?',{}, {localEnabled:true,localAuthorized:true,escalationEnabled:true,localEngine:engine,
+    registry:{getToolsForMode:()=>assert.fail('MCP discovery is forbidden')},generate:async()=>{calls++;return {text:'No governed answer available.',provider:'fixture'};}});
+  assert.equal(calls,1);assert.equal(result.metadata.localAnswer.escalated,true);assert.equal(result.metadata.localAnswer.zeroExternalCalls,false);
 });
 
 test('authorized synthesis exposes no tools and current documentation excludes static knowledge',async()=>{

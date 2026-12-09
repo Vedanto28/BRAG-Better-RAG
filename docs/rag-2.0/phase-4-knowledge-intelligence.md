@@ -1,5 +1,9 @@
 # Phase 4: knowledge intelligence and local answering
 
+## Recovery work in progress
+
+The expanded chunk source path now resolves to `knowledge-v2/domains/<domain>.json` and is checked against the release manifest. This changes the experimental corpus and release identities: earlier evaluation artifacts below describe the previous generation and are preserved as historical baselines, not measurements of the corrected identity. With explicit server authorization, an insufficient general-knowledge request can use the same tool-free synthesis path; accepted local answers remain zero-call, and ambiguous requests continue to abstain. The broader coverage, structured diagnostic answers, multi-record composition and independently reviewed answer-quality goals remain unfinished.
+
 ## Review verdict
 
 Implementation and an initial curated release are ready for review. **Phase 4 coverage and answer-acceptance goals are NOT complete. Production rollout remains NO-GO.** No production activation, ingestion, migration, reconciliation, deployment, embedding generation or Graph RAG was performed.

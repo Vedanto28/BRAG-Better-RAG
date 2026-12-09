@@ -7,7 +7,7 @@ export async function runConfiguredAgent(message,options={}, {runtime=ragRuntime
     const engine=localEngine||await(await import('./localAnswerEngine.js')).getConfiguredLocalEngine();
     const local=engine.answer(message,{history:options.conversationHistory||[],signal:options.signal});
     const decision=local.metadata.localAnswer.decision;
-    if(decision==='local_answer_accepted'||!escalationEnabled||!['external_evidence_required','synthesis_required','current_information_required'].includes(decision))return local;
+    if(decision==='local_answer_accepted'||!escalationEnabled||!['external_evidence_required','synthesis_required','current_information_required','insufficient_local_knowledge'].includes(decision))return local;
     return(await import('./localEscalation.js')).escalateLocalAnswer(message,local,engine,options,{registry,generate});
   }
   // No provider/MCP imports, discovery or vector publication are required above.

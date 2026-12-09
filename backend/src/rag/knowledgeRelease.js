@@ -78,7 +78,7 @@ export function prepareKnowledgeRelease({records,answers,sources,legacy,version=
   const linked=new Set(answers.flatMap(a=>a.refs.map(ref=>ref.parentRecordId)));
   if(records.some(r=>!linked.has(r.id)))throw new Error('New knowledge record lacks an answer link');
   if(duplicates.exact.length)throw new Error('Exact duplicate knowledge requires review');
-  const chunkStart=performance.now(),raw=all.flatMap(r=>chunkRecord(r,legacy.sourceFor.get(r.id)||`knowledge-v2/${r.domain}.json`,options)),chunkingMs=performance.now()-chunkStart;
+  const chunkStart=performance.now(),raw=all.flatMap(r=>chunkRecord(r,legacy.sourceFor.get(r.id)||`knowledge-v2/domains/${r.domain}.json`,options)),chunkingMs=performance.now()-chunkStart;
   const metadataStart=performance.now(),chunks=enrichChunkMetadata(raw),metadataMs=performance.now()-metadataStart;
   const manifest=createChunkManifest(chunks),effectiveOptions={...DEFAULT_CHUNK_OPTIONS,...options};
   const identity=sha256({chunkingVersion:CHUNKING_VERSION,metadataSchemaVersion:METADATA_SCHEMA_VERSION,options:effectiveOptions,chunks:manifest.map(({id,contentHash,metadataHash})=>({id,contentHash,metadataHash}))});
@@ -100,7 +100,7 @@ export async function loadKnowledgeRelease({directory=releaseDirectory}={}){
     const bytes=await readFile(file);if(digest(bytes)!==entry.sha256)throw new Error('Manifest file hash mismatch');return JSON.parse(bytes.toString('utf8'));
   };
   const sources=await read(manifest.sources),answers=await read(manifest.answers),records=[];
-  for(const domain of manifest.domains){const entries=await read(domain);if(!Array.isArray(entries)||entries.some(r=>r.domain!==domain.id))throw new Error('Manifest domain mismatch');records.push(...entries);}
+  for(const domain of manifest.domains){const entries=await read(domain);if(domain.path!==`domains/${domain.id}.json`)throw new Error('Manifest domain source path mismatch');if(!Array.isArray(entries)||entries.some(r=>r.domain!==domain.id))throw new Error('Manifest domain mismatch');records.push(...entries);}
   if(manifest.legacy?.commit!=='c8217b2ffe90e8bae4908ea1c9301d337d34f00d'||knowledgeFiles.some(file=>!manifest.legacy.files?.[file]))throw new Error('Unpinned legacy baseline');
   // Git may check legacy JSON out with CRLF on Windows. Pin the committed LF
   // representation without rewriting the user's original files.
