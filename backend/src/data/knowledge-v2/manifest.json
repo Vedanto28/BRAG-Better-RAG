@@ -23,7 +23,7 @@
     {
       "id": "react-frontend",
       "path": "domains/react-frontend.json",
-      "sha256": "c60379444f0ff737498b2ba9d99d02624e6e4629ca6cb3e95c82a7cb1678636a"
+      "sha256": "1c50e954687af47d89b4d4c7f0fce9cd9eae146fe92bc8eafdfd55316565af06"
     },
     {
       "id": "python-fastapi",
@@ -118,10 +118,10 @@
   ],
   "sources": {
     "path": "sources.json",
-    "sha256": "03f241bb87a52ba780224ca24ed259c21371001e663a984fbb9a49338a284988"
+    "sha256": "07dfb50703781229249a4e94b6d7fd273da47348d1fd72e9cbb52c71f95e5a20"
   },
   "answers": {
     "path": "question-answer.json",
-    "sha256": "d94b958bbeaf05020ac9f827f4646e2efc029655be827e56b89f8739bd38a533"
+    "sha256": "f97676c36c9f50443fcca678eadd6d47a04fb9c8510a9f5a0c2ae825f9c0e937"
   }
 }

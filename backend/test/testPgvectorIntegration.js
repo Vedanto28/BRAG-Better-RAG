@@ -89,7 +89,7 @@ test('real isolated PostgreSQL/pgvector adapter execution (fixture vectors, not 
     await t.test('expanded generation coexists with all original chunk IDs without mixed retrieval',async()=>{
       const release=await loadKnowledgeRelease(),expandedEmbedding=embedder(release.snapshot),expanded=createExperimentalVectorStore({config,client:await connect(),snapshot:release.snapshot,embedder:expandedEmbedding});
       await expanded.stage(await prepareEmbeddingRows(release.snapshot,expandedEmbedding));
-      assert.equal((await expanded.verifyGeneration()).count,246);assert.equal((await store.verifyGeneration()).count,120);
+      assert.equal((await expanded.verifyGeneration()).count,release.snapshot.chunks.length);assert.equal((await store.verifyGeneration()).count,120);
       const matches=await expanded.search('fixture-search',{eligibleIds:release.snapshot.chunks.slice(0,2).map(c=>c.id),limit:1,threshold:-1});
       assert.equal(matches.length,1);assert.equal(matches[0].metadata.corpusIdentity,release.corpusIdentity);
       assert.notEqual(expanded.embeddingIdentity,store.embeddingIdentity);

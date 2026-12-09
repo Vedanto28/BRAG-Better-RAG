@@ -5058,5 +5058,335 @@
     "comparisonTargets": [],
     "relatedQuestions": [],
     "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+  },
+  {
+    "id": "qa:react-frontend:state-snapshot",
+    "question": "What is a React state snapshot?",
+    "variations": [
+      "Why does state still have its old value after a setter?",
+      "What value does a React event handler capture?",
+      "Does a state setter change the current render’s variable?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "State snapshot"
+    ],
+    "technologies": [
+      "React"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:react-frontend:state-snapshot",
+        "field": "content",
+        "start": 0,
+        "end": 262,
+        "contentHash": "8d0c0ebc05b0aced71445b65ea70beaaaabd35b9fb70a1a7ffc1a463fe9c7e41"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:react-frontend:state-updater",
+    "question": "How do queued React state updaters work?",
+    "variations": [
+      "Why use an updater function for repeated increments?",
+      "What happens when React batches updates based on previous state?",
+      "Why can repeated setCount(count + 1) use the same value?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "Queued state updaters"
+    ],
+    "technologies": [
+      "React"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:react-frontend:state-updater",
+        "field": "content",
+        "start": 0,
+        "end": 262,
+        "contentHash": "8ffcaf86b0cda9798f73fc67c214d7105e7e7265b4cd59ca98cb8ab47ed28138"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:react-frontend:ref-storage",
+    "question": "What is React useRef used for?",
+    "variations": [
+      "Does changing ref.current re-render a component?",
+      "Where can a React component keep a timer ID without rendering?",
+      "How does a React ref differ from state for display updates?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "React ref storage"
+    ],
+    "technologies": [
+      "React"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:react-frontend:ref-storage",
+        "field": "content",
+        "start": 0,
+        "end": 290,
+        "contentHash": "af5fbdc2117d9fc5ef6467b1170bf118d83f1da468a8197ffd59274c38941538"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:react-frontend:memo-calculation",
+    "question": "What does React useMemo cache?",
+    "variations": [
+      "When does useMemo recalculate a value?",
+      "Is useMemo a correctness guarantee?",
+      "Which values belong in useMemo dependencies?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "React calculation memoization"
+    ],
+    "technologies": [
+      "React"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:react-frontend:memo-calculation",
+        "field": "content",
+        "start": 0,
+        "end": 293,
+        "contentHash": "210a18d03d7e8f67d7db439d2687c2b5e768dfacd2f2b62a551261fc992cecef"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:react-frontend:callback-identity",
+    "question": "What does React useCallback do?",
+    "variations": [
+      "When can useCallback reuse a function?",
+      "Does useCallback execute the function it receives?",
+      "Why might a memoized child need a stable callback?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "React callback memoization"
+    ],
+    "technologies": [
+      "React"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:react-frontend:callback-identity",
+        "field": "content",
+        "start": 0,
+        "end": 286,
+        "contentHash": "8b030474415cf79ec8c61b81c0eaf2e545fed04110aa5a8762aa069e50c0a121"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:react-frontend:controlled-input",
+    "question": "What is a controlled React input?",
+    "variations": [
+      "Why does a React input with a value prop not accept typing?",
+      "How should a controlled checkbox represent its state?",
+      "How does onChange keep a controlled text input editable?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "React controlled input"
+    ],
+    "technologies": [
+      "React"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:react-frontend:controlled-input",
+        "field": "content",
+        "start": 0,
+        "end": 272,
+        "contentHash": "9810d53871823b086c1be3f9d645094730d15e85a72544f2eecb893567432a43"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:react-frontend:context-provider",
+    "question": "How does React context pass data?",
+    "variations": [
+      "Which provider supplies a React context consumer?",
+      "How can a theme reach deeply nested React components?",
+      "When can React context avoid passing props through intermediate components?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "React context provider"
+    ],
+    "technologies": [
+      "React"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:react-frontend:context-provider",
+        "field": "content",
+        "start": 0,
+        "end": 303,
+        "contentHash": "8b54796e6956cb4501aa41478e7391c808230f21efcdf475421193b8b700055a"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:react-frontend:conditional-zero",
+    "question": "Why does React render zero with conditional AND?",
+    "variations": [
+      "What happens when zero is on the left of && in JSX?",
+      "How can count > 0 avoid a visible zero in React?",
+      "What does a numeric condition return when React uses logical AND?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "React conditional rendering and zero"
+    ],
+    "technologies": [
+      "React"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:react-frontend:conditional-zero",
+        "field": "content",
+        "start": 0,
+        "end": 281,
+        "contentHash": "a2d19addcfb171c6ff939b3bf28be02547a1c9b3eb1caff817d9b5a1680484cc"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:react-frontend:lift-state",
+    "question": "What does lifting state up mean in React?",
+    "variations": [
+      "How can two sibling components share one state value?",
+      "Where should coordinated sibling state live in React?",
+      "How do children request an update to state owned by their parent?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "Lifting React state"
+    ],
+    "technologies": [
+      "React"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:react-frontend:lift-state",
+        "field": "content",
+        "start": 0,
+        "end": 295,
+        "contentHash": "2567be4cf8f84cb22fe1ea613a7bb7f39a0c397be0a844a0834f7dad56fcd725"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:react-frontend:state-initializer",
+    "question": "How does a React state initializer work?",
+    "variations": [
+      "Why pass a function to useState for expensive initialization?",
+      "Does useState reuse a new initial argument on every render?",
+      "Why can a useState initializer run twice in development?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "React state initializer"
+    ],
+    "technologies": [
+      "React"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:react-frontend:state-initializer",
+        "field": "content",
+        "start": 0,
+        "end": 335,
+        "contentHash": "1b592edc38321272f1d6833de2f1bd333961e4f126693278b9e13ff800e4f239"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
   }
 ]
