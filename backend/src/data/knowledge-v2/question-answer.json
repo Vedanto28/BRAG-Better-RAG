@@ -6378,5 +6378,335 @@
     ],
     "comparisonTargets": [],
     "relatedQuestions": []
+  },
+  {
+    "id": "qa:http-rest:401-challenge",
+    "question": "What does HTTP 401 mean?",
+    "variations": [
+      "When does a server return HTTP 401?",
+      "What authentication header accompanies a 401 response?",
+      "Can a client retry a 401 request with suitable credentials?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "HTTP 401 authentication challenge"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:http-rest:401-challenge",
+        "field": "content",
+        "start": 0,
+        "end": 276,
+        "contentHash": "4b3725983e2cc8c0ac33a4fb07a6e71e6791d2c08f00ce17a3d5cde2a5f5f6e4"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:http-rest:403-forbidden",
+    "question": "What does HTTP 403 mean?",
+    "variations": [
+      "Why might a server refuse an understood request with 403?",
+      "Does reauthentication generally resolve a 403 permission denial?",
+      "What should be checked when a resource returns 403?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "HTTP 403 forbidden"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:http-rest:403-forbidden",
+        "field": "content",
+        "start": 0,
+        "end": 280,
+        "contentHash": "194072fa019bdf6c12d2d2e6d7424aed169d395397b9a2b1a40b0781f72b511c"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:http-rest:502-gateway",
+    "question": "What does HTTP 502 indicate?",
+    "variations": [
+      "Who returns a 502 bad gateway response?",
+      "What should be inspected when a gateway receives an invalid upstream response?",
+      "Does a 502 status identify the exact underlying defect?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "HTTP 502 bad gateway"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:http-rest:502-gateway",
+        "field": "content",
+        "start": 0,
+        "end": 310,
+        "contentHash": "21c40129e64ec1e210c205729f2a89d989c7960302d12a7cc4a008843d5c1f95"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:http-rest:503-unavailable",
+    "question": "What does HTTP 503 mean?",
+    "variations": [
+      "When might a service return 503?",
+      "How can Retry-After help a client handle 503?",
+      "Does HTTP 503 establish the exact cause of an outage?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "HTTP 503 service unavailable"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:http-rest:503-unavailable",
+        "field": "content",
+        "start": 0,
+        "end": 264,
+        "contentHash": "a9f5a1ed97a68bda61624c2e5f6859901a90628075f91c5a2b68ae8dafff2b1d"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:http-rest:504-timeout",
+    "question": "What does HTTP 504 mean?",
+    "variations": [
+      "Why does a gateway return 504?",
+      "What should be inspected after an upstream gateway timeout?",
+      "Does a 504 prove an upstream side effect did not occur?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "HTTP 504 gateway timeout"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:http-rest:504-timeout",
+        "field": "content",
+        "start": 0,
+        "end": 298,
+        "contentHash": "829e25c4176f7edb24f561b1e3a27c295129f6d2381f84b3c7f23757b5b512ff"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:http-rest:content-type",
+    "question": "What does the HTTP Content-Type header describe?",
+    "variations": [
+      "How does a server identify a JSON request body media type?",
+      "Does application/json prove a request body is valid?",
+      "Can Content-Type appear on a response as well as a request?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "HTTP Content-Type header"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:http-rest:content-type",
+        "field": "content",
+        "start": 0,
+        "end": 286,
+        "contentHash": "9784fdac18aeb875830de64832923cb3b810af006d4d23b706f01b2952a76139"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:http-rest:accept-header",
+    "question": "What does the HTTP Accept header do?",
+    "variations": [
+      "How can a client express preferred response media types?",
+      "How is Accept different from Content-Type?",
+      "Does an Accept header itself describe the request body media type?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "HTTP Accept header"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:http-rest:accept-header",
+        "field": "content",
+        "start": 0,
+        "end": 311,
+        "contentHash": "3f1a9bcf6f66733762bd6fb2b1b649a020d8f81a7d9980661bd39bc99f2f89bf"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:http-rest:bearer-token",
+    "question": "How does bearer token authentication work?",
+    "variations": [
+      "How is a bearer token sent in an Authorization header?",
+      "Why must bearer tokens be protected from disclosure?",
+      "Does possessing a bearer token grant access to every resource?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "Bearer token authentication"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:http-rest:bearer-token",
+        "field": "content",
+        "start": 0,
+        "end": 326,
+        "contentHash": "35b0d786bdb042a065689f966cd58b8d61ee64265f6750d82b4393c22282b509"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:http-rest:cookie-security",
+    "question": "What do Secure HttpOnly and SameSite cookies do?",
+    "variations": [
+      "Can JavaScript read an HttpOnly cookie through document.cookie?",
+      "What does the Secure cookie attribute restrict?",
+      "How does SameSite relate to cross-site cookie requests?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "HTTP cookie security attributes"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:http-rest:cookie-security",
+        "field": "content",
+        "start": 0,
+        "end": 326,
+        "contentHash": "bb6832a8f1f5c78f4875e723412b0756260433220349abb09600daf6685989d2"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:http-rest:rate-limit-429",
+    "question": "What does HTTP 429 mean?",
+    "variations": [
+      "How can a client respond to a 429 rate limit?",
+      "What may Retry-After say on a 429 response?",
+      "Why should retries consider the safety of the original operation?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "HTTP 429 rate limiting"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:http-rest:rate-limit-429",
+        "field": "content",
+        "start": 0,
+        "end": 265,
+        "contentHash": "b71de6a76159214b9dab017bea00c66cca2388c687ebe181a86df9b42e11b4ed"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
   }
 ]

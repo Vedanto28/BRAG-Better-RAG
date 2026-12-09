@@ -43,7 +43,7 @@
     {
       "id": "http-rest",
       "path": "domains/http-rest.json",
-      "sha256": "53520c53fa29559b2f0045414ae01c43ed3befd6daf12ed6ac795c5cdd1cca5b"
+      "sha256": "1d58f197666bf46d448f0a749f43cd4520d34b826afe558491e7637ded184331"
     },
     {
       "id": "authentication-security",
@@ -118,10 +118,10 @@
   ],
   "sources": {
     "path": "sources.json",
-    "sha256": "0bf3b5d47f90a75cad8c65d586844a175ead499b225cb6be3b354d9db295e80d"
+    "sha256": "8e57539c8248bdd6beb1d8f8d560e9ccbdf279d2bb858d7470f565d55e908d08"
   },
   "answers": {
     "path": "question-answer.json",
-    "sha256": "4e3e33dc1af203088c8154f2ba388b86a5fd434f3c657c3d47bc5d467aa71d3b"
+    "sha256": "ce326c06e3340fae57bb86b5b17650e8a28085837be23ad650086a5d58f6752b"
   }
 }
