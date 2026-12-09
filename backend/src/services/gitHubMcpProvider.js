@@ -344,6 +344,7 @@ export class GitHubMcpProvider {
   }
 
   formatEvidence(toolName, args, result) {
+    const repoInfo = this._repoInfo || { owner: "unknown", repo: "unknown" };
     let evidenceType = "pull_request";
     if (toolName.includes("issue")) evidenceType = "issue";
     if (toolName.includes("commit")) evidenceType = "commit";
@@ -370,7 +371,6 @@ export class GitHubMcpProvider {
     }
 
     const redactedPayload = redactAndCapPayload(result);
-    const repoInfo = this._repoInfo || { owner: "unknown", repo: "unknown" };
 
     return {
       provider: "github",

@@ -21,6 +21,7 @@ import {verifyLiveIntegration} from '../src/rag/verifyLiveIntegration.js';
 import {readFile} from 'node:fs/promises';
 import {evaluateContextIntelligence} from '../src/rag/evaluateContext.js';
 import {inspectEnvironmentPresence} from '../src/utils/environmentChecklist.js';
+import {GitHubMcpProvider} from '../src/services/gitHubMcpProvider.js';
 
 const engine=await createExperimentalRetriever({snapshot});
 const retriever=Object.freeze({...engine,retrieve:(q,o={})=>engine.retrieve(q,{...o,lanes:{vector:false}})});
@@ -215,4 +216,10 @@ test('environment checklist reports missing and placeholder keys without returni
   assert.equal(result.optionalProviders.find(r=>r.name==='ANTHROPIC_API_KEY').status,'placeholder');
   assert.equal(result.isolatedOnly.find(r=>r.name==='BRAG_EXPERIMENTAL_GEMINI_API_KEY').status,'missing');
   assert.ok(!JSON.stringify(result).includes('fixture-private-value'));assert.ok(!JSON.stringify(result).includes('fixture-model'));
+});
+test('legacy GitHub file evidence formats resolved repository metadata before using it',()=>{
+  const provider=new GitHubMcpProvider();provider._repoInfo={owner:'fixture',repo:'project'};
+  const evidence=provider.formatEvidence('get_file_contents',{path:'src/pool.js'},{content:'fixture source'});
+  assert.equal(evidence.repository,'fixture/project');assert.match(evidence.summary,/fixture\/project/);
+  assert.equal(evidence.evidenceType,'file_content');
 });
