@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ki:git-github:restore-index",
+    "title": "Git restore staged",
+    "topic": "Git restore staged",
+    "category": "Software Engineering",
+    "domain": "git-github",
+    "knowledgeType": "concept",
+    "content": "Git restore --staged changes selected paths in the index, normally from HEAD. It does not change the working tree unless --worktree is also requested. Inspect status and diff before discarding any staged or local work.",
+    "keywords": [
+      "Git restore staged",
+      "Git",
+      "restore index"
+    ],
+    "applicability": {
+      "technology": "Git",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "git-restore",
+        "title": "Restore sources, index and working tree",
+        "publisher": "Git",
+        "url": "https://git-scm.com/docs/git-restore",
+        "section": "Restore sources, index and working tree",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:git-github:restore-source",
+    "title": "Git restore source",
+    "topic": "Git restore source",
+    "category": "Software Engineering",
+    "domain": "git-github",
+    "knowledgeType": "concept",
+    "content": "Git restore --source selects the tree from which paths are restored. Restoring file contents from an older commit does not move the current branch pointer. The chosen index or working-tree destination can still overwrite changes.",
+    "keywords": [
+      "Git restore source",
+      "Git",
+      "restore source"
+    ],
+    "applicability": {
+      "technology": "Git",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "git-restore",
+        "title": "Restore sources, index and working tree",
+        "publisher": "Git",
+        "url": "https://git-scm.com/docs/git-restore",
+        "section": "Restore sources, index and working tree",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:git-github:restore-loss",
+    "title": "Git restore uncommitted edits",
+    "topic": "Git restore uncommitted edits",
+    "category": "Software Engineering",
+    "domain": "git-github",
+    "knowledgeType": "troubleshooting",
+    "content": "Restoring working-tree paths can discard uncommitted file edits. Review the exact paths and diffs and preserve needed changes first. A restore operation should not be mistaken for creating a reversible history commit.",
+    "keywords": [
+      "Git restore uncommitted edits",
+      "Git",
+      "restore loss"
+    ],
+    "applicability": {
+      "technology": "Git",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "git-restore",
+        "title": "Restore sources, index and working tree",
+        "publisher": "Git",
+        "url": "https://git-scm.com/docs/git-restore",
+        "section": "Restore sources, index and working tree",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:git-github:revert-commit",
+    "title": "Git revert commit",
+    "topic": "Git revert commit",
+    "category": "Software Engineering",
+    "domain": "git-github",
+    "knowledgeType": "definition",
+    "content": "Git revert records a new commit that reverses the changes of an existing commit. It preserves the earlier commit in history, making it suitable for undoing a published change without rewriting that published history.",
+    "keywords": [
+      "Git revert commit",
+      "Git",
+      "revert commit"
+    ],
+    "applicability": {
+      "technology": "Git",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "git-revert",
+        "title": "Inverse commits, merge mainline and history semantics",
+        "publisher": "Git",
+        "url": "https://git-scm.com/docs/git-revert",
+        "section": "Inverse commits, merge mainline and history semantics",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:git-github:merge-mainline",
+    "title": "Git merge revert mainline",
+    "topic": "Git merge revert mainline",
+    "category": "Software Engineering",
+    "domain": "git-github",
+    "knowledgeType": "concept",
+    "content": "Reverting a Git merge requires selecting its mainline parent so Git knows which parent's perspective defines the change being reversed. Review the merge's parents; guessing the mainline can reverse the wrong set of changes.",
+    "keywords": [
+      "Git merge revert mainline",
+      "Git",
+      "merge mainline"
+    ],
+    "applicability": {
+      "technology": "Git",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "git-revert",
+        "title": "Inverse commits, merge mainline and history semantics",
+        "publisher": "Git",
+        "url": "https://git-scm.com/docs/git-revert",
+        "section": "Inverse commits, merge mainline and history semantics",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:git-github:revert-remerge",
+    "title": "Git merge revert ancestry",
+    "topic": "Git merge revert ancestry",
+    "category": "Software Engineering",
+    "domain": "git-github",
+    "knowledgeType": "concept",
+    "content": "A Git merge revert reverses tree changes but does not erase the merge's ancestry. Later merges can therefore treat previously merged commits as already integrated. Reintroducing those changes needs deliberate history and content planning.",
+    "keywords": [
+      "Git merge revert ancestry",
+      "Git",
+      "revert remerge"
+    ],
+    "applicability": {
+      "technology": "Git",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "git-revert",
+        "title": "Inverse commits, merge mainline and history semantics",
+        "publisher": "Git",
+        "url": "https://git-scm.com/docs/git-revert",
+        "section": "Inverse commits, merge mainline and history semantics",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  }
+]

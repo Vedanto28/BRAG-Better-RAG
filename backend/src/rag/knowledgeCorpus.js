@@ -45,8 +45,9 @@ export function validateCorpus(sources) {
     });
   }
   const words = entry => new Set(formatKnowledgeEntry(entry).toLowerCase().match(/[a-z0-9]+/g) || []);
+  const tokenSets = entries.map(({entry}) => words(entry));
   for (let i = 0; i < entries.length; i++) for (let j = i + 1; j < entries.length; j++) {
-    const a = words(entries[i].entry), b = words(entries[j].entry);
+    const a = tokenSets[i], b = tokenSets[j];
     const intersection = [...a].filter(word => b.has(word)).length;
     const similarity = intersection / new Set([...a, ...b]).size;
     if (similarity >= 0.65) warnings.push(`Content overlap ${Math.round(similarity * 100)}%: ${entries[i].label} / ${entries[j].label}`);

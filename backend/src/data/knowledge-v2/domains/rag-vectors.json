@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ki:rag-vectors:cosine-distance",
+    "title": "pgvector cosine distance",
+    "topic": "pgvector cosine distance",
+    "category": "AI Engineering",
+    "domain": "rag-vectors",
+    "knowledgeType": "concept",
+    "content": "In pgvector, the cosine distance operator <=> returns a distance where smaller values are closer. Cosine similarity can be computed as one minus that distance. Keep distance ordering separate from a similarity threshold's direction.",
+    "keywords": [
+      "pgvector cosine distance",
+      "pgvector",
+      "cosine distance"
+    ],
+    "applicability": {
+      "technology": "pgvector",
+      "versionScope": "pgvector 0.8.2"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "pgvector-082",
+        "title": "Cosine distance, approximate search and iterative scans",
+        "publisher": "pgvector maintainers",
+        "url": "https://raw.githubusercontent.com/pgvector/pgvector/v0.8.2/README.md",
+        "section": "Cosine distance, approximate search and iterative scans",
+        "version": "pgvector 0.8.2",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:rag-vectors:approximate-recall",
+    "title": "pgvector exact versus approximate search",
+    "topic": "pgvector exact versus approximate search",
+    "category": "AI Engineering",
+    "domain": "rag-vectors",
+    "knowledgeType": "comparison",
+    "content": "pgvector exact search evaluates the exact nearest-neighbor result, while approximate indexes trade some recall for speed. Compare results using a representative workload; an approximate index being fast does not establish that relevant neighbors were retained.",
+    "keywords": [
+      "pgvector exact versus approximate search",
+      "pgvector",
+      "approximate recall"
+    ],
+    "applicability": {
+      "technology": "pgvector",
+      "versionScope": "pgvector 0.8.2"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "pgvector-082",
+        "title": "Cosine distance, approximate search and iterative scans",
+        "publisher": "pgvector maintainers",
+        "url": "https://raw.githubusercontent.com/pgvector/pgvector/v0.8.2/README.md",
+        "section": "Cosine distance, approximate search and iterative scans",
+        "version": "pgvector 0.8.2",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:rag-vectors:ann-filtering",
+    "title": "pgvector filtered ANN",
+    "topic": "pgvector filtered ANN",
+    "category": "AI Engineering",
+    "domain": "rag-vectors",
+    "knowledgeType": "concept",
+    "content": "With pgvector approximate indexes, filtering can reduce the neighbors returned from scanned candidates. Iterative scans in supported versions can scan further. Verify eligibility and result depth instead of assuming a filtered LIMIT has examined every eligible row.",
+    "keywords": [
+      "pgvector filtered ANN",
+      "pgvector",
+      "ann filtering"
+    ],
+    "applicability": {
+      "technology": "pgvector",
+      "versionScope": "pgvector 0.8.2"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "pgvector-082",
+        "title": "Cosine distance, approximate search and iterative scans",
+        "publisher": "pgvector maintainers",
+        "url": "https://raw.githubusercontent.com/pgvector/pgvector/v0.8.2/README.md",
+        "section": "Cosine distance, approximate search and iterative scans",
+        "version": "pgvector 0.8.2",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:rag-vectors:bm25-saturation",
+    "title": "BM25 term saturation",
+    "topic": "BM25 term saturation",
+    "category": "AI Engineering",
+    "domain": "rag-vectors",
+    "knowledgeType": "concept",
+    "content": "BM25 uses term-frequency saturation rather than increasing relevance linearly for every repeated term. Its k1 parameter controls that saturation. A document repeating a query word many times should not gain unbounded score solely from repetition.",
+    "keywords": [
+      "BM25 term saturation",
+      "BM25",
+      "bm25 saturation"
+    ],
+    "applicability": {
+      "technology": "BM25",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "elastic-bm25",
+        "title": "BM25 k1, b and ranking-model settings",
+        "publisher": "Elastic",
+        "url": "https://www.elastic.co/docs/reference/elasticsearch/index-settings/similarity",
+        "section": "BM25 k1, b and ranking-model settings",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:rag-vectors:bm25-length",
+    "title": "BM25 length normalization",
+    "topic": "BM25 length normalization",
+    "category": "AI Engineering",
+    "domain": "rag-vectors",
+    "knowledgeType": "concept",
+    "content": "BM25's b parameter controls document-length normalization. Changing it changes how document length affects term-frequency contribution. Evaluate the setting on the intended corpus rather than assuming one length policy is optimal for every field.",
+    "keywords": [
+      "BM25 length normalization",
+      "BM25",
+      "bm25 length"
+    ],
+    "applicability": {
+      "technology": "BM25",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "elastic-bm25",
+        "title": "BM25 k1, b and ranking-model settings",
+        "publisher": "Elastic",
+        "url": "https://www.elastic.co/docs/reference/elasticsearch/index-settings/similarity",
+        "section": "BM25 k1, b and ranking-model settings",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:rag-vectors:bm25-defaults",
+    "title": "BM25 default parameters",
+    "topic": "BM25 default parameters",
+    "category": "AI Engineering",
+    "domain": "rag-vectors",
+    "knowledgeType": "configuration",
+    "content": "Elastic documents BM25 defaults of k1=1.2 and b=0.75 for its similarity settings. These are implementation defaults, not evidence that the same values optimize a different corpus or that scores are correctness probabilities.",
+    "keywords": [
+      "BM25 default parameters",
+      "BM25",
+      "bm25 defaults"
+    ],
+    "applicability": {
+      "technology": "BM25",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "elastic-bm25",
+        "title": "BM25 k1, b and ranking-model settings",
+        "publisher": "Elastic",
+        "url": "https://www.elastic.co/docs/reference/elasticsearch/index-settings/similarity",
+        "section": "BM25 k1, b and ranking-model settings",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  }
+]

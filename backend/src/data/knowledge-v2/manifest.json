@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "releaseVersion": "phase4-v1",
+  "legacy": {
+    "commit": "c8217b2ffe90e8bae4908ea1c9301d337d34f00d",
+    "files": {
+      "backendKnowledgeBase.json": "adc11d9f2a0b36b860b85f71d22bb77683da42b7321ad1da906899186edeee8d",
+      "debuggingKnowledgeBase.json": "0620ede240feb393f61a241d38a28d33c3db94b5f82caa3f8d63613aff4464e9",
+      "knowledgeBase.json": "7369e7c8f7a9b9193a6e82fe8e4364a0884973f3108215c02b22908a0616c800"
+    }
+  },
+  "domains": [
+    {
+      "id": "javascript-typescript",
+      "path": "domains/javascript-typescript.json",
+      "sha256": "a651bc49e961687daa231caee062a38a1cb1c927e3e164180ad03cdf5699da52"
+    },
+    {
+      "id": "node-express",
+      "path": "domains/node-express.json",
+      "sha256": "0fdfd1f017f276f8b3a4e29d5e4b12748acfe234135f5175b97fe66c0d3430f7"
+    },
+    {
+      "id": "react-frontend",
+      "path": "domains/react-frontend.json",
+      "sha256": "c60379444f0ff737498b2ba9d99d02624e6e4629ca6cb3e95c82a7cb1678636a"
+    },
+    {
+      "id": "python-fastapi",
+      "path": "domains/python-fastapi.json",
+      "sha256": "7afa1f01ab5cb11b513b2f07df183949b3c9978f3ced7e9ef8ce8dac5139552a"
+    },
+    {
+      "id": "postgresql-sql",
+      "path": "domains/postgresql-sql.json",
+      "sha256": "9ff74fe1dcf5229e035a557d782d7c7a5345a89c3763677f8993525928ee5f73"
+    },
+    {
+      "id": "mongodb-redis",
+      "path": "domains/mongodb-redis.json",
+      "sha256": "71fd9433b3c7b621b84fc19fb5eef157b15ee417505a15ae2ab7de6e6999498d"
+    },
+    {
+      "id": "http-rest",
+      "path": "domains/http-rest.json",
+      "sha256": "53520c53fa29559b2f0045414ae01c43ed3befd6daf12ed6ac795c5cdd1cca5b"
+    },
+    {
+      "id": "authentication-security",
+      "path": "domains/authentication-security.json",
+      "sha256": "1bfab65ff25c3791ccf8d2c55808176cc50ae3cebbb49d3c71dcd756e7da8872"
+    },
+    {
+      "id": "docker-containers",
+      "path": "domains/docker-containers.json",
+      "sha256": "2e3778ca593403ba90648db2013fc368a36560984281d162d806dddcfa602c4c"
+    },
+    {
+      "id": "git-github",
+      "path": "domains/git-github.json",
+      "sha256": "ca8a863cf44036d2a7bc8bb422aadc1ff70fec0f20d084ff3f53a71d6d204870"
+    },
+    {
+      "id": "linux-terminal",
+      "path": "domains/linux-terminal.json",
+      "sha256": "e093228b219ffc89af2c47c28e245c647b297b135889217954108c9161fbf528"
+    },
+    {
+      "id": "networking-dns",
+      "path": "domains/networking-dns.json",
+      "sha256": "dd4af165d7798fc8134cc58a6080534997c737658a754affdf1acf28ccc2fb1f"
+    },
+    {
+      "id": "cloud-deployment",
+      "path": "domains/cloud-deployment.json",
+      "sha256": "ad9959b2141cbf99de2d30cd3a5972cfc5eda8396303edbeaa848de93a7e9d67"
+    },
+    {
+      "id": "architecture-patterns",
+      "path": "domains/architecture-patterns.json",
+      "sha256": "02d0c137c9836a87f70ca5ed81a6956b2cf1ea63dba57a1e29fc3689bfb35b3f"
+    },
+    {
+      "id": "testing-debugging",
+      "path": "domains/testing-debugging.json",
+      "sha256": "c7d1bc1e991808c673f22f25ac4120a15e7b2e6fea7e2161aaed39ae84287642"
+    },
+    {
+      "id": "generative-ai",
+      "path": "domains/generative-ai.json",
+      "sha256": "7a62f53623aa2e631249e837bc3ca981ad7694e76885ec95f4af1e619a717d0f"
+    },
+    {
+      "id": "rag-vectors",
+      "path": "domains/rag-vectors.json",
+      "sha256": "9a46a135ae86f895f1dbb1ef2a8a492711e34605252fdd8d6681a644cf4968ea"
+    },
+    {
+      "id": "agents-mcp",
+      "path": "domains/agents-mcp.json",
+      "sha256": "523090f521d452f329e2ff85a25b7d64b1c32535b45e9440874999ab6c9dfcf5"
+    },
+    {
+      "id": "langchain-langgraph",
+      "path": "domains/langchain-langgraph.json",
+      "sha256": "630f15530c8714e192cb461e2752d5c15d2ebbd55d6ace9dbe2ab63f270e4fa1"
+    },
+    {
+      "id": "performance-concurrency",
+      "path": "domains/performance-concurrency.json",
+      "sha256": "6909eabf50e60bce270351473fe481e02887a669c92099829bd885541db59b14"
+    },
+    {
+      "id": "brag-project",
+      "path": "domains/brag-project.json",
+      "sha256": "d2913fdd84bfe51e5c4318061300ed9051e0cced21e2d238c27f9886c5d3bffc"
+    }
+  ],
+  "sources": {
+    "path": "sources.json",
+    "sha256": "03f241bb87a52ba780224ca24ed259c21371001e663a984fbb9a49338a284988"
+  },
+  "answers": {
+    "path": "question-answer.json",
+    "sha256": "d94b958bbeaf05020ac9f827f4646e2efc029655be827e56b89f8739bd38a533"
+  }
+}

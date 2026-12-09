@@ -27,6 +27,8 @@
 
 ## RAG 2.0 implementation status
 
+Phase 4 adds an opt-in governed local-answer path with source spans and zero provider/MCP calls for accepted answers. The review release contains **214 parents, 246 chunks and 576 question phrasings**. Coverage targets remain unmet and prospective routine acceptance is **10%**; this is not a completed production knowledge rollout. Local answering is disabled by default. See the [Phase 4 implementation and limitations](docs/rag-2.0/phase-4-knowledge-intelligence.md); reproduce with `cd backend`, `npm run validate:release`, `npm run test:offline` and `npm run eval:knowledge`.
+
 RAG 2.0 now has an explicitly selectable integration through the common Mechamaru orchestrator, fingerprinted keyword/vector corpora, bounded typed context, provider-aware budgets and citation-history persistence. **Legacy remains the production default.** Real isolated PostgreSQL/pgvector and offline integration checks pass; live embeddings, semantic hybrid quality and independent answer review remain unverified. Production rollout is **NO-GO** pending the gates in the [Phase 3E report](docs/rag-2.0/phase-3e-final-integration.md).
 
 See the [current architecture](docs/rag-2.0/architecture.md) and [environment / Render configuration checklist](docs/rag-2.0/environment-configuration.md). Existing illustrated benchmark figures below are historical evidence, not a claim that the new corpus has been activated. Reproduce current checks with `cd backend`, `npm run test:offline` and `npm run eval:final`; the safe `npm run check:env` reports presence without values.

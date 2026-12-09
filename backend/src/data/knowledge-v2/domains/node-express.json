@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ki:node-express:stream-backpressure",
+    "title": "Node stream backpressure",
+    "topic": "Node stream backpressure",
+    "category": "Backend",
+    "domain": "node-express",
+    "knowledgeType": "concept",
+    "content": "A writable stream returning false from write signals that the producer should pause until drain. Continuing to enqueue data ignores backpressure and can increase memory consumption; it is not a promise that the chunk was rejected.",
+    "keywords": [
+      "Node stream backpressure",
+      "Node",
+      "stream backpressure"
+    ],
+    "applicability": {
+      "technology": "Node",
+      "versionScope": "Node.js 24.4.1"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "node-streams",
+        "title": "Writable backpressure, pipeline and async iteration",
+        "publisher": "Node.js",
+        "url": "https://nodejs.org/download/release/v24.4.1/docs/api/stream.html",
+        "section": "Writable backpressure, pipeline and async iteration",
+        "version": "Node.js 24.4.1",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:node-express:pipeline-errors",
+    "title": "Node stream.pipeline",
+    "topic": "Node stream.pipeline",
+    "category": "Backend",
+    "domain": "node-express",
+    "knowledgeType": "concept",
+    "content": "Node stream.pipeline coordinates backpressure and propagates failures across a pipeline. Its promise form can be awaited to observe completion or failure. Consider destination shutdown semantics, especially when piping into an HTTP response.",
+    "keywords": [
+      "Node stream.pipeline",
+      "Node",
+      "pipeline errors"
+    ],
+    "applicability": {
+      "technology": "Node",
+      "versionScope": "Node.js 24.4.1"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "node-streams",
+        "title": "Writable backpressure, pipeline and async iteration",
+        "publisher": "Node.js",
+        "url": "https://nodejs.org/download/release/v24.4.1/docs/api/stream.html",
+        "section": "Writable backpressure, pipeline and async iteration",
+        "version": "Node.js 24.4.1",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:node-express:readable-iteration",
+    "title": "Node readable async iteration",
+    "topic": "Node readable async iteration",
+    "category": "Backend",
+    "domain": "node-express",
+    "knowledgeType": "concept",
+    "content": "A Node readable stream can be consumed using asynchronous iteration. Each iteration obtains data as it becomes available, rather than requiring the entire input in memory. Handle errors and early-exit cleanup according to the stream API.",
+    "keywords": [
+      "Node readable async iteration",
+      "Node",
+      "readable iteration"
+    ],
+    "applicability": {
+      "technology": "Node",
+      "versionScope": "Node.js 24.4.1"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "node-streams",
+        "title": "Writable backpressure, pipeline and async iteration",
+        "publisher": "Node.js",
+        "url": "https://nodejs.org/download/release/v24.4.1/docs/api/stream.html",
+        "section": "Writable backpressure, pipeline and async iteration",
+        "version": "Node.js 24.4.1",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:node-express:express-default-status",
+    "title": "Express default error status",
+    "topic": "Express default error status",
+    "category": "Backend",
+    "domain": "node-express",
+    "knowledgeType": "concept",
+    "content": "Express's default error handler uses an error status or statusCode when it is in the 4xx or 5xx range; otherwise it uses 500. Custom error responses should not expose internal error details to clients.",
+    "keywords": [
+      "Express default error status",
+      "Express",
+      "express default status"
+    ],
+    "applicability": {
+      "technology": "Express",
+      "versionScope": "Express 5"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "express-errors",
+        "title": "Default error handler and headersSent",
+        "publisher": "Express",
+        "url": "https://expressjs.com/en/guide/error-handling/",
+        "section": "Default error handler and headersSent",
+        "version": "Express 5",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:node-express:express-headers-sent",
+    "title": "Express headersSent error",
+    "topic": "Express headersSent error",
+    "category": "Backend",
+    "domain": "node-express",
+    "knowledgeType": "troubleshooting",
+    "content": "If an Express response has already started, a custom error handler should delegate with next(error) when headersSent is true. Trying to send another response cannot safely replace headers that have already been transmitted.",
+    "keywords": [
+      "Express headersSent error",
+      "Express",
+      "express headers sent"
+    ],
+    "applicability": {
+      "technology": "Express",
+      "versionScope": "Express 5"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "express-errors",
+        "title": "Default error handler and headersSent",
+        "publisher": "Express",
+        "url": "https://expressjs.com/en/guide/error-handling/",
+        "section": "Default error handler and headersSent",
+        "version": "Express 5",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:node-express:express-production-stack",
+    "title": "Express production stack traces",
+    "topic": "Express production stack traces",
+    "category": "Backend",
+    "domain": "node-express",
+    "knowledgeType": "concept",
+    "content": "Express's default error handler omits the stack trace from its response in production mode. That behavior does not sanitize a custom handler automatically; custom responses and logs still need deliberate disclosure controls.",
+    "keywords": [
+      "Express production stack traces",
+      "Express",
+      "express production stack"
+    ],
+    "applicability": {
+      "technology": "Express",
+      "versionScope": "Express 5"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "express-errors",
+        "title": "Default error handler and headersSent",
+        "publisher": "Express",
+        "url": "https://expressjs.com/en/guide/error-handling/",
+        "section": "Default error handler and headersSent",
+        "version": "Express 5",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  }
+]

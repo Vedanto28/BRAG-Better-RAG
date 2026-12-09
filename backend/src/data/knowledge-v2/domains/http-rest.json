@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ki:http-rest:safe-idempotent",
+    "title": "HTTP safety versus idempotency",
+    "topic": "HTTP safety versus idempotency",
+    "category": "Networking",
+    "domain": "http-rest",
+    "knowledgeType": "comparison",
+    "content": "An HTTP safe method is intended to avoid requesting a state change. Idempotency instead means repeated identical requests have the same intended server effect as one. Logging can still occur, and safe does not mean authorization is unnecessary.",
+    "keywords": [
+      "HTTP safety versus idempotency",
+      "HTTP",
+      "safe idempotent"
+    ],
+    "applicability": {
+      "technology": "HTTP",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "http-methods",
+        "title": "Method semantics: safety, idempotency and HEAD",
+        "publisher": "MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods",
+        "section": "Method semantics: safety, idempotency and HEAD",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:http-rest:put-post",
+    "title": "HTTP PUT versus POST",
+    "topic": "HTTP PUT versus POST",
+    "category": "Networking",
+    "domain": "http-rest",
+    "knowledgeType": "comparison",
+    "content": "HTTP PUT is defined as idempotent replacement of a target representation. POST requests processing according to the resource's semantics and is not generally idempotent. Do not assume retrying an arbitrary POST cannot repeat side effects.",
+    "keywords": [
+      "HTTP PUT versus POST",
+      "HTTP",
+      "put post"
+    ],
+    "applicability": {
+      "technology": "HTTP",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "http-methods",
+        "title": "Method semantics: safety, idempotency and HEAD",
+        "publisher": "MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods",
+        "section": "Method semantics: safety, idempotency and HEAD",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:http-rest:head-response",
+    "title": "HTTP HEAD response",
+    "topic": "HTTP HEAD response",
+    "category": "Networking",
+    "domain": "http-rest",
+    "knowledgeType": "definition",
+    "content": "HTTP HEAD requests the headers that a corresponding GET would return without the response body. It is useful for metadata checks, but a client should not treat a bodyless HEAD response as an empty GET representation.",
+    "keywords": [
+      "HTTP HEAD response",
+      "HTTP",
+      "head response"
+    ],
+    "applicability": {
+      "technology": "HTTP",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "http-methods",
+        "title": "Method semantics: safety, idempotency and HEAD",
+        "publisher": "MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods",
+        "section": "Method semantics: safety, idempotency and HEAD",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:http-rest:no-cache-no-store",
+    "title": "HTTP no-cache versus no-store",
+    "topic": "HTTP no-cache versus no-store",
+    "category": "Networking",
+    "domain": "http-rest",
+    "knowledgeType": "comparison",
+    "content": "HTTP Cache-Control no-cache permits storage but requires successful validation before reuse. no-store tells a cache not to store the response. The names are not interchangeable, and neither directive substitutes for authorization controls.",
+    "keywords": [
+      "HTTP no-cache versus no-store",
+      "HTTP",
+      "no cache no store"
+    ],
+    "applicability": {
+      "technology": "HTTP",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "http-cache",
+        "title": "Cache-Control directives and validation",
+        "publisher": "MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching",
+        "section": "Cache-Control directives and validation",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:http-rest:private-cache",
+    "title": "HTTP private cache control",
+    "topic": "HTTP private cache control",
+    "category": "Networking",
+    "domain": "http-rest",
+    "knowledgeType": "configuration",
+    "content": "Use Cache-Control private when a response may be stored in a browser's private cache but must not be stored by shared caches. This does not itself encrypt the response or replace correct authentication and authorization.",
+    "keywords": [
+      "HTTP private cache control",
+      "HTTP",
+      "private cache"
+    ],
+    "applicability": {
+      "technology": "HTTP",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "http-cache",
+        "title": "Cache-Control directives and validation",
+        "publisher": "MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching",
+        "section": "Cache-Control directives and validation",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:http-rest:etag-revalidation",
+    "title": "HTTP ETag revalidation",
+    "topic": "HTTP ETag revalidation",
+    "category": "Networking",
+    "domain": "http-rest",
+    "knowledgeType": "concept",
+    "content": "An HTTP cache can revalidate a stored representation using its ETag with If-None-Match. A 304 response indicates that the cached representation remains usable; it does not supply a new full response body.",
+    "keywords": [
+      "HTTP ETag revalidation",
+      "HTTP",
+      "etag revalidation"
+    ],
+    "applicability": {
+      "technology": "HTTP",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "http-cache",
+        "title": "Cache-Control directives and validation",
+        "publisher": "MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching",
+        "section": "Cache-Control directives and validation",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  }
+]

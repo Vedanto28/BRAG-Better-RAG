@@ -1,0 +1,451 @@
+{
+  "version": "phase3d-offline-v1",
+  "corpusIdentity": "c8d9a5732dcf8ddf0d3fb8dae9dd0461cdac15343de1b2e40a3683a29802d1cf",
+  "environment": {
+    "node": "v24.4.1",
+    "platform": "win32",
+    "cpu": "11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz",
+    "logicalCpus": 8
+  },
+  "methodology": {
+    "annotationPolicy": "Engineer source review, not independent human adjudication. Required spans and excluded sibling sections were authored from governed source text before running the context benchmark, never from retriever outputs. Labels are targets, not exhaustive judgments. Prospective queries were absent from Phase 3C and are not used to select gate parameters; broader concept overlap remains.",
+    "originalPartitionsPreserved": true,
+    "gateDefaults": {
+      "minCoverage": 0.34,
+      "minTerms": 2
+    },
+    "limitations": "All retrieval is real local lexical retrieval. No semantic vectors or live generation. Previously inspected held-out queries are regression inputs, not pristine tuning evidence. New prospective labels require independent review. Coverage measures known targets, not exhaustive recall. All B-E variants enforce the same safety budget; E adds prompt citation labels. A retains the actual 5000-character legacy cut.",
+    "repetitions": 3,
+    "fixtureCount": 45,
+    "counter": "utf8-bytes-conservative-estimate-v1",
+    "exactTokenCounts": false,
+    "calibratedProbabilities": false
+  },
+  "developmentGateComparison": [
+    {
+      "minCoverage": 0.25,
+      "minTerms": 2,
+      "rows": [
+        {
+          "id": "meta-01",
+          "accepted": [
+            "cGctMDAy::v1::symptoms-causes::0",
+            "cGctMDAy::v1::investigation-evidence::0"
+          ],
+          "targetParentsFound": 1
+        },
+        {
+          "id": "meta-02",
+          "accepted": [
+            "cmVzdC0wMDE::v1::record::0"
+          ],
+          "targetParentsFound": 1
+        },
+        {
+          "id": "meta-03",
+          "accepted": [
+            "ZW1iZWRkaW5ncy0wMDE::v1::record::0",
+            "Z2VtaW5pLTAwMQ::v1::record::0"
+          ],
+          "targetParentsFound": 1
+        },
+        {
+          "id": "meta-07",
+          "accepted": [
+            "cHJvamVjdDpwZXJzaXN0ZW5jZQ::v1::record::0",
+            "YnJhZy1hcmNoLTAwMQ::v1::record::0",
+            "YnJhZy1saW0tMDAx::v1::record::0",
+            "YnJhZy0wMDE::v1::record::0",
+            "YnJhZy1jYXAtMDAx::v1::record::0",
+            "bWVjaGFtYXJ1LTAwMQ::v1::record::0",
+            "cHJvamVjdDpldmFsdWF0aW9u::v1::record::0",
+            "YnJhZy1vcmNoLTAwMQ::v1::record::0",
+            "YnJhZy1wcm92LTAwMQ::v1::record::0",
+            "Z2VtaW5pLTAwMQ::v1::record::0",
+            "b3BlbmFpLTAwMg::v1::record::0",
+            "YnJhZy1tY3AtMDAx::v1::record::0"
+          ],
+          "targetParentsFound": 2
+        },
+        {
+          "id": "meta-08",
+          "accepted": [
+            "bm9kZS0wMDM::v1::record::0"
+          ],
+          "targetParentsFound": 1
+        },
+        {
+          "id": "meta-11",
+          "accepted": [
+            "cGctMDAx::v1::symptoms-causes::0",
+            "cGctMDAx::v1::investigation-evidence::0",
+            "YXV0aC0wMDY::v1::symptoms-causes::0"
+          ],
+          "targetParentsFound": 1
+        },
+        {
+          "id": "meta-12",
+          "accepted": [
+            "cGctMDAx::v1::investigation-evidence::0",
+            "cGctMDAx::v1::symptoms-causes::0"
+          ],
+          "targetParentsFound": 1
+        },
+        {
+          "id": "meta-13",
+          "accepted": [
+            "cGctMDAx::v1::investigation-evidence::0",
+            "cGctMDAx::v1::fix-search::0",
+            "cGctMDAx::v1::symptoms-causes::0"
+          ],
+          "targetParentsFound": 1
+        },
+        {
+          "id": "meta-17",
+          "accepted": [
+            "cGctMDAy::v1::investigation-evidence::0",
+            "cGctMDAy::v1::symptoms-causes::0",
+            "ZG9ja2VyLTAwMQ::v1::investigation-evidence::0",
+            "aW5mcmE6Y2ktY2FjaGUtZHJpZnQ::v1::record::0"
+          ],
+          "targetParentsFound": 1
+        },
+        {
+          "id": "meta-18",
+          "accepted": [
+            "cGctMDAy::v1::fix-search::0",
+            "cGctMDAy::v1::symptoms-causes::0",
+            "cGctMDAy::v1::investigation-evidence::0"
+          ],
+          "targetParentsFound": 1
+        },
+        {
+          "id": "meta-19",
+          "accepted": [
+            "bm9kZS0wMDE::v1::investigation-evidence::0",
+            "bm9kZS0wMDE::v1::symptoms-causes::0",
+            "cmVkaXMtMDAx::v1::investigation-evidence::0",
+            "YXN5bmMtMDAx::v1::symptoms-causes::0"
+          ],
+          "targetParentsFound": 1
+        },
+        {
+          "id": "meta-20",
+          "accepted": [
+            "bm9kZS0wMDE::v1::fix-search::0",
+            "bm9kZS0wMDE::v1::investigation-evidence::0",
+            "cmVkaXMtMDAx::v1::investigation-evidence::0",
+            "cmVkaXMtMDAy::v1::symptoms-causes::0",
+            "bm9kZS0wMDE::v1::symptoms-causes::0",
+            "ZGItMDAy::v1::record::0"
+          ],
+          "targetParentsFound": 1
+        },
+        {
+          "id": "meta-27",
+          "accepted": [
+            "ZW52LTAwMw::v1::record::0",
+            "ZGItMDA0::v1::record::0",
+            "ZW52LTAwMQ::v1::record::0",
+            "cmVzdC0wMDI::v1::symptoms-causes::0",
+            "ZGItMDAx::v1::record::0",
+            "cGctMDAx::v1::symptoms-causes::0",
+            "cGctMDAx::v1::investigation-evidence::0",
+            "cmVzdC0wMDI::v1::investigation-evidence::0"
+          ],
+          "targetParentsFound": 2
+        }
+      ]
+    },
+    {
+      "minCoverage": 0.34,
+      "minTerms": 2,
+      "rows": [
+        {
+          "id": "meta-01",
+          "accepted": [
+            "cGctMDAy::v1::symptoms-causes::0",
+            "cGctMDAy::v1::investigation-evidence::0"
+          ],
+          "targetParentsFound": 1
+        },
+        {
+          "id": "meta-02",
+          "accepted": [
+            "cmVzdC0wMDE::v1::record::0"
+          ],
+          "targetParentsFound": 1
+        },
+        {
+          "id": "meta-03",
+          "accepted": [
+            "ZW1iZWRkaW5ncy0wMDE::v1::record::0",
+            "Z2VtaW5pLTAwMQ::v1::record::0"
+          ],
+          "targetParentsFound": 1
+        },
+        {
+          "id": "meta-07",
+          "accepted": [
+            "cHJvamVjdDpwZXJzaXN0ZW5jZQ::v1::record::0",
+            "YnJhZy1hcmNoLTAwMQ::v1::record::0",
+            "YnJhZy1saW0tMDAx::v1::record::0",
+            "YnJhZy0wMDE::v1::record::0",
+            "YnJhZy1jYXAtMDAx::v1::record::0",
+            "bWVjaGFtYXJ1LTAwMQ::v1::record::0",
+            "cHJvamVjdDpldmFsdWF0aW9u::v1::record::0",
+            "YnJhZy1vcmNoLTAwMQ::v1::record::0",
+            "YnJhZy1wcm92LTAwMQ::v1::record::0",
+            "Z2VtaW5pLTAwMQ::v1::record::0",
+            "b3BlbmFpLTAwMg::v1::record::0",
+            "YnJhZy1tY3AtMDAx::v1::record::0"
+          ],
+          "targetParentsFound": 2
+        },
+        {
+          "id": "meta-08",
+          "accepted": [
+            "bm9kZS0wMDM::v1::record::0"
+          ],
+          "targetParentsFound": 1
+        },
+        {
+          "id": "meta-11",
+          "accepted": [
+            "cGctMDAx::v1::symptoms-causes::0",
+            "cGctMDAx::v1::investigation-evidence::0"
+          ],
+          "targetParentsFound": 1
+        },
+        {
+          "id": "meta-12",
+          "accepted": [
+            "cGctMDAx::v1::investigation-evidence::0",
+            "cGctMDAx::v1::symptoms-causes::0"
+          ],
+          "targetParentsFound": 1
+        },
+        {
+          "id": "meta-13",
+          "accepted": [
+            "cGctMDAx::v1::investigation-evidence::0",
+            "cGctMDAx::v1::fix-search::0",
+            "cGctMDAx::v1::symptoms-causes::0"
+          ],
+          "targetParentsFound": 1
+        },
+        {
+          "id": "meta-17",
+          "accepted": [
+            "cGctMDAy::v1::investigation-evidence::0",
+            "cGctMDAy::v1::symptoms-causes::0",
+            "ZG9ja2VyLTAwMQ::v1::investigation-evidence::0",
+            "aW5mcmE6Y2ktY2FjaGUtZHJpZnQ::v1::record::0"
+          ],
+          "targetParentsFound": 1
+        },
+        {
+          "id": "meta-18",
+          "accepted": [
+            "cGctMDAy::v1::fix-search::0",
+            "cGctMDAy::v1::symptoms-causes::0",
+            "cGctMDAy::v1::investigation-evidence::0"
+          ],
+          "targetParentsFound": 1
+        },
+        {
+          "id": "meta-19",
+          "accepted": [
+            "bm9kZS0wMDE::v1::investigation-evidence::0",
+            "bm9kZS0wMDE::v1::symptoms-causes::0",
+            "cmVkaXMtMDAx::v1::investigation-evidence::0"
+          ],
+          "targetParentsFound": 1
+        },
+        {
+          "id": "meta-20",
+          "accepted": [
+            "bm9kZS0wMDE::v1::fix-search::0",
+            "bm9kZS0wMDE::v1::investigation-evidence::0",
+            "cmVkaXMtMDAx::v1::investigation-evidence::0",
+            "cmVkaXMtMDAy::v1::symptoms-causes::0",
+            "bm9kZS0wMDE::v1::symptoms-causes::0",
+            "ZGItMDAy::v1::record::0"
+          ],
+          "targetParentsFound": 1
+        },
+        {
+          "id": "meta-27",
+          "accepted": [
+            "ZW52LTAwMw::v1::record::0",
+            "ZGItMDA0::v1::record::0",
+            "ZW52LTAwMQ::v1::record::0"
+          ],
+          "targetParentsFound": 2
+        }
+      ]
+    },
+    {
+      "minCoverage": 0.5,
+      "minTerms": 2,
+      "rows": [
+        {
+          "id": "meta-01",
+          "accepted": [
+            "cGctMDAy::v1::symptoms-causes::0",
+            "cGctMDAy::v1::investigation-evidence::0"
+          ],
+          "targetParentsFound": 1
+        },
+        {
+          "id": "meta-02",
+          "accepted": [
+            "cmVzdC0wMDE::v1::record::0"
+          ],
+          "targetParentsFound": 1
+        },
+        {
+          "id": "meta-03",
+          "accepted": [
+            "ZW1iZWRkaW5ncy0wMDE::v1::record::0",
+            "Z2VtaW5pLTAwMQ::v1::record::0"
+          ],
+          "targetParentsFound": 1
+        },
+        {
+          "id": "meta-07",
+          "accepted": [
+            "cHJvamVjdDpwZXJzaXN0ZW5jZQ::v1::record::0",
+            "YnJhZy1hcmNoLTAwMQ::v1::record::0",
+            "YnJhZy1saW0tMDAx::v1::record::0",
+            "YnJhZy0wMDE::v1::record::0",
+            "YnJhZy1jYXAtMDAx::v1::record::0",
+            "bWVjaGFtYXJ1LTAwMQ::v1::record::0",
+            "cHJvamVjdDpldmFsdWF0aW9u::v1::record::0",
+            "YnJhZy1vcmNoLTAwMQ::v1::record::0",
+            "YnJhZy1wcm92LTAwMQ::v1::record::0",
+            "Z2VtaW5pLTAwMQ::v1::record::0",
+            "b3BlbmFpLTAwMg::v1::record::0",
+            "YnJhZy1tY3AtMDAx::v1::record::0"
+          ],
+          "targetParentsFound": 2
+        },
+        {
+          "id": "meta-08",
+          "accepted": [
+            "bm9kZS0wMDM::v1::record::0"
+          ],
+          "targetParentsFound": 1
+        },
+        {
+          "id": "meta-11",
+          "accepted": [
+            "cGctMDAx::v1::symptoms-causes::0",
+            "cGctMDAx::v1::investigation-evidence::0"
+          ],
+          "targetParentsFound": 1
+        },
+        {
+          "id": "meta-12",
+          "accepted": [
+            "cGctMDAx::v1::investigation-evidence::0",
+            "cGctMDAx::v1::symptoms-causes::0"
+          ],
+          "targetParentsFound": 1
+        },
+        {
+          "id": "meta-13",
+          "accepted": [
+            "cGctMDAx::v1::investigation-evidence::0",
+            "cGctMDAx::v1::fix-search::0",
+            "cGctMDAx::v1::symptoms-causes::0"
+          ],
+          "targetParentsFound": 1
+        },
+        {
+          "id": "meta-17",
+          "accepted": [
+            "cGctMDAy::v1::investigation-evidence::0"
+          ],
+          "targetParentsFound": 1
+        },
+        {
+          "id": "meta-18",
+          "accepted": [
+            "cGctMDAy::v1::fix-search::0",
+            "cGctMDAy::v1::symptoms-causes::0",
+            "cGctMDAy::v1::investigation-evidence::0"
+          ],
+          "targetParentsFound": 1
+        },
+        {
+          "id": "meta-19",
+          "accepted": [
+            "bm9kZS0wMDE::v1::investigation-evidence::0",
+            "bm9kZS0wMDE::v1::symptoms-causes::0",
+            "cmVkaXMtMDAx::v1::investigation-evidence::0"
+          ],
+          "targetParentsFound": 1
+        },
+        {
+          "id": "meta-20",
+          "accepted": [
+            "bm9kZS0wMDE::v1::fix-search::0",
+            "bm9kZS0wMDE::v1::investigation-evidence::0",
+            "cmVkaXMtMDAx::v1::investigation-evidence::0",
+            "cmVkaXMtMDAy::v1::symptoms-causes::0",
+            "bm9kZS0wMDE::v1::symptoms-causes::0",
+            "ZGItMDAy::v1::record::0"
+          ],
+          "targetParentsFound": 1
+        },
+        {
+          "id": "meta-27",
+          "accepted": [
+            "ZW52LTAwMw::v1::record::0",
+            "ZGItMDA0::v1::record::0",
+            "ZW52LTAwMQ::v1::record::0"
+          ],
+          "targetParentsFound": 2
+        }
+      ]
+    }
+  ],
+  "endToEnd": [
+    {
+      "query": "What are embeddings?",
+      "latency": {
+        "samples": 3,
+        "medianMs": 3.0799999999999272,
+        "p95Ms": 14.542199999999866
+      },
+      "contextStatus": "accepted",
+      "liveGeneration": false
+    },
+    {
+      "query": "Why PostgreSQL pool timeout?",
+      "latency": {
+        "samples": 3,
+        "medianMs": 5.327600000000075,
+        "p95Ms": 6.321699999999964
+      },
+      "contextStatus": "accepted",
+      "liveGeneration": false
+    },
+    {
+      "query": "Who won the football match?",
+      "latency": {
+        "samples": 3,
+        "medianMs": 3.077400000000125,
+        "p95Ms": 3.4306000000001404
+      },
+      "contextStatus": "uncertain_matches",
+      "liveGeneration": false
+    }
+  ],
+  "blocked": [
+    "real pgvector: Docker Linux engine unavailable",
+    "real embedding and semantic answer-quality assessment",
+    "production MCP/persistence integration and activation"
+  ]
+}

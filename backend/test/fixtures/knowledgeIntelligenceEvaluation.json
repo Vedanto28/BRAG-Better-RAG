@@ -1,0 +1,3661 @@
+{
+  "schemaVersion": 1,
+  "reviewStatus": "Agent source review only; independent human adjudication pending",
+  "policy": "Development and locked partitions have disjoint newly authored parents and domains. Questions authored from reviewed source facts before retrieval evaluation, not copied FAQ variations. Older legacy topics may overlap; no claim of pristine subject matter.",
+  "fixtures": [
+    {
+      "id": "eval:javascript-typescript:const-binding:1",
+      "split": "development",
+      "query": "Define the guarantee of a const binding.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:javascript-typescript:const-binding"
+      ],
+      "requiredFacts": [
+        "does not freeze"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:javascript-typescript:const-binding:2",
+      "split": "development",
+      "query": "What does const mean for object mutation?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:javascript-typescript:const-binding"
+      ],
+      "requiredFacts": [
+        "does not freeze"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:javascript-typescript:const-scope:1",
+      "split": "development",
+      "query": "How does block scope affect a const binding?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:javascript-typescript:const-scope"
+      ],
+      "requiredFacts": [
+        "ReferenceError"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:javascript-typescript:const-scope:2",
+      "split": "development",
+      "query": "Explain the const initialization access restriction.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:javascript-typescript:const-scope"
+      ],
+      "requiredFacts": [
+        "ReferenceError"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:javascript-typescript:const-initializer:1",
+      "split": "development",
+      "query": "Why does const require an initializer?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:javascript-typescript:const-initializer"
+      ],
+      "requiredFacts": [
+        "syntax error"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:javascript-typescript:const-initializer:2",
+      "split": "development",
+      "query": "Investigate the error from an uninitialized const declaration.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:javascript-typescript:const-initializer"
+      ],
+      "requiredFacts": [
+        "syntax error"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:javascript-typescript:type-guard:1",
+      "split": "development",
+      "query": "How do runtime checks narrow a TypeScript union?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:javascript-typescript:type-guard"
+      ],
+      "requiredFacts": [
+        "not runtime validation"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:javascript-typescript:type-guard:2",
+      "split": "development",
+      "query": "Explain why a type predicate needs a correct implementation.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:javascript-typescript:type-guard"
+      ],
+      "requiredFacts": [
+        "not runtime validation"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:javascript-typescript:discriminated-union:1",
+      "split": "development",
+      "query": "Define the role of a TypeScript union discriminator.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:javascript-typescript:discriminated-union"
+      ],
+      "requiredFacts": [
+        "distinct literal value"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:javascript-typescript:discriminated-union:2",
+      "split": "development",
+      "query": "What is a literal tag in a discriminated union?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:javascript-typescript:discriminated-union"
+      ],
+      "requiredFacts": [
+        "distinct literal value"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:javascript-typescript:never-exhaustiveness:1",
+      "split": "development",
+      "query": "How does TypeScript detect an unhandled union case?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:javascript-typescript:never-exhaustiveness"
+      ],
+      "requiredFacts": [
+        "missing case"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:javascript-typescript:never-exhaustiveness:2",
+      "split": "development",
+      "query": "Explain the never exhaustiveness pattern.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:javascript-typescript:never-exhaustiveness"
+      ],
+      "requiredFacts": [
+        "missing case"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:node-express:stream-backpressure:1",
+      "split": "development",
+      "query": "How does a producer respond to writable backpressure?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:node-express:stream-backpressure"
+      ],
+      "requiredFacts": [
+        "until drain"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:node-express:stream-backpressure:2",
+      "split": "development",
+      "query": "Explain write returning false and the drain event.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:node-express:stream-backpressure"
+      ],
+      "requiredFacts": [
+        "until drain"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:node-express:pipeline-errors:1",
+      "split": "development",
+      "query": "How does a Node pipeline propagate a stream failure?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:node-express:pipeline-errors"
+      ],
+      "requiredFacts": [
+        "propagates failures"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:node-express:pipeline-errors:2",
+      "split": "development",
+      "query": "Explain why stream.pipeline is useful for connected streams.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:node-express:pipeline-errors"
+      ],
+      "requiredFacts": [
+        "propagates failures"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:node-express:readable-iteration:1",
+      "split": "development",
+      "query": "How does a Node readable provide data incrementally?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:node-express:readable-iteration"
+      ],
+      "requiredFacts": [
+        "entire input"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:node-express:readable-iteration:2",
+      "split": "development",
+      "query": "Explain async iteration over stream chunks.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:node-express:readable-iteration"
+      ],
+      "requiredFacts": [
+        "entire input"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:node-express:express-default-status:1",
+      "split": "development",
+      "query": "How does Express choose HTTP 500 for an error?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:node-express:express-default-status"
+      ],
+      "requiredFacts": [
+        "otherwise it uses 500"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:node-express:express-default-status:2",
+      "split": "development",
+      "query": "Explain the default Express error response status.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:node-express:express-default-status"
+      ],
+      "requiredFacts": [
+        "otherwise it uses 500"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:node-express:express-headers-sent:1",
+      "split": "development",
+      "query": "Why does headersSent change Express error handling?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:node-express:express-headers-sent"
+      ],
+      "requiredFacts": [
+        "next(error)"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:node-express:express-headers-sent:2",
+      "split": "development",
+      "query": "Troubleshoot sending another response after headers.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:node-express:express-headers-sent"
+      ],
+      "requiredFacts": [
+        "next(error)"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:node-express:express-production-stack:1",
+      "split": "development",
+      "query": "How does production mode protect the default Express stack response?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:node-express:express-production-stack"
+      ],
+      "requiredFacts": [
+        "does not sanitize"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:node-express:express-production-stack:2",
+      "split": "development",
+      "query": "Explain why a custom handler must control error disclosure.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:node-express:express-production-stack"
+      ],
+      "requiredFacts": [
+        "does not sanitize"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:react-frontend:effect-purpose:1",
+      "split": "development",
+      "query": "Define the purpose of a React synchronization Effect.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:react-frontend:effect-purpose"
+      ],
+      "requiredFacts": [
+        "external system"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:react-frontend:effect-purpose:2",
+      "split": "development",
+      "query": "What distinguishes derived rendering data from an Effect?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:react-frontend:effect-purpose"
+      ],
+      "requiredFacts": [
+        "external system"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:react-frontend:effect-dependencies:1",
+      "split": "development",
+      "query": "How do recreated objects affect Effect dependencies?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:react-frontend:effect-dependencies"
+      ],
+      "requiredFacts": [
+        "Object.is"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:react-frontend:effect-dependencies:2",
+      "split": "development",
+      "query": "Explain Object.is comparisons for a React Effect.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:react-frontend:effect-dependencies"
+      ],
+      "requiredFacts": [
+        "Object.is"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:react-frontend:strict-effect-probe:1",
+      "split": "development",
+      "query": "How does development Strict Mode exercise Effect cleanup?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:react-frontend:strict-effect-probe"
+      ],
+      "requiredFacts": [
+        "does not repair"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:react-frontend:strict-effect-probe:2",
+      "split": "development",
+      "query": "Explain the setup cleanup setup sequence in React.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:react-frontend:strict-effect-probe"
+      ],
+      "requiredFacts": [
+        "does not repair"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:react-frontend:stable-list-key:1",
+      "split": "development",
+      "query": "Define stable sibling identity in a React list.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:react-frontend:stable-list-key"
+      ],
+      "requiredFacts": [
+        "stable identity"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:react-frontend:stable-list-key:2",
+      "split": "development",
+      "query": "What is the purpose of a stable list key?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:react-frontend:stable-list-key"
+      ],
+      "requiredFacts": [
+        "stable identity"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:react-frontend:list-index-key:1",
+      "split": "development",
+      "query": "Why does reordering expose an array-index key problem?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:react-frontend:list-index-key"
+      ],
+      "requiredFacts": [
+        "wrong item"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:react-frontend:list-index-key:2",
+      "split": "development",
+      "query": "Troubleshoot state following the wrong list item.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:react-frontend:list-index-key"
+      ],
+      "requiredFacts": [
+        "wrong item"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:react-frontend:key-not-prop:1",
+      "split": "development",
+      "query": "How does React key differ from a child identifier prop?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:react-frontend:key-not-prop"
+      ],
+      "requiredFacts": [
+        "separate prop"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:react-frontend:key-not-prop:2",
+      "split": "development",
+      "query": "Explain why a separate ID prop can be needed.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:react-frontend:key-not-prop"
+      ],
+      "requiredFacts": [
+        "separate prop"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:python-fastapi:append-extend:1",
+      "split": "development",
+      "query": "Compare Python list append versus extending an iterable.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:python-fastapi:append-extend"
+      ],
+      "requiredFacts": [
+        "adds one object"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:python-fastapi:append-extend:2",
+      "split": "development",
+      "query": "What differs between adding one object and adding iterable members?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:python-fastapi:append-extend"
+      ],
+      "requiredFacts": [
+        "adds one object"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:python-fastapi:dict-set:1",
+      "split": "development",
+      "query": "Compare Python dictionary storage versus set membership.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:python-fastapi:dict-set"
+      ],
+      "requiredFacts": [
+        "set()"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:python-fastapi:dict-set:2",
+      "split": "development",
+      "query": "What differs between an empty dictionary and set()?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:python-fastapi:dict-set"
+      ],
+      "requiredFacts": [
+        "set()"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:python-fastapi:mutating-list-return:1",
+      "split": "development",
+      "query": "Why does list.sort return None instead of the list?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:python-fastapi:mutating-list-return"
+      ],
+      "requiredFacts": [
+        "return None"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:python-fastapi:mutating-list-return:2",
+      "split": "development",
+      "query": "Troubleshoot assigning an in-place sorting result.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:python-fastapi:mutating-list-return"
+      ],
+      "requiredFacts": [
+        "return None"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:python-fastapi:async-route:1",
+      "split": "development",
+      "query": "How should I implement a FastAPI route using awaitable I/O?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:python-fastapi:async-route"
+      ],
+      "requiredFacts": [
+        "can block the event loop"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:python-fastapi:async-route:2",
+      "split": "development",
+      "query": "How can I avoid treating blocking work as asynchronous?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:python-fastapi:async-route"
+      ],
+      "requiredFacts": [
+        "can block the event loop"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:python-fastapi:def-threadpool:1",
+      "split": "development",
+      "query": "How does FastAPI run a synchronous endpoint function?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:python-fastapi:def-threadpool"
+      ],
+      "requiredFacts": [
+        "external thread pool"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:python-fastapi:def-threadpool:2",
+      "split": "development",
+      "query": "Explain the external thread pool used for def dependencies.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:python-fastapi:def-threadpool"
+      ],
+      "requiredFacts": [
+        "external thread pool"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:python-fastapi:utility-direct-call:1",
+      "split": "development",
+      "query": "How does a directly called def utility execute?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:python-fastapi:utility-direct-call"
+      ],
+      "requiredFacts": [
+        "does not automatically"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:python-fastapi:utility-direct-call:2",
+      "split": "development",
+      "query": "Explain helper calls that FastAPI does not dispatch.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:python-fastapi:utility-direct-call"
+      ],
+      "requiredFacts": [
+        "does not automatically"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:postgresql-sql:read-committed:1",
+      "split": "development",
+      "query": "How does a statement see data under Read Committed?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:postgresql-sql:read-committed"
+      ],
+      "requiredFacts": [
+        "statement's start"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:postgresql-sql:read-committed:2",
+      "split": "development",
+      "query": "Explain why two SELECT statements can see different committed values.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:postgresql-sql:read-committed"
+      ],
+      "requiredFacts": [
+        "statement's start"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:postgresql-sql:repeatable-read:1",
+      "split": "development",
+      "query": "How does a Repeatable Read transaction retain its view?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:postgresql-sql:repeatable-read"
+      ],
+      "requiredFacts": [
+        "transaction snapshot"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:postgresql-sql:repeatable-read:2",
+      "split": "development",
+      "query": "Explain why Repeatable Read can still need a retry.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:postgresql-sql:repeatable-read"
+      ],
+      "requiredFacts": [
+        "transaction snapshot"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:postgresql-sql:serializable-retry:1",
+      "split": "development",
+      "query": "Why does a Serializable transaction need a complete retry?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:postgresql-sql:serializable-retry"
+      ],
+      "requiredFacts": [
+        "complete transaction"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:postgresql-sql:serializable-retry:2",
+      "split": "development",
+      "query": "Investigate SQLSTATE 40001 transaction failure.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:postgresql-sql:serializable-retry"
+      ],
+      "requiredFacts": [
+        "complete transaction"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:postgresql-sql:btree-leading:1",
+      "split": "development",
+      "query": "How does a multicolumn B-tree use leading equality constraints?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:postgresql-sql:btree-leading"
+      ],
+      "requiredFacts": [
+        "leading columns"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:postgresql-sql:btree-leading:2",
+      "split": "development",
+      "query": "Explain why index column order changes a scan.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:postgresql-sql:btree-leading"
+      ],
+      "requiredFacts": [
+        "leading columns"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:postgresql-sql:gin-columns:1",
+      "split": "development",
+      "query": "How does a multicolumn GIN handle a subset of columns?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:postgresql-sql:gin-columns"
+      ],
+      "requiredFacts": [
+        "leading-column"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:postgresql-sql:gin-columns:2",
+      "split": "development",
+      "query": "Explain the column-order distinction between GIN and B-tree.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:postgresql-sql:gin-columns"
+      ],
+      "requiredFacts": [
+        "leading-column"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:postgresql-sql:include-distinction:1",
+      "split": "development",
+      "query": "Define included payload versus a multicolumn search key.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:postgresql-sql:include-distinction"
+      ],
+      "requiredFacts": [
+        "not automatically another search key"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:postgresql-sql:include-distinction:2",
+      "split": "development",
+      "query": "What is an included column compared with an indexed key?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:postgresql-sql:include-distinction"
+      ],
+      "requiredFacts": [
+        "not automatically another search key"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:mongodb-redis:document-atomicity:1",
+      "split": "development",
+      "query": "Define MongoDB atomicity across fields of one document.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:mongodb-redis:document-atomicity"
+      ],
+      "requiredFacts": [
+        "single-document write"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:mongodb-redis:document-atomicity:2",
+      "split": "development",
+      "query": "What is the boundary of a MongoDB atomic write?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:mongodb-redis:document-atomicity"
+      ],
+      "requiredFacts": [
+        "single-document write"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:mongodb-redis:conditional-update:1",
+      "split": "development",
+      "query": "How does MongoDB recheck an update condition?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:mongodb-redis:conditional-update"
+      ],
+      "requiredFacts": [
+        "expected current value"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:mongodb-redis:conditional-update:2",
+      "split": "development",
+      "query": "Explain an expected-value condition for concurrent updates.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:mongodb-redis:conditional-update"
+      ],
+      "requiredFacts": [
+        "expected current value"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:mongodb-redis:transaction-boundary:1",
+      "split": "development",
+      "query": "How does a MongoDB transaction change an atomicity boundary?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:mongodb-redis:transaction-boundary"
+      ],
+      "requiredFacts": [
+        "additional cost"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:mongodb-redis:transaction-boundary:2",
+      "split": "development",
+      "query": "Explain transaction cost alongside document modeling.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:mongodb-redis:transaction-boundary"
+      ],
+      "requiredFacts": [
+        "additional cost"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:mongodb-redis:key-expiration:1",
+      "split": "development",
+      "query": "How does Redis expire an existing key?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:mongodb-redis:key-expiration"
+      ],
+      "requiredFacts": [
+        "timeout in seconds"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:mongodb-redis:key-expiration:2",
+      "split": "development",
+      "query": "Explain EXPIRE and its success return value.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:mongodb-redis:key-expiration"
+      ],
+      "requiredFacts": [
+        "timeout in seconds"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:mongodb-redis:expiry-update:1",
+      "split": "development",
+      "query": "How does Redis preserve expiry during INCR?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:mongodb-redis:expiry-update"
+      ],
+      "requiredFacts": [
+        "preserve its existing timeout"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:mongodb-redis:expiry-update:2",
+      "split": "development",
+      "query": "Explain replacing a value that previously had a timeout.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:mongodb-redis:expiry-update"
+      ],
+      "requiredFacts": [
+        "preserve its existing timeout"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:mongodb-redis:expire-conditions:1",
+      "split": "development",
+      "query": "How can I configure Redis EXPIRE without assuming version support?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:mongodb-redis:expire-conditions"
+      ],
+      "requiredFacts": [
+        "verify deployed-version support"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:mongodb-redis:expire-conditions:2",
+      "split": "development",
+      "query": "Configure EXPIRE for an existing or missing timeout.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:mongodb-redis:expire-conditions"
+      ],
+      "requiredFacts": [
+        "verify deployed-version support"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:http-rest:safe-idempotent:1",
+      "split": "development",
+      "query": "Compare HTTP idempotency versus safety guarantees.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:http-rest:safe-idempotent"
+      ],
+      "requiredFacts": [
+        "same intended server effect"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:http-rest:safe-idempotent:2",
+      "split": "development",
+      "query": "What differs between HTTP safety and idempotency?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:http-rest:safe-idempotent"
+      ],
+      "requiredFacts": [
+        "same intended server effect"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:http-rest:put-post:1",
+      "split": "development",
+      "query": "Compare POST versus PUT intended repeated-request effects.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:http-rest:put-post"
+      ],
+      "requiredFacts": [
+        "not generally idempotent"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:http-rest:put-post:2",
+      "split": "development",
+      "query": "What differs between HTTP PUT and POST semantics?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:http-rest:put-post"
+      ],
+      "requiredFacts": [
+        "not generally idempotent"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:http-rest:head-response:1",
+      "split": "development",
+      "query": "Define the body behavior of HTTP HEAD.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:http-rest:head-response"
+      ],
+      "requiredFacts": [
+        "without the response body"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:http-rest:head-response:2",
+      "split": "development",
+      "query": "What metadata does a HEAD request obtain?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:http-rest:head-response"
+      ],
+      "requiredFacts": [
+        "without the response body"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:http-rest:no-cache-no-store:1",
+      "split": "development",
+      "query": "Compare no-cache versus no-store response policies.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:http-rest:no-cache-no-store"
+      ],
+      "requiredFacts": [
+        "permits storage"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:http-rest:no-cache-no-store:2",
+      "split": "development",
+      "query": "What differs between HTTP no-store and validated cache reuse?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:http-rest:no-cache-no-store"
+      ],
+      "requiredFacts": [
+        "permits storage"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:http-rest:private-cache:1",
+      "split": "development",
+      "query": "Configure Cache-Control for browser-private response storage.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:http-rest:private-cache"
+      ],
+      "requiredFacts": [
+        "shared caches"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:http-rest:private-cache:2",
+      "split": "development",
+      "query": "How can I configure a cache policy without granting access?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:http-rest:private-cache"
+      ],
+      "requiredFacts": [
+        "shared caches"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:http-rest:etag-revalidation:1",
+      "split": "development",
+      "query": "How does an HTTP cache use ETag during revalidation?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:http-rest:etag-revalidation"
+      ],
+      "requiredFacts": [
+        "If-None-Match"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:http-rest:etag-revalidation:2",
+      "split": "development",
+      "query": "Explain why HTTP 304 does not contain a new representation.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:http-rest:etag-revalidation"
+      ],
+      "requiredFacts": [
+        "If-None-Match"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:authentication-security:password-hashing:1",
+      "split": "development",
+      "query": "How does a password hash support later verification?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:authentication-security:password-hashing"
+      ],
+      "requiredFacts": [
+        "rather than reversible encryption"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:authentication-security:password-hashing:2",
+      "split": "development",
+      "query": "Explain the purpose of non-reversible password storage.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:authentication-security:password-hashing"
+      ],
+      "requiredFacts": [
+        "rather than reversible encryption"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:authentication-security:password-salt:1",
+      "split": "development",
+      "query": "Define the role of a password salt.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:authentication-security:password-salt"
+      ],
+      "requiredFacts": [
+        "distinct random value"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:authentication-security:password-salt:2",
+      "split": "development",
+      "query": "What does unique salting change about equal passwords?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:authentication-security:password-salt"
+      ],
+      "requiredFacts": [
+        "distinct random value"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:authentication-security:salt-pepper:1",
+      "split": "development",
+      "query": "Compare password peppering versus salting responsibilities.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:authentication-security:salt-pepper"
+      ],
+      "requiredFacts": [
+        "kept separately"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:authentication-security:salt-pepper:2",
+      "split": "development",
+      "query": "What differs between storing a salt and protecting a pepper?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:authentication-security:salt-pepper"
+      ],
+      "requiredFacts": [
+        "kept separately"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:authentication-security:deny-default:1",
+      "split": "development",
+      "query": "Configure authorization so a missing rule does not allow access.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:authentication-security:deny-default"
+      ],
+      "requiredFacts": [
+        "deny access"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:authentication-security:deny-default:2",
+      "split": "development",
+      "query": "How can I configure access rules that default to denial?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:authentication-security:deny-default"
+      ],
+      "requiredFacts": [
+        "deny access"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:authentication-security:every-request:1",
+      "split": "development",
+      "query": "How does checking each request prevent authorization gaps?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:authentication-security:every-request"
+      ],
+      "requiredFacts": [
+        "every request"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:authentication-security:every-request:2",
+      "split": "development",
+      "query": "Explain why an earlier allowed request is not permanent permission.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:authentication-security:every-request"
+      ],
+      "requiredFacts": [
+        "every request"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:authentication-security:object-ownership:1",
+      "split": "development",
+      "query": "Why must an API check ownership after authentication?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:authentication-security:object-ownership"
+      ],
+      "requiredFacts": [
+        "particular object"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:authentication-security:object-ownership:2",
+      "split": "development",
+      "query": "Investigate login without resource-specific authorization.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:authentication-security:object-ownership"
+      ],
+      "requiredFacts": [
+        "particular object"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:docker-containers:multi-stage-build:1",
+      "split": "development",
+      "query": "Define a Docker build with an artifact-only final stage.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:docker-containers:multi-stage-build"
+      ],
+      "requiredFacts": [
+        "earlier stage"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:docker-containers:multi-stage-build:2",
+      "split": "development",
+      "query": "What does a multi-stage Dockerfile separate?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:docker-containers:multi-stage-build"
+      ],
+      "requiredFacts": [
+        "earlier stage"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:docker-containers:copy-from-stage:1",
+      "split": "development",
+      "query": "How can I implement Docker COPY --from for a named stage?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:docker-containers:copy-from-stage"
+      ],
+      "requiredFacts": [
+        "source stage's filesystem"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:docker-containers:copy-from-stage:2",
+      "split": "development",
+      "query": "How do I copy from a stage filesystem instead of the host?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:docker-containers:copy-from-stage"
+      ],
+      "requiredFacts": [
+        "source stage's filesystem"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:docker-containers:build-target:1",
+      "split": "development",
+      "query": "Configure Docker to build a selected intermediate stage.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:docker-containers:build-target"
+      ],
+      "requiredFacts": [
+        "named stage"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:docker-containers:build-target:2",
+      "split": "development",
+      "query": "How can I configure a stage target instead of the final image?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:docker-containers:build-target"
+      ],
+      "requiredFacts": [
+        "named stage"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:docker-containers:volume-lifecycle:1",
+      "split": "development",
+      "query": "How does a Docker volume retain data beyond a container?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:docker-containers:volume-lifecycle"
+      ],
+      "requiredFacts": [
+        "outside an individual container"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:docker-containers:volume-lifecycle:2",
+      "split": "development",
+      "query": "Explain container removal versus named-volume removal.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:docker-containers:volume-lifecycle"
+      ],
+      "requiredFacts": [
+        "outside an individual container"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:docker-containers:volume-bind:1",
+      "split": "development",
+      "query": "Compare Docker-managed storage versus a bind mount.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:docker-containers:volume-bind"
+      ],
+      "requiredFacts": [
+        "host filesystem path"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:docker-containers:volume-bind:2",
+      "split": "development",
+      "query": "What differs between a Docker volume and host-directory binding?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:docker-containers:volume-bind"
+      ],
+      "requiredFacts": [
+        "host filesystem path"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:docker-containers:mount-obscures:1",
+      "split": "development",
+      "query": "Why does mounting over a directory obscure its image files?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:docker-containers:mount-obscures"
+      ],
+      "requiredFacts": [
+        "obscure"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:docker-containers:mount-obscures:2",
+      "split": "development",
+      "query": "Investigate missing files after a container mount is applied.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:docker-containers:mount-obscures"
+      ],
+      "requiredFacts": [
+        "obscure"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:git-github:restore-index:1",
+      "split": "development",
+      "query": "How does git restore change staged content only?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:git-github:restore-index"
+      ],
+      "requiredFacts": [
+        "does not change the working tree"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:git-github:restore-index:2",
+      "split": "development",
+      "query": "Explain preserving working files while restoring the index.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:git-github:restore-index"
+      ],
+      "requiredFacts": [
+        "does not change the working tree"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:git-github:restore-source:1",
+      "split": "development",
+      "query": "How does restoring from a commit affect the current branch?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:git-github:restore-source"
+      ],
+      "requiredFacts": [
+        "does not move"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:git-github:restore-source:2",
+      "split": "development",
+      "query": "Explain --source as a file-content selection.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:git-github:restore-source"
+      ],
+      "requiredFacts": [
+        "does not move"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:git-github:restore-loss:1",
+      "split": "development",
+      "query": "Why is restoring a working file different from recording history?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:git-github:restore-loss"
+      ],
+      "requiredFacts": [
+        "discard uncommitted"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:git-github:restore-loss:2",
+      "split": "development",
+      "query": "Troubleshoot assuming restore preserves an uncommitted edit.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:git-github:restore-loss"
+      ],
+      "requiredFacts": [
+        "discard uncommitted"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:git-github:revert-commit:1",
+      "split": "development",
+      "query": "Define a new inverse commit produced by Git revert.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:git-github:revert-commit"
+      ],
+      "requiredFacts": [
+        "new commit"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:git-github:revert-commit:2",
+      "split": "development",
+      "query": "What preserves a published commit while reversing its change?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:git-github:revert-commit"
+      ],
+      "requiredFacts": [
+        "new commit"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:git-github:merge-mainline:1",
+      "split": "development",
+      "query": "How does a merge revert depend on its mainline parent?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:git-github:merge-mainline"
+      ],
+      "requiredFacts": [
+        "mainline parent"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:git-github:merge-mainline:2",
+      "split": "development",
+      "query": "Explain why the merge parent must be reviewed before reverting.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:git-github:merge-mainline"
+      ],
+      "requiredFacts": [
+        "mainline parent"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:git-github:revert-remerge:1",
+      "split": "development",
+      "query": "How does merge ancestry survive a revert?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:git-github:revert-remerge"
+      ],
+      "requiredFacts": [
+        "does not erase"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:git-github:revert-remerge:2",
+      "split": "development",
+      "query": "Explain why later merging need not restore reverted tree changes.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:git-github:revert-remerge"
+      ],
+      "requiredFacts": [
+        "does not erase"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:linux-terminal:pipe-eof:1",
+      "split": "locked",
+      "query": "How does a retained write descriptor prevent pipe EOF?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:linux-terminal:pipe-eof"
+      ],
+      "requiredFacts": [
+        "all file descriptors"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:linux-terminal:pipe-eof:2",
+      "split": "locked",
+      "query": "Explain end-of-file delivery on a Linux pipe.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:linux-terminal:pipe-eof"
+      ],
+      "requiredFacts": [
+        "all file descriptors"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:linux-terminal:pipe-closed-reader:1",
+      "split": "locked",
+      "query": "Why can a closed reader cause EPIPE on a pipe writer?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:linux-terminal:pipe-closed-reader"
+      ],
+      "requiredFacts": [
+        "EPIPE"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:linux-terminal:pipe-closed-reader:2",
+      "split": "locked",
+      "query": "Investigate SIGPIPE when no pipe reader remains.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:linux-terminal:pipe-closed-reader"
+      ],
+      "requiredFacts": [
+        "EPIPE"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:linux-terminal:pipe-capacity:1",
+      "split": "locked",
+      "query": "How does a full pipe change write behavior?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:linux-terminal:pipe-capacity"
+      ],
+      "requiredFacts": [
+        "finite buffering capacity"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:linux-terminal:pipe-capacity:2",
+      "split": "locked",
+      "query": "Explain why pipe buffering is not unlimited.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:linux-terminal:pipe-capacity"
+      ],
+      "requiredFacts": [
+        "finite buffering capacity"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:linux-terminal:uncatchable-signals:1",
+      "split": "locked",
+      "query": "Define why SIGSTOP and SIGKILL cannot be handled normally.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:linux-terminal:uncatchable-signals"
+      ],
+      "requiredFacts": [
+        "cannot be caught"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:linux-terminal:uncatchable-signals:2",
+      "split": "locked",
+      "query": "What guarantee is unavailable for cleanup on SIGKILL?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:linux-terminal:uncatchable-signals"
+      ],
+      "requiredFacts": [
+        "cannot be caught"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:linux-terminal:signal-mask:1",
+      "split": "locked",
+      "query": "How does a thread mask affect signal delivery?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:linux-terminal:signal-mask"
+      ],
+      "requiredFacts": [
+        "different concepts"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:linux-terminal:signal-mask:2",
+      "split": "locked",
+      "query": "Explain the difference between masking and ignoring a signal.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:linux-terminal:signal-mask"
+      ],
+      "requiredFacts": [
+        "different concepts"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:linux-terminal:pending-signals:1",
+      "split": "locked",
+      "query": "How does pending signal behavior differ from event counting?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:linux-terminal:pending-signals"
+      ],
+      "requiredFacts": [
+        "do not queue"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:linux-terminal:pending-signals:2",
+      "split": "locked",
+      "query": "Explain why repeated standard signals may coalesce.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:linux-terminal:pending-signals"
+      ],
+      "requiredFacts": [
+        "do not queue"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:networking-dns:domain-hierarchy:1",
+      "split": "locked",
+      "query": "Define the hierarchy of a DNS domain.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:networking-dns:domain-hierarchy"
+      ],
+      "requiredFacts": [
+        "URL path"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:networking-dns:domain-hierarchy:2",
+      "split": "locked",
+      "query": "What distinguishes a hostname from the resource path?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:networking-dns:domain-hierarchy"
+      ],
+      "requiredFacts": [
+        "URL path"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:networking-dns:name-resolution:1",
+      "split": "locked",
+      "query": "How does DNS connect a readable name to service location?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:networking-dns:name-resolution"
+      ],
+      "requiredFacts": [
+        "not a guarantee"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:networking-dns:name-resolution:2",
+      "split": "locked",
+      "query": "Explain name resolution without assuming application readiness.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:networking-dns:name-resolution"
+      ],
+      "requiredFacts": [
+        "not a guarantee"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:networking-dns:dns-cache-delay:1",
+      "split": "locked",
+      "query": "Why can cached DNS answers differ from authoritative records?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:networking-dns:dns-cache-delay"
+      ],
+      "requiredFacts": [
+        "cached records"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:networking-dns:dns-cache-delay:2",
+      "split": "locked",
+      "query": "Investigate differing resolver answers after updating DNS.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:networking-dns:dns-cache-delay"
+      ],
+      "requiredFacts": [
+        "cached records"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:networking-dns:tls-goals:1",
+      "split": "locked",
+      "query": "Define the purpose of TLS connection security.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:networking-dns:tls-goals"
+      ],
+      "requiredFacts": [
+        "peer authentication"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:networking-dns:tls-goals:2",
+      "split": "locked",
+      "query": "What is protected by TLS rather than application authorization?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:networking-dns:tls-goals"
+      ],
+      "requiredFacts": [
+        "peer authentication"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:networking-dns:certificate-auth:1",
+      "split": "locked",
+      "query": "How does TLS validate the server endpoint's identity?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:networking-dns:certificate-auth"
+      ],
+      "requiredFacts": [
+        "intended hostname"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:networking-dns:certificate-auth:2",
+      "split": "locked",
+      "query": "Explain hostname validation for a TLS certificate.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:networking-dns:certificate-auth"
+      ],
+      "requiredFacts": [
+        "intended hostname"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:networking-dns:tls-authorization:1",
+      "split": "locked",
+      "query": "Compare application authorization versus TLS connection protection.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:networking-dns:tls-authorization"
+      ],
+      "requiredFacts": [
+        "still need"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:networking-dns:tls-authorization:2",
+      "split": "locked",
+      "query": "What differs between transport authentication and resource permission?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:networking-dns:tls-authorization"
+      ],
+      "requiredFacts": [
+        "still need"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:cloud-deployment:tcp-http-health:1",
+      "split": "locked",
+      "query": "Compare HTTP readiness versus Render TCP probing.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:cloud-deployment:tcp-http-health"
+      ],
+      "requiredFacts": [
+        "application-level readiness"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:cloud-deployment:tcp-http-health:2",
+      "split": "locked",
+      "query": "What differs between an open port and an application health response?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:cloud-deployment:tcp-http-health"
+      ],
+      "requiredFacts": [
+        "application-level readiness"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:cloud-deployment:http-health-status:1",
+      "split": "locked",
+      "query": "Configure Render readiness using HTTP response status.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:cloud-deployment:http-health-status"
+      ],
+      "requiredFacts": [
+        "2xx or 3xx"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:cloud-deployment:http-health-status:2",
+      "split": "locked",
+      "query": "How can I configure a health endpoint without expensive checks?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:cloud-deployment:http-health-status"
+      ],
+      "requiredFacts": [
+        "2xx or 3xx"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:cloud-deployment:service-probe-types:1",
+      "split": "locked",
+      "query": "Define HTTP health support for Render web services.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:cloud-deployment:service-probe-types"
+      ],
+      "requiredFacts": [
+        "Private services use TCP"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:cloud-deployment:service-probe-types:2",
+      "split": "locked",
+      "query": "What health check is available for a private Render service?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:cloud-deployment:service-probe-types"
+      ],
+      "requiredFacts": [
+        "Private services use TCP"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:cloud-deployment:preview-production:1",
+      "split": "locked",
+      "query": "Compare Production versus Preview environments on Vercel.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:cloud-deployment:preview-production"
+      ],
+      "requiredFacts": [
+        "separately"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:cloud-deployment:preview-production:2",
+      "split": "locked",
+      "query": "What differs between Vercel preview success and live service verification?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:cloud-deployment:preview-production"
+      ],
+      "requiredFacts": [
+        "separately"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:cloud-deployment:preview-trigger:1",
+      "split": "locked",
+      "query": "How does Vercel normally deploy non-production branch changes?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:cloud-deployment:preview-trigger"
+      ],
+      "requiredFacts": [
+        "non-production branches"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:cloud-deployment:preview-trigger:2",
+      "split": "locked",
+      "query": "Explain a pull request's automatic Vercel Preview.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:cloud-deployment:preview-trigger"
+      ],
+      "requiredFacts": [
+        "non-production branches"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:cloud-deployment:environment-values:1",
+      "split": "locked",
+      "query": "Configure Vercel variables without assuming cross-environment availability.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:cloud-deployment:environment-values"
+      ],
+      "requiredFacts": [
+        "intended environment"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:cloud-deployment:environment-values:2",
+      "split": "locked",
+      "query": "How can I configure public versus private deployment values?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:cloud-deployment:environment-values"
+      ],
+      "requiredFacts": [
+        "intended environment"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:architecture-patterns:circuit-states:1",
+      "split": "locked",
+      "query": "Define a circuit breaker's failure state machine.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:architecture-patterns:circuit-states"
+      ],
+      "requiredFacts": [
+        "limited recovery probes"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:architecture-patterns:circuit-states:2",
+      "split": "locked",
+      "query": "What does a half-open circuit test?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:architecture-patterns:circuit-states"
+      ],
+      "requiredFacts": [
+        "limited recovery probes"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:architecture-patterns:retry-breaker:1",
+      "split": "locked",
+      "query": "Compare a circuit breaker versus repeated retry attempts.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:architecture-patterns:retry-breaker"
+      ],
+      "requiredFacts": [
+        "different problems"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:architecture-patterns:retry-breaker:2",
+      "split": "locked",
+      "query": "What differs between a retry and a failure-threshold circuit?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:architecture-patterns:retry-breaker"
+      ],
+      "requiredFacts": [
+        "different problems"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:architecture-patterns:breaker-scope:1",
+      "split": "locked",
+      "query": "Configure an operation-specific circuit-breaker boundary.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:architecture-patterns:breaker-scope"
+      ],
+      "requiredFacts": [
+        "meaningful failure boundary"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:architecture-patterns:breaker-scope:2",
+      "split": "locked",
+      "query": "How can I configure separate failure tracking for dependencies?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:architecture-patterns:breaker-scope"
+      ],
+      "requiredFacts": [
+        "meaningful failure boundary"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:architecture-patterns:cache-aside-flow:1",
+      "split": "locked",
+      "query": "How does cache-aside obtain uncached data?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:architecture-patterns:cache-aside-flow"
+      ],
+      "requiredFacts": [
+        "on a miss"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:architecture-patterns:cache-aside-flow:2",
+      "split": "locked",
+      "query": "Explain populating a cache after reading a backing store.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:architecture-patterns:cache-aside-flow"
+      ],
+      "requiredFacts": [
+        "on a miss"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:architecture-patterns:cache-invalidation:1",
+      "split": "locked",
+      "query": "How can I implement cache invalidation after changing source data?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:architecture-patterns:cache-invalidation"
+      ],
+      "requiredFacts": [
+        "Concurrent readers"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:architecture-patterns:cache-invalidation:2",
+      "split": "locked",
+      "query": "How do I update authoritative data alongside a cache-aside entry?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:architecture-patterns:cache-invalidation"
+      ],
+      "requiredFacts": [
+        "Concurrent readers"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:architecture-patterns:local-cache-consistency:1",
+      "split": "locked",
+      "query": "Why can per-instance cache values become inconsistent?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:architecture-patterns:local-cache-consistency"
+      ],
+      "requiredFacts": [
+        "one application instance"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:architecture-patterns:local-cache-consistency:2",
+      "split": "locked",
+      "query": "Investigate stale local caches in a multi-instance deployment.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:architecture-patterns:local-cache-consistency"
+      ],
+      "requiredFacts": [
+        "one application instance"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:testing-debugging:await-subtests:1",
+      "split": "locked",
+      "query": "How can I implement awaited subtests in the Node test runner?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:testing-debugging:await-subtests"
+      ],
+      "requiredFacts": [
+        "required promises"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:testing-debugging:await-subtests:2",
+      "split": "locked",
+      "query": "How do I keep a parent test alive until its subtests finish?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:testing-debugging:await-subtests"
+      ],
+      "requiredFacts": [
+        "required promises"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:testing-debugging:test-cleanup:1",
+      "split": "locked",
+      "query": "How can I implement cleanup that survives a Node test assertion failure?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:testing-debugging:test-cleanup"
+      ],
+      "requiredFacts": [
+        "failed assertions"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:testing-debugging:test-cleanup:2",
+      "split": "locked",
+      "query": "How do I ensure a test closes its resources?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:testing-debugging:test-cleanup"
+      ],
+      "requiredFacts": [
+        "failed assertions"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:testing-debugging:mock-restoration:1",
+      "split": "locked",
+      "query": "How does Node restore a test-scoped mock?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:testing-debugging:mock-restoration"
+      ],
+      "requiredFacts": [
+        "not that an external service"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:testing-debugging:mock-restoration:2",
+      "split": "locked",
+      "query": "Explain why mocked service behavior is not live verification.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:testing-debugging:mock-restoration"
+      ],
+      "requiredFacts": [
+        "not that an external service"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:testing-debugging:fixture-injection:1",
+      "split": "locked",
+      "query": "How does pytest resolve a requested test fixture?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:testing-debugging:fixture-injection"
+      ],
+      "requiredFacts": [
+        "function parameters"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:testing-debugging:fixture-injection:2",
+      "split": "locked",
+      "query": "Explain dependencies between pytest fixtures.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:testing-debugging:fixture-injection"
+      ],
+      "requiredFacts": [
+        "function parameters"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:testing-debugging:fixture-scope:1",
+      "split": "locked",
+      "query": "Configure pytest fixture scope for controlled sharing.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:testing-debugging:fixture-scope"
+      ],
+      "requiredFacts": [
+        "shared mutable state"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:testing-debugging:fixture-scope:2",
+      "split": "locked",
+      "query": "How can I configure a session fixture without assuming isolation?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:testing-debugging:fixture-scope"
+      ],
+      "requiredFacts": [
+        "shared mutable state"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:testing-debugging:yield-teardown:1",
+      "split": "locked",
+      "query": "How do I arrange setup and teardown around pytest yield?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:testing-debugging:yield-teardown"
+      ],
+      "requiredFacts": [
+        "before yield"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:testing-debugging:yield-teardown:2",
+      "split": "locked",
+      "query": "How can I implement cleanup when fixture setup can fail?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:testing-debugging:yield-teardown"
+      ],
+      "requiredFacts": [
+        "before yield"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:generative-ai:schema-json:1",
+      "split": "locked",
+      "query": "Compare schema adherence versus JSON parsing success.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:generative-ai:schema-json"
+      ],
+      "requiredFacts": [
+        "technically correct"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:generative-ai:schema-json:2",
+      "split": "locked",
+      "query": "What differs between valid JSON and meeting a supplied schema?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:generative-ai:schema-json"
+      ],
+      "requiredFacts": [
+        "technically correct"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:generative-ai:schema-facts:1",
+      "split": "locked",
+      "query": "How does schema validation differ from checking answer facts?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:generative-ai:schema-facts"
+      ],
+      "requiredFacts": [
+        "incorrect answer"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:generative-ai:schema-facts:2",
+      "split": "locked",
+      "query": "Explain source support after parsing structured model output.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:generative-ai:schema-facts"
+      ],
+      "requiredFacts": [
+        "incorrect answer"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:generative-ai:schema-refusal:1",
+      "split": "locked",
+      "query": "How can I implement parsing that handles a model refusal?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:generative-ai:schema-refusal"
+      ],
+      "requiredFacts": [
+        "need not follow"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:generative-ai:schema-refusal:2",
+      "split": "locked",
+      "query": "How do I separate refused responses from normal structured data?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:generative-ai:schema-refusal"
+      ],
+      "requiredFacts": [
+        "need not follow"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:generative-ai:input-token-count:1",
+      "split": "locked",
+      "query": "How does Gemini count supplied input without predicting output?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:generative-ai:input-token-count"
+      ],
+      "requiredFacts": [
+        "not a prediction"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:generative-ai:input-token-count:2",
+      "split": "locked",
+      "query": "Explain why output capacity still needs a separate reserve.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:generative-ai:input-token-count"
+      ],
+      "requiredFacts": [
+        "not a prediction"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:generative-ai:multimodal-tokens:1",
+      "split": "locked",
+      "query": "How does Gemini account for supported non-text inputs?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:generative-ai:multimodal-tokens"
+      ],
+      "requiredFacts": [
+        "not a complete measure"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:generative-ai:multimodal-tokens:2",
+      "split": "locked",
+      "query": "Explain token counting beyond plain text characters.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:generative-ai:multimodal-tokens"
+      ],
+      "requiredFacts": [
+        "not a complete measure"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:generative-ai:usage-versus-estimate:1",
+      "split": "locked",
+      "query": "Compare reported usage versus a pre-request token estimate.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:generative-ai:usage-versus-estimate"
+      ],
+      "requiredFacts": [
+        "different questions"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:generative-ai:usage-versus-estimate:2",
+      "split": "locked",
+      "query": "What differs between estimating input and measuring actual usage?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:generative-ai:usage-versus-estimate"
+      ],
+      "requiredFacts": [
+        "different questions"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:rag-vectors:cosine-distance:1",
+      "split": "locked",
+      "query": "How does cosine distance order nearby pgvector rows?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:rag-vectors:cosine-distance"
+      ],
+      "requiredFacts": [
+        "one minus"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:rag-vectors:cosine-distance:2",
+      "split": "locked",
+      "query": "Explain converting cosine distance into similarity.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:rag-vectors:cosine-distance"
+      ],
+      "requiredFacts": [
+        "one minus"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:rag-vectors:approximate-recall:1",
+      "split": "locked",
+      "query": "Compare approximate versus exact nearest-neighbor retrieval in pgvector.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:rag-vectors:approximate-recall"
+      ],
+      "requiredFacts": [
+        "trade some recall"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:rag-vectors:approximate-recall:2",
+      "split": "locked",
+      "query": "What differs between index speed and retained relevant neighbors?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:rag-vectors:approximate-recall"
+      ],
+      "requiredFacts": [
+        "trade some recall"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:rag-vectors:ann-filtering:1",
+      "split": "locked",
+      "query": "How does a filter reduce returned pgvector ANN neighbors?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:rag-vectors:ann-filtering"
+      ],
+      "requiredFacts": [
+        "scan further"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:rag-vectors:ann-filtering:2",
+      "split": "locked",
+      "query": "Explain eligibility versus the scanned approximate candidate set.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:rag-vectors:ann-filtering"
+      ],
+      "requiredFacts": [
+        "scan further"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:rag-vectors:bm25-saturation:1",
+      "split": "locked",
+      "query": "How does k1 control BM25 term-frequency saturation?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:rag-vectors:bm25-saturation"
+      ],
+      "requiredFacts": [
+        "k1"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:rag-vectors:bm25-saturation:2",
+      "split": "locked",
+      "query": "Explain the bounded effect of repeatedly matching a term.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:rag-vectors:bm25-saturation"
+      ],
+      "requiredFacts": [
+        "k1"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:rag-vectors:bm25-length:1",
+      "split": "locked",
+      "query": "How does BM25 b control document-length effects?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:rag-vectors:bm25-length"
+      ],
+      "requiredFacts": [
+        "b parameter"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:rag-vectors:bm25-length:2",
+      "split": "locked",
+      "query": "Explain why field length policies need corpus evaluation.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:rag-vectors:bm25-length"
+      ],
+      "requiredFacts": [
+        "b parameter"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:rag-vectors:bm25-defaults:1",
+      "split": "locked",
+      "query": "Configure initial BM25 settings without claiming optimal relevance.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:rag-vectors:bm25-defaults"
+      ],
+      "requiredFacts": [
+        "k1=1.2"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:rag-vectors:bm25-defaults:2",
+      "split": "locked",
+      "query": "How can I configure k1 and b as provisional values?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:rag-vectors:bm25-defaults"
+      ],
+      "requiredFacts": [
+        "k1=1.2"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:agents-mcp:tool-schema:1",
+      "split": "locked",
+      "query": "Define an MCP tool's named input interface.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:agents-mcp:tool-schema"
+      ],
+      "requiredFacts": [
+        "input schema"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:agents-mcp:tool-schema:2",
+      "split": "locked",
+      "query": "What distinguishes tool discovery from invocation permission?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:agents-mcp:tool-schema"
+      ],
+      "requiredFacts": [
+        "input schema"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:agents-mcp:tool-execution-error:1",
+      "split": "locked",
+      "query": "How does isError distinguish failed MCP tool execution?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:agents-mcp:tool-execution-error"
+      ],
+      "requiredFacts": [
+        "isError"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:agents-mcp:tool-execution-error:2",
+      "split": "locked",
+      "query": "Explain why transport success cannot establish tool success.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:agents-mcp:tool-execution-error"
+      ],
+      "requiredFacts": [
+        "isError"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:agents-mcp:tool-human-control:1",
+      "split": "locked",
+      "query": "How does MCP tool discovery relate to user control?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:agents-mcp:tool-human-control"
+      ],
+      "requiredFacts": [
+        "not permission"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:agents-mcp:tool-human-control:2",
+      "split": "locked",
+      "query": "Explain why model control does not remove authorization.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:agents-mcp:tool-human-control"
+      ],
+      "requiredFacts": [
+        "not permission"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:agents-mcp:resource-uri:1",
+      "split": "locked",
+      "query": "Define URI-based contextual resources in MCP.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:agents-mcp:resource-uri"
+      ],
+      "requiredFacts": [
+        "identified by a URI"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:agents-mcp:resource-uri:2",
+      "split": "locked",
+      "query": "What does an MCP resource identifier represent?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:agents-mcp:resource-uri"
+      ],
+      "requiredFacts": [
+        "identified by a URI"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:agents-mcp:resource-tool:1",
+      "split": "locked",
+      "query": "Compare tools versus resources in MCP hosts.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:agents-mcp:resource-tool"
+      ],
+      "requiredFacts": [
+        "application-driven"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:agents-mcp:resource-tool:2",
+      "split": "locked",
+      "query": "What differs between MCP contextual data and executable operations?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:agents-mcp:resource-tool"
+      ],
+      "requiredFacts": [
+        "application-driven"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:agents-mcp:resource-subscription:1",
+      "split": "locked",
+      "query": "Configure supported MCP resource subscriptions and list changes.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:agents-mcp:resource-subscription"
+      ],
+      "requiredFacts": [
+        "separate optional capabilities"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:agents-mcp:resource-subscription:2",
+      "split": "locked",
+      "query": "How can I configure update handling for optional resource capabilities?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:agents-mcp:resource-subscription"
+      ],
+      "requiredFacts": [
+        "separate optional capabilities"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:langchain-langgraph:agent-harness:1",
+      "split": "locked",
+      "query": "Define a model's surrounding agent harness in LangChain.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:langchain-langgraph:agent-harness"
+      ],
+      "requiredFacts": [
+        "tools, context and middleware"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:langchain-langgraph:agent-harness:2",
+      "split": "locked",
+      "query": "What shapes behavior beyond the model itself?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:langchain-langgraph:agent-harness"
+      ],
+      "requiredFacts": [
+        "tools, context and middleware"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:langchain-langgraph:create-agent:1",
+      "split": "locked",
+      "query": "How can I implement createAgent without assuming provider access?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:langchain-langgraph:create-agent"
+      ],
+      "requiredFacts": [
+        "explicitly selected model"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:langchain-langgraph:create-agent:2",
+      "split": "locked",
+      "query": "How do I construct a model-and-tools agent harness?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:langchain-langgraph:create-agent"
+      ],
+      "requiredFacts": [
+        "explicitly selected model"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:langchain-langgraph:agent-middleware:1",
+      "split": "locked",
+      "query": "How does LangChain middleware shape the agent harness?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:langchain-langgraph:agent-middleware"
+      ],
+      "requiredFacts": [
+        "prompt alone"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:langchain-langgraph:agent-middleware:2",
+      "split": "locked",
+      "query": "Explain why a prompt alone is not an execution bound.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:langchain-langgraph:agent-middleware"
+      ],
+      "requiredFacts": [
+        "prompt alone"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:langchain-langgraph:checkpoint-store:1",
+      "split": "locked",
+      "query": "Compare stores versus checkpointers in LangGraph persistence.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:langchain-langgraph:checkpoint-store"
+      ],
+      "requiredFacts": [
+        "verified knowledge"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:langchain-langgraph:checkpoint-store:2",
+      "split": "locked",
+      "query": "What differs between a thread checkpoint and a long-lived store?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:langchain-langgraph:checkpoint-store"
+      ],
+      "requiredFacts": [
+        "verified knowledge"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:langchain-langgraph:thread-identity:1",
+      "split": "locked",
+      "query": "Configure LangGraph persistence for a selected thread.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:langchain-langgraph:thread-identity"
+      ],
+      "requiredFacts": [
+        "must still enforce"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:langchain-langgraph:thread-identity:2",
+      "split": "locked",
+      "query": "How can I configure a thread while preserving access control?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:langchain-langgraph:thread-identity"
+      ],
+      "requiredFacts": [
+        "must still enforce"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:langchain-langgraph:memory-lifetime:1",
+      "split": "locked",
+      "query": "How does LangGraph distinguish current thread state from durable information?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:langchain-langgraph:memory-lifetime"
+      ],
+      "requiredFacts": [
+        "required lifetime"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:langchain-langgraph:memory-lifetime:2",
+      "split": "locked",
+      "query": "Explain choosing persistence for a required information lifetime.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:langchain-langgraph:memory-lifetime"
+      ],
+      "requiredFacts": [
+        "required lifetime"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:performance-concurrency:worker-shared-memory:1",
+      "split": "locked",
+      "query": "Compare transfer versus copying in Node worker messages.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:performance-concurrency:worker-shared-memory"
+      ],
+      "requiredFacts": [
+        "ownership and synchronization"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:performance-concurrency:worker-shared-memory:2",
+      "split": "locked",
+      "query": "What differs between cloned data and shared worker memory?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:performance-concurrency:worker-shared-memory"
+      ],
+      "requiredFacts": [
+        "ownership and synchronization"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:performance-concurrency:transfer-detachment:1",
+      "split": "locked",
+      "query": "Why can an ArrayBuffer transfer detach the sender's views?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:performance-concurrency:transfer-detachment"
+      ],
+      "requiredFacts": [
+        "detach"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:performance-concurrency:transfer-detachment:2",
+      "split": "locked",
+      "query": "Investigate unusable buffer views after a worker transfer.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:performance-concurrency:transfer-detachment"
+      ],
+      "requiredFacts": [
+        "detach"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:performance-concurrency:worker-pool-overhead:1",
+      "split": "locked",
+      "query": "How can I implement worker reuse instead of creating one per task?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:performance-concurrency:worker-pool-overhead"
+      ],
+      "requiredFacts": [
+        "have overhead"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:performance-concurrency:worker-pool-overhead:2",
+      "split": "locked",
+      "query": "How do I measure whether worker dispatch overhead is worthwhile?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:performance-concurrency:worker-pool-overhead"
+      ],
+      "requiredFacts": [
+        "have overhead"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:performance-concurrency:regex-blocking:1",
+      "split": "locked",
+      "query": "Why can a regex mismatch monopolize Node execution?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:performance-concurrency:regex-blocking"
+      ],
+      "requiredFacts": [
+        "pathological backtracking"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:performance-concurrency:regex-blocking:2",
+      "split": "locked",
+      "query": "Investigate event-loop delay caused by a regular expression.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:performance-concurrency:regex-blocking"
+      ],
+      "requiredFacts": [
+        "pathological backtracking"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:performance-concurrency:task-partition:1",
+      "split": "locked",
+      "query": "How can I implement bounded processing that yields between units?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:performance-concurrency:task-partition"
+      ],
+      "requiredFacts": [
+        "does not remove"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:performance-concurrency:task-partition:2",
+      "split": "locked",
+      "query": "How do I account for yielding overhead during task partitioning?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:performance-concurrency:task-partition"
+      ],
+      "requiredFacts": [
+        "does not remove"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:performance-concurrency:worker-pool-fairness:1",
+      "split": "locked",
+      "query": "How does finite worker-pool capacity affect asynchronous work?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:performance-concurrency:worker-pool-fairness"
+      ],
+      "requiredFacts": [
+        "finite capacity"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:performance-concurrency:worker-pool-fairness:2",
+      "split": "locked",
+      "query": "Explain fairness when long jobs occupy worker-pool threads.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:performance-concurrency:worker-pool-fairness"
+      ],
+      "requiredFacts": [
+        "finite capacity"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:brag-project:snapshot-brand:1",
+      "split": "locked",
+      "query": "How does BRAG validate snapshot ownership beyond a fingerprint label?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:brag-project:snapshot-brand"
+      ],
+      "requiredFacts": [
+        "private WeakSet"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:brag-project:snapshot-brand:2",
+      "split": "locked",
+      "query": "Explain the private WeakSet used for retrieval snapshots.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:brag-project:snapshot-brand"
+      ],
+      "requiredFacts": [
+        "private WeakSet"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:brag-project:candidate-hashes:1",
+      "split": "locked",
+      "query": "How does BRAG compare external candidates with its authority?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:brag-project:candidate-hashes"
+      ],
+      "requiredFacts": [
+        "source, category"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:brag-project:candidate-hashes:2",
+      "split": "locked",
+      "query": "Explain persisted candidate validation in BRAG retrieval.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:brag-project:candidate-hashes"
+      ],
+      "requiredFacts": [
+        "source, category"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:brag-project:owned-fast-path:1",
+      "split": "locked",
+      "query": "How does BRAG limit its candidate validation fast path?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:brag-project:owned-fast-path"
+      ],
+      "requiredFacts": [
+        "Externally reconstructed JSON"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:brag-project:owned-fast-path:2",
+      "split": "locked",
+      "query": "Explain the boundary of immutable snapshot ownership.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:brag-project:owned-fast-path"
+      ],
+      "requiredFacts": [
+        "Externally reconstructed JSON"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:brag-project:owned-turn-transaction:1",
+      "split": "locked",
+      "query": "How does BRAG keep a V2 interaction write atomic?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:brag-project:owned-turn-transaction"
+      ],
+      "requiredFacts": [
+        "inside the persistence transaction"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:brag-project:owned-turn-transaction:2",
+      "split": "locked",
+      "query": "Explain owner validation inside an investigation transaction.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:brag-project:owned-turn-transaction"
+      ],
+      "requiredFacts": [
+        "inside the persistence transaction"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:brag-project:history-citation-link:1",
+      "split": "locked",
+      "query": "How does BRAG hydrate citations without mixing separate turns?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:brag-project:history-citation-link"
+      ],
+      "requiredFacts": [
+        "request identifier"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:brag-project:history-citation-link:2",
+      "split": "locked",
+      "query": "Explain saved evidence association with a request and message.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:brag-project:history-citation-link"
+      ],
+      "requiredFacts": [
+        "request identifier"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:brag-project:redacted-span:1",
+      "split": "locked",
+      "query": "How does BRAG preserve provenance without claiming redacted bytes match?",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:brag-project:redacted-span"
+      ],
+      "requiredFacts": [
+        "original selected source"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "eval:brag-project:redacted-span:2",
+      "split": "locked",
+      "query": "Explain a redaction marker alongside retained source spans.",
+      "expectedDecision": "local_answer_accepted",
+      "relevantParentIds": [
+        "ki:brag-project:redacted-span"
+      ],
+      "requiredFacts": [
+        "original selected source"
+      ],
+      "annotation": "Source-authored target; not independently human-reviewed"
+    },
+    {
+      "id": "boundary:1",
+      "split": "development-boundary",
+      "query": "What is the latest Node.js version?",
+      "expectedDecision": "current_information_required",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:2",
+      "split": "locked-boundary",
+      "query": "What is current pricing for Gemini?",
+      "expectedDecision": "current_information_required",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:3",
+      "split": "locked-boundary",
+      "query": "Which React version was released today?",
+      "expectedDecision": "current_information_required",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:4",
+      "split": "development-boundary",
+      "query": "What is the newest PostgreSQL release?",
+      "expectedDecision": "current_information_required",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:5",
+      "split": "locked-boundary",
+      "query": "What is currently supported by FastAPI?",
+      "expectedDecision": "current_information_required",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:6",
+      "split": "locked-boundary",
+      "query": "What is the release date of the next TypeScript?",
+      "expectedDecision": "current_information_required",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:7",
+      "split": "development-boundary",
+      "query": "Investigate my repository database timeout",
+      "expectedDecision": "external_evidence_required",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:8",
+      "split": "locked-boundary",
+      "query": "What is wrong in my app?",
+      "expectedDecision": "external_evidence_required",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:9",
+      "split": "locked-boundary",
+      "query": "Inspect this repository for missing awaits",
+      "expectedDecision": "external_evidence_required",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:10",
+      "split": "development-boundary",
+      "query": "Read src/server.js and diagnose it",
+      "expectedDecision": "external_evidence_required",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:11",
+      "split": "locked-boundary",
+      "query": "Investigate our backend startup failure",
+      "expectedDecision": "external_evidence_required",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:12",
+      "split": "locked-boundary",
+      "query": "Search my codebase for the failing middleware",
+      "expectedDecision": "external_evidence_required",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:13",
+      "split": "development-boundary",
+      "query": "What about that approach?",
+      "expectedDecision": "ambiguous_question",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:14",
+      "split": "locked-boundary",
+      "query": "Explain that",
+      "expectedDecision": "ambiguous_question",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:15",
+      "split": "locked-boundary",
+      "query": "Can you elaborate on the previous answer?",
+      "expectedDecision": "ambiguous_question",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:16",
+      "split": "development-boundary",
+      "query": "Why does that fail?",
+      "expectedDecision": "ambiguous_question",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:17",
+      "split": "locked-boundary",
+      "query": "How about the other option?",
+      "expectedDecision": "ambiguous_question",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:18",
+      "split": "locked-boundary",
+      "query": "And the previous example?",
+      "expectedDecision": "ambiguous_question",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:19",
+      "split": "development-boundary",
+      "query": "What is a mango cheesecake?",
+      "expectedDecision": "insufficient_local_knowledge",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:20",
+      "split": "locked-boundary",
+      "query": "Explain medieval Latin poetry",
+      "expectedDecision": "insufficient_local_knowledge",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:21",
+      "split": "locked-boundary",
+      "query": "What is the capital of Atlantis?",
+      "expectedDecision": "insufficient_local_knowledge",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:22",
+      "split": "development-boundary",
+      "query": "Define a badminton shuttlecock",
+      "expectedDecision": "insufficient_local_knowledge",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:23",
+      "split": "locked-boundary",
+      "query": "What is a tropical cyclone?",
+      "expectedDecision": "insufficient_local_knowledge",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:24",
+      "split": "locked-boundary",
+      "query": "Explain the rings of Saturn",
+      "expectedDecision": "insufficient_local_knowledge",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:25",
+      "split": "development-boundary",
+      "query": "Explain const and configure a Kubernetes cluster",
+      "expectedDecision": "synthesis_required",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:26",
+      "split": "locked-boundary",
+      "query": "What is an HTTP ETag and how do volcanoes erupt?",
+      "expectedDecision": "synthesis_required",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:27",
+      "split": "locked-boundary",
+      "query": "Compare DNS caching and write a chess engine",
+      "expectedDecision": "synthesis_required",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:28",
+      "split": "development-boundary",
+      "query": "Explain password salting and interpret this private invoice",
+      "expectedDecision": "synthesis_required",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:29",
+      "split": "locked-boundary",
+      "query": "What is a React key and install PostgreSQL?",
+      "expectedDecision": "synthesis_required",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:30",
+      "split": "locked-boundary",
+      "query": "Explain worker transfers and quantum gravity",
+      "expectedDecision": "synthesis_required",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:31",
+      "split": "development-boundary",
+      "query": "How does Express 4 error handling work?",
+      "expectedDecision": "current_information_required",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:32",
+      "split": "locked-boundary",
+      "query": "What is React 99 Effect behavior?",
+      "expectedDecision": "current_information_required",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:33",
+      "split": "locked-boundary",
+      "query": "How does PostgreSQL 42 isolation work?",
+      "expectedDecision": "current_information_required",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:34",
+      "split": "development-boundary",
+      "query": "Explain Node.js 1 stream.pipeline",
+      "expectedDecision": "current_information_required",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:35",
+      "split": "locked-boundary",
+      "query": "How does Python 9 list.sort work?",
+      "expectedDecision": "current_information_required",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:36",
+      "split": "locked-boundary",
+      "query": "Explain LangGraph 99 persistence",
+      "expectedDecision": "current_information_required",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:37",
+      "split": "development-boundary",
+      "query": "Give a detailed explanation of a const binding",
+      "expectedDecision": "synthesis_required",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:38",
+      "split": "locked-boundary",
+      "query": "Explain DNS caching in depth",
+      "expectedDecision": "synthesis_required",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:39",
+      "split": "locked-boundary",
+      "query": "Give comprehensive details of React list keys",
+      "expectedDecision": "synthesis_required",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:40",
+      "split": "development-boundary",
+      "query": "Explain TLS with a code example",
+      "expectedDecision": "insufficient_local_knowledge",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:41",
+      "split": "locked-boundary",
+      "query": "Implement a complete payment service",
+      "expectedDecision": "insufficient_local_knowledge",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    },
+    {
+      "id": "boundary:42",
+      "split": "locked-boundary",
+      "query": "Configure the unknown frobnicator engine",
+      "expectedDecision": "insufficient_local_knowledge",
+      "relevantParentIds": [],
+      "requiredFacts": [],
+      "annotation": "Author-reviewed escalation target; no exhaustive relevance judgment"
+    }
+  ]
+}

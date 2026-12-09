@@ -7,6 +7,7 @@ import {createStrictEmbedder,prepareEmbeddingRows} from '../src/rag/experimental
 import {createExperimentalVectorStore,validateExperimentalDatabaseConfig} from '../src/rag/experimentalVectorStore.js';
 import {createSnapshotLoader} from '../src/rag/retrievalSnapshot.js';
 import {createRagRuntime} from '../src/rag/ragRuntime.js';
+import {loadKnowledgeRelease} from '../src/rag/knowledgeRelease.js';
 if(process.env.BRAG_ISOLATED_SQL_AUTHORIZED!=='true'||!process.env.BRAG_TEST_PG_PASSWORD)throw new Error('Isolated test configuration required');
 const config={authorizedNonProduction:true,connectionString:`postgresql://brag_ci:${encodeURIComponent(process.env.BRAG_TEST_PG_PASSWORD)}@127.0.0.1:55432/brag_experimental_ci`};
 const connection=validateExperimentalDatabaseConfig(config),clients=[];
@@ -84,6 +85,14 @@ test('real isolated PostgreSQL/pgvector adapter execution (fixture vectors, not 
       const interrupted=await connect(),pid=(await interrupted.query('SELECT pg_backend_pid() AS pid')).rows[0].pid;
       await control.query('SELECT pg_terminate_backend($1)',[pid]);
       const unavailable=createExperimentalVectorStore({config,client:interrupted,snapshot,embedder:embedding});await assert.rejects(unavailable.verifyGeneration(),/vector_store_failure/);
+    });
+    await t.test('expanded generation coexists with all original chunk IDs without mixed retrieval',async()=>{
+      const release=await loadKnowledgeRelease(),expandedEmbedding=embedder(release.snapshot),expanded=createExperimentalVectorStore({config,client:await connect(),snapshot:release.snapshot,embedder:expandedEmbedding});
+      await expanded.stage(await prepareEmbeddingRows(release.snapshot,expandedEmbedding));
+      assert.equal((await expanded.verifyGeneration()).count,246);assert.equal((await store.verifyGeneration()).count,120);
+      const matches=await expanded.search('fixture-search',{eligibleIds:release.snapshot.chunks.slice(0,2).map(c=>c.id),limit:1,threshold:-1});
+      assert.equal(matches.length,1);assert.equal(matches[0].metadata.corpusIdentity,release.corpusIdentity);
+      assert.notEqual(expanded.embeddingIdentity,store.embeddingIdentity);
     });
     await t.test('full generation validation cost measured, legacy fixture preserved',async()=>{
       const samples=[];for(let i=0;i<5;i++){const now=performance.now();await store.verifyGeneration();samples.push(performance.now()-now);}

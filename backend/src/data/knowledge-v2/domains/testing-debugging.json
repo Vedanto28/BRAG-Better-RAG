@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ki:testing-debugging:await-subtests",
+    "title": "Node asynchronous subtests",
+    "topic": "Node asynchronous subtests",
+    "category": "Software Engineering",
+    "domain": "testing-debugging",
+    "knowledgeType": "implementation",
+    "content": "Await a Node test context's asynchronous subtests when the parent depends on their completion. Returning before outstanding asynchronous work finishes can cancel or misattribute work; a test's lifetime must include its required promises.",
+    "keywords": [
+      "Node asynchronous subtests",
+      "Node",
+      "await subtests"
+    ],
+    "applicability": {
+      "technology": "Node",
+      "versionScope": "Node.js 24.4.1"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "node-tests",
+        "title": "Subtest promises, hooks and mock restoration",
+        "publisher": "Node.js",
+        "url": "https://nodejs.org/download/release/v24.4.1/docs/api/test.html",
+        "section": "Subtest promises, hooks and mock restoration",
+        "version": "Node.js 24.4.1",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:testing-debugging:test-cleanup",
+    "title": "Node test cleanup hooks",
+    "topic": "Node test cleanup hooks",
+    "category": "Software Engineering",
+    "domain": "testing-debugging",
+    "knowledgeType": "implementation",
+    "content": "Use Node test cleanup hooks to release resources associated with a test or suite. Register cleanup alongside acquisition and include failed assertions in the cleanup design, rather than relying on the final success path to close resources.",
+    "keywords": [
+      "Node test cleanup hooks",
+      "Node",
+      "test cleanup"
+    ],
+    "applicability": {
+      "technology": "Node",
+      "versionScope": "Node.js 24.4.1"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "node-tests",
+        "title": "Subtest promises, hooks and mock restoration",
+        "publisher": "Node.js",
+        "url": "https://nodejs.org/download/release/v24.4.1/docs/api/test.html",
+        "section": "Subtest promises, hooks and mock restoration",
+        "version": "Node.js 24.4.1",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:testing-debugging:mock-restoration",
+    "title": "Node scoped mocks",
+    "topic": "Node scoped mocks",
+    "category": "Software Engineering",
+    "domain": "testing-debugging",
+    "knowledgeType": "concept",
+    "content": "Node test-context mocks are scoped to the test and are restored when that test completes. Global mock facilities require explicit lifecycle management. A mock verifies behavior under controlled inputs, not that an external service is functioning.",
+    "keywords": [
+      "Node scoped mocks",
+      "Node",
+      "mock restoration"
+    ],
+    "applicability": {
+      "technology": "Node",
+      "versionScope": "Node.js 24.4.1"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "node-tests",
+        "title": "Subtest promises, hooks and mock restoration",
+        "publisher": "Node.js",
+        "url": "https://nodejs.org/download/release/v24.4.1/docs/api/test.html",
+        "section": "Subtest promises, hooks and mock restoration",
+        "version": "Node.js 24.4.1",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:testing-debugging:fixture-injection",
+    "title": "pytest fixture injection",
+    "topic": "pytest fixture injection",
+    "category": "Software Engineering",
+    "domain": "testing-debugging",
+    "knowledgeType": "concept",
+    "content": "pytest resolves fixtures requested by a test's function parameters and can resolve fixtures used by other fixtures. This makes dependencies explicit without manually calling every setup routine inside each test body.",
+    "keywords": [
+      "pytest fixture injection",
+      "pytest",
+      "fixture injection"
+    ],
+    "applicability": {
+      "technology": "pytest",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "pytest-fixtures",
+        "title": "Fixture injection, scope and yield teardown",
+        "publisher": "pytest",
+        "url": "https://docs.pytest.org/en/stable/how-to/fixtures.html",
+        "section": "Fixture injection, scope and yield teardown",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:testing-debugging:fixture-scope",
+    "title": "pytest fixture scope",
+    "topic": "pytest fixture scope",
+    "category": "Software Engineering",
+    "domain": "testing-debugging",
+    "knowledgeType": "configuration",
+    "content": "Configure pytest fixture scope to match the intended resource lifetime, such as function or session. Broader scope shares a fixture instance across more tests, so shared mutable state can create ordering-dependent failures.",
+    "keywords": [
+      "pytest fixture scope",
+      "pytest",
+      "fixture scope"
+    ],
+    "applicability": {
+      "technology": "pytest",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "pytest-fixtures",
+        "title": "Fixture injection, scope and yield teardown",
+        "publisher": "pytest",
+        "url": "https://docs.pytest.org/en/stable/how-to/fixtures.html",
+        "section": "Fixture injection, scope and yield teardown",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:testing-debugging:yield-teardown",
+    "title": "pytest yield teardown",
+    "topic": "pytest yield teardown",
+    "category": "Software Engineering",
+    "domain": "testing-debugging",
+    "knowledgeType": "implementation",
+    "content": "In a pytest yield fixture, setup runs before yield and teardown runs after the test's use of the yielded value. If setup fails before yield, code after yield is not that fixture's successful teardown path; structure acquisition cleanup carefully.",
+    "keywords": [
+      "pytest yield teardown",
+      "pytest",
+      "yield teardown"
+    ],
+    "applicability": {
+      "technology": "pytest",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "pytest-fixtures",
+        "title": "Fixture injection, scope and yield teardown",
+        "publisher": "pytest",
+        "url": "https://docs.pytest.org/en/stable/how-to/fixtures.html",
+        "section": "Fixture injection, scope and yield teardown",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  }
+]

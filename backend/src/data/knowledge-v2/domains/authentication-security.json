@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ki:authentication-security:password-hashing",
+    "title": "password hashing",
+    "topic": "password hashing",
+    "category": "Security",
+    "domain": "authentication-security",
+    "knowledgeType": "concept",
+    "content": "Store password verification data using an appropriate password-hashing algorithm rather than reversible encryption. Verification checks a supplied password against its stored hash; protect access to the hashes and choose current, reviewed algorithm parameters.",
+    "keywords": [
+      "password hashing",
+      "Security",
+      "password hashing"
+    ],
+    "applicability": {
+      "technology": "Security",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "owasp-password",
+        "title": "Hashing, salting and peppering",
+        "publisher": "OWASP",
+        "url": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html",
+        "section": "Hashing, salting and peppering",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:authentication-security:password-salt",
+    "title": "password salt",
+    "topic": "password salt",
+    "category": "Security",
+    "domain": "authentication-security",
+    "knowledgeType": "definition",
+    "content": "A password salt is a distinct random value used when hashing each password. It prevents identical passwords from automatically producing identical stored hashes. Modern password-hashing implementations normally manage and store salts alongside the hash.",
+    "keywords": [
+      "password salt",
+      "Security",
+      "password salt"
+    ],
+    "applicability": {
+      "technology": "Security",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "owasp-password",
+        "title": "Hashing, salting and peppering",
+        "publisher": "OWASP",
+        "url": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html",
+        "section": "Hashing, salting and peppering",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:authentication-security:salt-pepper",
+    "title": "password salt versus pepper",
+    "topic": "password salt versus pepper",
+    "category": "Security",
+    "domain": "authentication-security",
+    "knowledgeType": "comparison",
+    "content": "A password salt is stored with the hash, while a pepper is an additional secret kept separately from the password database. Peppering supplements suitable hashing and salting; planning secret rotation and compromise handling remains necessary.",
+    "keywords": [
+      "password salt versus pepper",
+      "Security",
+      "salt pepper"
+    ],
+    "applicability": {
+      "technology": "Security",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "owasp-password",
+        "title": "Hashing, salting and peppering",
+        "publisher": "OWASP",
+        "url": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html",
+        "section": "Hashing, salting and peppering",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:authentication-security:deny-default",
+    "title": "authorization deny by default",
+    "topic": "authorization deny by default",
+    "category": "Security",
+    "domain": "authentication-security",
+    "knowledgeType": "configuration",
+    "content": "Configure authorization to deny access unless a deliberate permission rule allows it. A missing rule must not silently grant access. Test the default decision when adding a new route or resource type.",
+    "keywords": [
+      "authorization deny by default",
+      "Security",
+      "deny default"
+    ],
+    "applicability": {
+      "technology": "Security",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "owasp-authorization",
+        "title": "Deny by default and validate every request",
+        "publisher": "OWASP",
+        "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+        "section": "Deny by default and validate every request",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:authentication-security:every-request",
+    "title": "authorization every request",
+    "topic": "authorization every request",
+    "category": "Security",
+    "domain": "authentication-security",
+    "knowledgeType": "concept",
+    "content": "Authorization must be checked on every request that accesses a protected resource. A prior UI check or earlier successful request does not authorize later actions automatically. Enforce decisions on the server, including background and alternate API paths.",
+    "keywords": [
+      "authorization every request",
+      "Security",
+      "every request"
+    ],
+    "applicability": {
+      "technology": "Security",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "owasp-authorization",
+        "title": "Deny by default and validate every request",
+        "publisher": "OWASP",
+        "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+        "section": "Deny by default and validate every request",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:authentication-security:object-ownership",
+    "title": "resource ownership authorization",
+    "topic": "resource ownership authorization",
+    "category": "Security",
+    "domain": "authentication-security",
+    "knowledgeType": "troubleshooting",
+    "content": "A valid login does not prove permission to access a particular object. When an API accepts a resource identifier, check the caller's authorization for that resource instead of trusting the identifier or hiding the link in the UI.",
+    "keywords": [
+      "resource ownership authorization",
+      "Security",
+      "object ownership"
+    ],
+    "applicability": {
+      "technology": "Security",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "owasp-authorization",
+        "title": "Deny by default and validate every request",
+        "publisher": "OWASP",
+        "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+        "section": "Deny by default and validate every request",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  }
+]

@@ -1,0 +1,2 @@
+# Release file hashes must survive checkout on Windows and Linux.
+backend/src/data/knowledge-v2/** text eol=lf

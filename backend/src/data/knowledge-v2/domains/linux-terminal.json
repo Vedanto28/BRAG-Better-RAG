@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ki:linux-terminal:pipe-eof",
+    "title": "Linux pipe EOF",
+    "topic": "Linux pipe EOF",
+    "category": "Infrastructure",
+    "domain": "linux-terminal",
+    "knowledgeType": "concept",
+    "content": "A Linux pipe reader observes end-of-file after all file descriptors referring to its write end have closed. An accidentally retained writer descriptor can keep a reader waiting even when the expected producer has exited.",
+    "keywords": [
+      "Linux pipe EOF",
+      "Linux",
+      "pipe eof"
+    ],
+    "applicability": {
+      "technology": "Linux",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "linux-pipes",
+        "title": "Pipe EOF, SIGPIPE and capacity",
+        "publisher": "Linux man-pages",
+        "url": "https://man7.org/linux/man-pages/man7/pipe.7.html",
+        "section": "Pipe EOF, SIGPIPE and capacity",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:linux-terminal:pipe-closed-reader",
+    "title": "Linux SIGPIPE EPIPE",
+    "topic": "Linux SIGPIPE EPIPE",
+    "category": "Infrastructure",
+    "domain": "linux-terminal",
+    "knowledgeType": "troubleshooting",
+    "content": "Writing to a Linux pipe with no remaining readers raises SIGPIPE. If that signal is ignored or handled so the write returns, the write fails with EPIPE. Check descriptor lifetimes instead of assuming the receiver consumed the data.",
+    "keywords": [
+      "Linux SIGPIPE EPIPE",
+      "Linux",
+      "pipe closed reader"
+    ],
+    "applicability": {
+      "technology": "Linux",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "linux-pipes",
+        "title": "Pipe EOF, SIGPIPE and capacity",
+        "publisher": "Linux man-pages",
+        "url": "https://man7.org/linux/man-pages/man7/pipe.7.html",
+        "section": "Pipe EOF, SIGPIPE and capacity",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:linux-terminal:pipe-capacity",
+    "title": "Linux pipe capacity",
+    "topic": "Linux pipe capacity",
+    "category": "Infrastructure",
+    "domain": "linux-terminal",
+    "knowledgeType": "concept",
+    "content": "Linux pipes have finite buffering capacity. A write to a full pipe can block, or fail under nonblocking operation. Design producers to handle backpressure rather than treating a pipe as unlimited storage.",
+    "keywords": [
+      "Linux pipe capacity",
+      "Linux",
+      "pipe capacity"
+    ],
+    "applicability": {
+      "technology": "Linux",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "linux-pipes",
+        "title": "Pipe EOF, SIGPIPE and capacity",
+        "publisher": "Linux man-pages",
+        "url": "https://man7.org/linux/man-pages/man7/pipe.7.html",
+        "section": "Pipe EOF, SIGPIPE and capacity",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:linux-terminal:uncatchable-signals",
+    "title": "Linux SIGKILL SIGSTOP",
+    "topic": "Linux SIGKILL SIGSTOP",
+    "category": "Infrastructure",
+    "domain": "linux-terminal",
+    "knowledgeType": "definition",
+    "content": "On Linux, SIGKILL and SIGSTOP cannot be caught, blocked or ignored. An application cannot rely on a handler for those signals to flush data or release resources; design persistence and recovery accordingly.",
+    "keywords": [
+      "Linux SIGKILL SIGSTOP",
+      "Linux",
+      "uncatchable signals"
+    ],
+    "applicability": {
+      "technology": "Linux",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "linux-signals",
+        "title": "Signal disposition, pending signals and masks",
+        "publisher": "Linux man-pages",
+        "url": "https://man7.org/linux/man-pages/man7/signal.7.html",
+        "section": "Signal disposition, pending signals and masks",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:linux-terminal:signal-mask",
+    "title": "Linux signal mask",
+    "topic": "Linux signal mask",
+    "category": "Infrastructure",
+    "domain": "linux-terminal",
+    "knowledgeType": "concept",
+    "content": "Each Linux thread has a signal mask that controls which signals are blocked for that thread. A signal's disposition and a thread's mask are different concepts; blocking delivery does not necessarily mean ignoring the signal.",
+    "keywords": [
+      "Linux signal mask",
+      "Linux",
+      "signal mask"
+    ],
+    "applicability": {
+      "technology": "Linux",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "linux-signals",
+        "title": "Signal disposition, pending signals and masks",
+        "publisher": "Linux man-pages",
+        "url": "https://man7.org/linux/man-pages/man7/signal.7.html",
+        "section": "Signal disposition, pending signals and masks",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:linux-terminal:pending-signals",
+    "title": "Linux pending signals",
+    "topic": "Linux pending signals",
+    "category": "Infrastructure",
+    "domain": "linux-terminal",
+    "knowledgeType": "concept",
+    "content": "A blocked Linux signal may remain pending until it can be delivered. Standard signals do not queue multiple instances in the same manner as real-time signals. Do not use standard signal counts as a reliable event counter.",
+    "keywords": [
+      "Linux pending signals",
+      "Linux",
+      "pending signals"
+    ],
+    "applicability": {
+      "technology": "Linux",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "linux-signals",
+        "title": "Signal disposition, pending signals and masks",
+        "publisher": "Linux man-pages",
+        "url": "https://man7.org/linux/man-pages/man7/signal.7.html",
+        "section": "Signal disposition, pending signals and masks",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  }
+]

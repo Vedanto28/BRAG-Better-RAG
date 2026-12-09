@@ -28,7 +28,7 @@ export async function persistRagInteraction({investigationId,userId,userMessage,
     for(const record of records)await query('INSERT INTO evidence (investigation_id,source,content,metadata) VALUES ($1,$2,$3,$4::jsonb)',
       [id,record.source,safe(record.content),JSON.stringify(safe({...record.metadata,requestId,messageId,embeddingIdentity:meta.ragV2.embeddingIdentity||null,redactionApplied:safe(record.content)!==record.content}))]);
     const turn=safe({schemaVersion:1,requestId,messageId,ragV2:meta.ragV2,provider:meta.provider,
-      retrieval:meta.retrieval,contextStatus:assembly.contextStatus,relevanceStatus:assembly.relevanceStatus,
+      retrieval:meta.retrieval,responseSource:meta.responseSource,localAnswer:meta.localAnswer,contextStatus:assembly.contextStatus,relevanceStatus:assembly.relevanceStatus,
       corpusIdentity:assembly.corpusIdentity,citationMap:assembly.citationMap,
       citationValidation:meta.finalContextCitationValidation||meta.contextCitationValidation,
       contextFound:assembly.contextFound,knowledgeContextFound:assembly.knowledgeContextFound});
@@ -47,7 +47,7 @@ export function hydrateRagMessages(messages,evidence) {
     const units=evidence.filter(e=>e.source!=='rag_v2_turn'&&e.metadata?.messageId===message.id&&e.metadata?.requestId===turn.requestId)
       .map(e=>({id:e.metadata.provenance.chunkId||e.metadata.provenance.evidenceId,label:e.metadata.citation,text:e.content,
         evidenceType:e.metadata.evidenceType,redactionApplied:e.metadata.redactionApplied===true,provenance:e.metadata.provenance,source:e.metadata.provenance.sourceFile||e.metadata.provenance.source,origin:e.metadata.provenance.origin}));
-    return {...message,metadata:{provider:turn.provider,ragV2:turn.ragV2,retrieval:turn.retrieval,contextFound:turn.knowledgeContextFound,
+    return {...message,metadata:{provider:turn.provider,ragV2:turn.ragV2,retrieval:turn.retrieval,responseSource:turn.responseSource,localAnswer:turn.localAnswer,contextFound:turn.knowledgeContextFound,
       contextAssembly:{selectedContextUnits:units,citationMap:turn.citationMap,contextStatus:turn.contextStatus,relevanceStatus:turn.relevanceStatus,corpusIdentity:turn.corpusIdentity},
       finalContextCitationValidation:turn.citationValidation}};
   });

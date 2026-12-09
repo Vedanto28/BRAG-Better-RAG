@@ -42,8 +42,8 @@ export default function EvidenceDrawer({ metadata, inlineEvidenceText }) {
   if (v2) evidenceItems.push({
     id: 'rag-v2-status', category: 'Retrieval Status',
     categoryColor: 'bg-[#7c5cff]/10 text-[#a18dff] border-[#7c5cff]/20',
-    source: 'RAG 2.0', title: `${metadata?.retrieval?.status || 'unknown'} retrieval / ${v2.contextStatus}`,
-    detail: `Relevance: ${v2.relevanceStatus || 'unknown'}. ${metadata?.retrieval?.fallbackReason || ''} Citation validity does not establish claim support.`,
+    source: metadata?.responseSource === 'local_knowledge' ? 'Local governed knowledge' : 'RAG 2.0', title: `${metadata?.retrieval?.status || 'unknown'} retrieval / ${v2.contextStatus}`,
+    detail: `${metadata?.localAnswer ? `Local decision: ${metadata.localAnswer.decision}. ` : ''}Relevance: ${v2.relevanceStatus || 'unknown'}. ${metadata?.retrieval?.fallbackReason || ''} Citation validity does not establish claim support.`,
     type: 'rag_v2_status'
   });
 

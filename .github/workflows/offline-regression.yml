@@ -2,7 +2,7 @@ name: Offline backend regression
 on:
   pull_request:
   push:
-    branches: [main, feat/rag-hybrid-retrieval-v2, feat/rag-v2-final-integration]
+    branches: [main, feat/rag-hybrid-retrieval-v2, feat/rag-v2-final-integration, feat/rag-knowledge-intelligence]
 permissions:
   contents: read
 jobs:
@@ -21,6 +21,7 @@ jobs:
           cache-dependency-path: backend/package-lock.json
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: npm run validate:knowledge
+      - run: npm run validate:release
       - run: npm run test:offline
   frontend:
     runs-on: ubuntu-latest

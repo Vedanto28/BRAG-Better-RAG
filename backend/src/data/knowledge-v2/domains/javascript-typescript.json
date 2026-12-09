@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ki:javascript-typescript:const-binding",
+    "title": "const binding",
+    "topic": "const binding",
+    "category": "Programming",
+    "domain": "javascript-typescript",
+    "knowledgeType": "definition",
+    "content": "JavaScript const prevents reassignment of a binding. It does not freeze the referenced object, so object properties can still change. Use a separate immutability strategy when mutation itself must be prevented.",
+    "keywords": [
+      "const binding",
+      "JavaScript",
+      "const binding"
+    ],
+    "applicability": {
+      "technology": "JavaScript",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "mdn-const",
+        "title": "const description, scope and initialization",
+        "publisher": "MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const",
+        "section": "const description, scope and initialization",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:javascript-typescript:const-scope",
+    "title": "const block scope",
+    "topic": "const block scope",
+    "category": "Programming",
+    "domain": "javascript-typescript",
+    "knowledgeType": "concept",
+    "content": "A const declaration is block-scoped. Code outside the enclosing block cannot access that binding. Referencing it before initialization in its scope raises a ReferenceError rather than returning an initialized value.",
+    "keywords": [
+      "const block scope",
+      "JavaScript",
+      "const scope"
+    ],
+    "applicability": {
+      "technology": "JavaScript",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "mdn-const",
+        "title": "const description, scope and initialization",
+        "publisher": "MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const",
+        "section": "const description, scope and initialization",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:javascript-typescript:const-initializer",
+    "title": "const initializer",
+    "topic": "const initializer",
+    "category": "Programming",
+    "domain": "javascript-typescript",
+    "knowledgeType": "troubleshooting",
+    "content": "An ordinary const declaration needs an initializer. A missing initializer is a syntax error, not a runtime reassignment failure. Loop bindings in for...of and for...in use their iteration syntax instead.",
+    "keywords": [
+      "const initializer",
+      "JavaScript",
+      "const initializer"
+    ],
+    "applicability": {
+      "technology": "JavaScript",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "mdn-const",
+        "title": "const description, scope and initialization",
+        "publisher": "MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const",
+        "section": "const description, scope and initialization",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:javascript-typescript:type-guard",
+    "title": "TypeScript type guard",
+    "topic": "TypeScript type guard",
+    "category": "Programming",
+    "domain": "javascript-typescript",
+    "knowledgeType": "concept",
+    "content": "TypeScript narrows a union using runtime checks such as typeof and control flow. A type predicate expresses a user-defined guard; its implementation must actually justify the claimed type, since the annotation is not runtime validation.",
+    "keywords": [
+      "TypeScript type guard",
+      "TypeScript",
+      "type guard"
+    ],
+    "applicability": {
+      "technology": "TypeScript",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "ts-narrowing",
+        "title": "Type guards, discriminated unions and never",
+        "publisher": "TypeScript",
+        "url": "https://www.typescriptlang.org/docs/handbook/2/narrowing.html",
+        "section": "Type guards, discriminated unions and never",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:javascript-typescript:discriminated-union",
+    "title": "TypeScript discriminated union",
+    "topic": "TypeScript discriminated union",
+    "category": "Programming",
+    "domain": "javascript-typescript",
+    "knowledgeType": "definition",
+    "content": "A TypeScript discriminated union gives each member a shared property with a distinct literal value. Checking that property narrows the member, making associated fields accessible without pretending every member has every field.",
+    "keywords": [
+      "TypeScript discriminated union",
+      "TypeScript",
+      "discriminated union"
+    ],
+    "applicability": {
+      "technology": "TypeScript",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "ts-narrowing",
+        "title": "Type guards, discriminated unions and never",
+        "publisher": "TypeScript",
+        "url": "https://www.typescriptlang.org/docs/handbook/2/narrowing.html",
+        "section": "Type guards, discriminated unions and never",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:javascript-typescript:never-exhaustiveness",
+    "title": "TypeScript never exhaustiveness",
+    "topic": "TypeScript never exhaustiveness",
+    "category": "Programming",
+    "domain": "javascript-typescript",
+    "knowledgeType": "concept",
+    "content": "After every member of a TypeScript union has been handled, the remaining value can narrow to never. Assigning an unhandled member to never exposes a missing case during type checking; it does not replace runtime input validation.",
+    "keywords": [
+      "TypeScript never exhaustiveness",
+      "TypeScript",
+      "never exhaustiveness"
+    ],
+    "applicability": {
+      "technology": "TypeScript",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "ts-narrowing",
+        "title": "Type guards, discriminated unions and never",
+        "publisher": "TypeScript",
+        "url": "https://www.typescriptlang.org/docs/handbook/2/narrowing.html",
+        "section": "Type guards, discriminated unions and never",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  }
+]

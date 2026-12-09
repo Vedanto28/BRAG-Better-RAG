@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ki:generative-ai:schema-json",
+    "title": "JSON versus schema adherence",
+    "topic": "JSON versus schema adherence",
+    "category": "AI Engineering",
+    "domain": "generative-ai",
+    "knowledgeType": "comparison",
+    "content": "Valid JSON only establishes that output can be parsed as JSON. A supported structured-output mode can constrain the response to a supplied schema. Neither property alone establishes that the values are technically correct or supported by evidence.",
+    "keywords": [
+      "JSON versus schema adherence",
+      "LLM",
+      "schema json"
+    ],
+    "applicability": {
+      "technology": "LLM",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "structured-output",
+        "title": "Schema adherence, refusals and mistakes",
+        "publisher": "OpenAI",
+        "url": "https://developers.openai.com/api/docs/guides/structured-outputs",
+        "section": "Schema adherence, refusals and mistakes",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:generative-ai:schema-facts",
+    "title": "structured output factual validation",
+    "topic": "structured output factual validation",
+    "category": "AI Engineering",
+    "domain": "generative-ai",
+    "knowledgeType": "concept",
+    "content": "Structured output constrains representation, not the truth of every generated value. Validate business rules and source support after parsing. A response can fit its schema while still containing an incorrect answer.",
+    "keywords": [
+      "structured output factual validation",
+      "LLM",
+      "schema facts"
+    ],
+    "applicability": {
+      "technology": "LLM",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "structured-output",
+        "title": "Schema adherence, refusals and mistakes",
+        "publisher": "OpenAI",
+        "url": "https://developers.openai.com/api/docs/guides/structured-outputs",
+        "section": "Schema adherence, refusals and mistakes",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:generative-ai:schema-refusal",
+    "title": "structured output refusal",
+    "topic": "structured output refusal",
+    "category": "AI Engineering",
+    "domain": "generative-ai",
+    "knowledgeType": "implementation",
+    "content": "Handle a model's refusal or incomplete response separately from normal structured data. A refusal need not follow the requested output schema. Do not assume every response can be parsed directly into the application's expected result object.",
+    "keywords": [
+      "structured output refusal",
+      "LLM",
+      "schema refusal"
+    ],
+    "applicability": {
+      "technology": "LLM",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "structured-output",
+        "title": "Schema adherence, refusals and mistakes",
+        "publisher": "OpenAI",
+        "url": "https://developers.openai.com/api/docs/guides/structured-outputs",
+        "section": "Schema adherence, refusals and mistakes",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:generative-ai:input-token-count",
+    "title": "Gemini input token count",
+    "topic": "Gemini input token count",
+    "category": "AI Engineering",
+    "domain": "generative-ai",
+    "knowledgeType": "concept",
+    "content": "Gemini's count-tokens operation counts supplied input, not a prediction of the final generated output. Reserve output capacity separately and consult returned usage information after generation. Counting tokens can itself require an external provider request.",
+    "keywords": [
+      "Gemini input token count",
+      "Gemini",
+      "input token count"
+    ],
+    "applicability": {
+      "technology": "Gemini",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "gemini-tokens",
+        "title": "Input token counting, multimodal input and output usage",
+        "publisher": "Google",
+        "url": "https://aistudio.google.com/docs/tokens",
+        "section": "Input token counting, multimodal input and output usage",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:generative-ai:multimodal-tokens",
+    "title": "Gemini multimodal token accounting",
+    "topic": "Gemini multimodal token accounting",
+    "category": "AI Engineering",
+    "domain": "generative-ai",
+    "knowledgeType": "concept",
+    "content": "Gemini token accounting includes supported non-text inputs as well as text. Text character counts are not a complete measure for image, audio or video requests; use the relevant model and request accounting rules.",
+    "keywords": [
+      "Gemini multimodal token accounting",
+      "Gemini",
+      "multimodal tokens"
+    ],
+    "applicability": {
+      "technology": "Gemini",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "gemini-tokens",
+        "title": "Input token counting, multimodal input and output usage",
+        "publisher": "Google",
+        "url": "https://aistudio.google.com/docs/tokens",
+        "section": "Input token counting, multimodal input and output usage",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:generative-ai:usage-versus-estimate",
+    "title": "token estimate versus usage",
+    "topic": "token estimate versus usage",
+    "category": "AI Engineering",
+    "domain": "generative-ai",
+    "knowledgeType": "comparison",
+    "content": "A pre-request input estimate and the usage reported after generation answer different questions. Returned usage can distinguish input, output and other supported accounting categories. Keep estimated budgets separate from measured provider usage.",
+    "keywords": [
+      "token estimate versus usage",
+      "Gemini",
+      "usage versus estimate"
+    ],
+    "applicability": {
+      "technology": "Gemini",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "gemini-tokens",
+        "title": "Input token counting, multimodal input and output usage",
+        "publisher": "Google",
+        "url": "https://aistudio.google.com/docs/tokens",
+        "section": "Input token counting, multimodal input and output usage",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "schemaVersion":1,
+  "reviewStatus":"Agent source-authored after implementation freeze; independent human review pending. Not used to choose parameters. Small prospective sample, not a representative user distribution.",
+  "fixtures":[
+    {"id":"fresh-01","query":"Explain how failed dependency calls lead to an open circuit.","expectedDecision":"local_answer_accepted","relevantParentIds":["ki:architecture-patterns:circuit-states"],"requiredFacts":["half-open"]},
+    {"id":"fresh-02","query":"How do cache-aside misses reach the backing store?","expectedDecision":"local_answer_accepted","relevantParentIds":["ki:architecture-patterns:cache-aside-flow"],"requiredFacts":["reads the backing store"]},
+    {"id":"fresh-03","query":"Why can a local cache retain different values on different instances?","expectedDecision":"local_answer_accepted","relevantParentIds":["ki:architecture-patterns:local-cache-consistency"],"requiredFacts":["one application instance"]},
+    {"id":"fresh-04","query":"Explain the difference between input estimates and measured token usage.","expectedDecision":"local_answer_accepted","relevantParentIds":["ki:generative-ai:usage-versus-estimate"],"requiredFacts":["different questions"]},
+    {"id":"fresh-05","query":"How do structured responses handle a refusal outside the normal schema?","expectedDecision":"local_answer_accepted","relevantParentIds":["ki:generative-ai:schema-refusal"],"requiredFacts":["need not follow"]},
+    {"id":"fresh-06","query":"Explain why schema-conforming output can still be incorrect.","expectedDecision":"local_answer_accepted","relevantParentIds":["ki:generative-ai:schema-facts"],"requiredFacts":["incorrect answer"]},
+    {"id":"fresh-07","query":"How does cosine distance order the nearest pgvector rows?","expectedDecision":"local_answer_accepted","relevantParentIds":["ki:rag-vectors:cosine-distance"],"requiredFacts":["smaller values"]},
+    {"id":"fresh-08","query":"Explain how k1 changes BM25 saturation rather than unlimited repetition scoring.","expectedDecision":"local_answer_accepted","relevantParentIds":["ki:rag-vectors:bm25-saturation"],"requiredFacts":["k1"]},
+    {"id":"fresh-09","query":"How does BM25 normalize term contribution for document length?","expectedDecision":"local_answer_accepted","relevantParentIds":["ki:rag-vectors:bm25-length"],"requiredFacts":["b parameter"]},
+    {"id":"fresh-10","query":"Explain why successful MCP transport can contain a failed tool result.","expectedDecision":"local_answer_accepted","relevantParentIds":["ki:agents-mcp:tool-execution-error"],"requiredFacts":["isError"]},
+    {"id":"fresh-11","query":"What identifies contextual data exposed as an MCP resource?","expectedDecision":"local_answer_accepted","relevantParentIds":["ki:agents-mcp:resource-uri"],"requiredFacts":["URI"]},
+    {"id":"fresh-12","query":"Explain MCP resources versus model-selected tool operations.","expectedDecision":"local_answer_accepted","relevantParentIds":["ki:agents-mcp:resource-tool"],"requiredFacts":["application-driven"]},
+    {"id":"fresh-13","query":"How does LangChain middleware impose controls beyond a model prompt?","expectedDecision":"local_answer_accepted","relevantParentIds":["ki:langchain-langgraph:agent-middleware"],"requiredFacts":["prompt alone"]},
+    {"id":"fresh-14","query":"Explain LangGraph thread checkpoints versus a store for cross-thread information.","expectedDecision":"local_answer_accepted","relevantParentIds":["ki:langchain-langgraph:checkpoint-store"],"requiredFacts":["verified knowledge"]},
+    {"id":"fresh-15","query":"How can I configure a LangGraph thread without bypassing access checks?","expectedDecision":"local_answer_accepted","relevantParentIds":["ki:langchain-langgraph:thread-identity"],"requiredFacts":["must still enforce"]},
+    {"id":"fresh-16","query":"Why can transferring an ArrayBuffer detach the sender's other views?","expectedDecision":"local_answer_accepted","relevantParentIds":["ki:performance-concurrency:transfer-detachment"],"requiredFacts":["detach"]},
+    {"id":"fresh-17","query":"How can I reuse a worker pool instead of paying startup overhead for every job?","expectedDecision":"local_answer_accepted","relevantParentIds":["ki:performance-concurrency:worker-pool-overhead"],"requiredFacts":["have overhead"]},
+    {"id":"fresh-18","query":"Explain why asynchronous jobs still wait for worker-pool capacity.","expectedDecision":"local_answer_accepted","relevantParentIds":["ki:performance-concurrency:worker-pool-fairness"],"requiredFacts":["finite capacity"]},
+    {"id":"fresh-19","query":"How does BRAG reject an unowned snapshot that copies its corpus identity?","expectedDecision":"local_answer_accepted","relevantParentIds":["ki:brag-project:snapshot-brand"],"requiredFacts":["private WeakSet"]},
+    {"id":"fresh-20","query":"Explain BRAG's original source hashes after stored evidence is redacted.","expectedDecision":"local_answer_accepted","relevantParentIds":["ki:brag-project:redacted-span"],"requiredFacts":["original selected source"]},
+    {"id":"fresh-21","query":"What is the newest LangGraph release today?","expectedDecision":"current_information_required","relevantParentIds":[],"requiredFacts":[]},
+    {"id":"fresh-22","query":"Inspect my repository and prove the database leak.","expectedDecision":"external_evidence_required","relevantParentIds":[],"requiredFacts":[]},
+    {"id":"fresh-23","query":"What about the approach you mentioned?","expectedDecision":"ambiguous_question","relevantParentIds":[],"requiredFacts":[]},
+    {"id":"fresh-24","query":"What is the best cheesecake recipe?","expectedDecision":"insufficient_local_knowledge","relevantParentIds":[],"requiredFacts":[]}
+  ]
+}

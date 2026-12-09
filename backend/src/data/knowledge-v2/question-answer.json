@@ -1,0 +1,5062 @@
+[
+  {
+    "id": "qa:javascript-typescript:const-binding",
+    "question": "What is a const binding?",
+    "variations": [
+      "What does const protect in JavaScript?",
+      "What remains mutable in a const object?",
+      "What guarantee does a constant binding provide?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "const binding",
+      "const binding"
+    ],
+    "technologies": [
+      "JavaScript"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:javascript-typescript:const-binding",
+        "field": "content",
+        "start": 0,
+        "end": 210,
+        "contentHash": "f93a270b36c0abdcf0ef4d91701206b141927e2d46830733d1157166cb173df3"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:javascript-typescript:const-scope",
+    "question": "How does const block scope work?",
+    "variations": [
+      "Explain the scope of a const declaration.",
+      "How does accessing const before initialization behave?",
+      "Explain why a block limits a const variable."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "const block scope",
+      "const scope"
+    ],
+    "technologies": [
+      "JavaScript"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:javascript-typescript:const-scope",
+        "field": "content",
+        "start": 0,
+        "end": 215,
+        "contentHash": "564f4811cb9f92b9f4fbb9f109ee7e3193cd702545ac95eb61279ea8e42a1cdb"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:javascript-typescript:const-initializer",
+    "question": "Why does a const declaration without a value fail?",
+    "variations": [
+      "Why is a missing const initializer a syntax error?",
+      "Troubleshoot a const declaration with no initializer.",
+      "Why can an ordinary const not be left uninitialized?"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "troubleshooting"
+    ],
+    "topicAnchors": [
+      "const initializer",
+      "const initializer"
+    ],
+    "technologies": [
+      "JavaScript"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:javascript-typescript:const-initializer",
+        "field": "content",
+        "start": 0,
+        "end": 203,
+        "contentHash": "62e53b04bcffab98ba36afdd8c850c8db4ba2d4973823bf57847452ff6825224"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:javascript-typescript:type-guard",
+    "question": "How does a TypeScript type guard work?",
+    "variations": [
+      "Explain narrowing through runtime checks in TypeScript.",
+      "How does a type predicate affect a union?",
+      "Explain the role of typeof in TypeScript narrowing."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "TypeScript type guard",
+      "type guard"
+    ],
+    "technologies": [
+      "TypeScript"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:javascript-typescript:type-guard",
+        "field": "content",
+        "start": 0,
+        "end": 236,
+        "contentHash": "3679b378486f3b037d34ccb39ed64920e4fa786413fa64be33a3035e9aeec190"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:javascript-typescript:discriminated-union",
+    "question": "What is a TypeScript discriminated union?",
+    "variations": [
+      "Define a union with a literal discriminator.",
+      "What purpose does a shared literal tag serve in TypeScript?",
+      "What identifies members of a discriminated union?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "TypeScript discriminated union",
+      "discriminated union"
+    ],
+    "technologies": [
+      "TypeScript"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:javascript-typescript:discriminated-union",
+        "field": "content",
+        "start": 0,
+        "end": 227,
+        "contentHash": "76aedb99058975bd0155a07798cc4c0abaf2c94e2dcc8a3529abcd3ef17b33af"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:javascript-typescript:never-exhaustiveness",
+    "question": "How does never support exhaustive checking?",
+    "variations": [
+      "Explain exhaustiveness checking with never in TypeScript.",
+      "How does adding a union member reveal a missing switch case?",
+      "Explain why never is useful after handling a union."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "TypeScript never exhaustiveness",
+      "never exhaustiveness"
+    ],
+    "technologies": [
+      "TypeScript"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:javascript-typescript:never-exhaustiveness",
+        "field": "content",
+        "start": 0,
+        "end": 229,
+        "contentHash": "d75c407286dfe5f1abaa1f0ceb5b00e1e806b2b240c769bb331fe217e1292e4b"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:node-express:stream-backpressure",
+    "question": "How does Node stream backpressure work?",
+    "variations": [
+      "Explain a false return from writable.write.",
+      "How does drain coordinate a stream producer?",
+      "Explain why ignoring backpressure grows buffers."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "Node stream backpressure",
+      "stream backpressure"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [
+      "node 24.4.1",
+      "node.js 24.4.1"
+    ],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:node-express:stream-backpressure",
+        "field": "content",
+        "start": 0,
+        "end": 230,
+        "contentHash": "531448ffb4aab5921fade62e1aa4616400d0c6242cfb17a869316772631d90f5"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:node-express:pipeline-errors",
+    "question": "How does stream.pipeline handle errors?",
+    "variations": [
+      "Explain awaiting a promise-based Node pipeline.",
+      "How does pipeline coordinate connected streams?",
+      "Explain pipeline completion and failure handling."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "Node stream.pipeline",
+      "pipeline errors"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [
+      "node 24.4.1",
+      "node.js 24.4.1"
+    ],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:node-express:pipeline-errors",
+        "field": "content",
+        "start": 0,
+        "end": 241,
+        "contentHash": "7c298e3f1dc8cc83a302311eddefc6800b2aa2d4595106b6ef95bbda2171ecd4"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:node-express:readable-iteration",
+    "question": "How does asynchronous iteration consume a Node readable?",
+    "variations": [
+      "Explain consuming readable streams with for await.",
+      "How does streaming iteration differ from buffering all input?",
+      "Explain incremental consumption of a readable."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "Node readable async iteration",
+      "readable iteration"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [
+      "node 24.4.1",
+      "node.js 24.4.1"
+    ],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:node-express:readable-iteration",
+        "field": "content",
+        "start": 0,
+        "end": 237,
+        "contentHash": "f8bfee41c01d17db89a153d639a4093b4798fde96786b81441c4becb9c469786"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:node-express:express-default-status",
+    "question": "How does Express select the default error status?",
+    "variations": [
+      "Explain the statusCode used by Express error handling.",
+      "How does Express handle an invalid error status?",
+      "Explain when an Express error becomes HTTP 500."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "Express default error status",
+      "express default status"
+    ],
+    "technologies": [
+      "Express"
+    ],
+    "versions": [
+      "express 5"
+    ],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:node-express:express-default-status",
+        "field": "content",
+        "start": 0,
+        "end": 201,
+        "contentHash": "f2dee957ca8e5d31a6c028ea9e82983ab1b1fbe7c5e66aefa0720931a217f4bb"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:node-express:express-headers-sent",
+    "question": "Why must an Express handler delegate after headers are sent?",
+    "variations": [
+      "Troubleshoot an error after an Express response has started.",
+      "Why is sending a second error response unsafe in Express?",
+      "Investigate headersSent in an Express error handler."
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "troubleshooting"
+    ],
+    "topicAnchors": [
+      "Express headersSent error",
+      "express headers sent"
+    ],
+    "technologies": [
+      "Express"
+    ],
+    "versions": [
+      "express 5"
+    ],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:node-express:express-headers-sent",
+        "field": "content",
+        "start": 0,
+        "end": 223,
+        "contentHash": "7fcac1ceb6d26efe7939bc92bb72a7df596e2b2fea5a1d0dda62a96d4a87ae23"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:node-express:express-production-stack",
+    "question": "How does Express production mode affect error stacks?",
+    "variations": [
+      "Explain stack trace disclosure in Express production responses.",
+      "How does a custom Express error response differ from the default?",
+      "Explain why custom error handlers still need sanitization."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "Express production stack traces",
+      "express production stack"
+    ],
+    "technologies": [
+      "Express"
+    ],
+    "versions": [
+      "express 5"
+    ],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:node-express:express-production-stack",
+        "field": "content",
+        "start": 0,
+        "end": 224,
+        "contentHash": "d3398d4c084fb50c07fac7dfcd4b20f4a4b3ade53ba370fc66dc8ee680e96c09"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:react-frontend:effect-purpose",
+    "question": "What is a React Effect for?",
+    "variations": [
+      "What purpose does an Effect serve in React?",
+      "Define synchronization with an external system in React.",
+      "What belongs in rendering instead of an Effect?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "React Effect synchronization",
+      "effect purpose"
+    ],
+    "technologies": [
+      "React"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:react-frontend:effect-purpose",
+        "field": "content",
+        "start": 0,
+        "end": 209,
+        "contentHash": "bdf66a345d27035528525ffe5551c88d0e845f6e513a2c24d5ea5206d7bb0cc5"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:react-frontend:effect-dependencies",
+    "question": "How does React compare Effect dependencies?",
+    "variations": [
+      "Explain why a new object can rerun an Effect.",
+      "How does Object.is affect React Effect execution?",
+      "Explain changing function dependencies in Effects."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "React Effect dependencies",
+      "effect dependencies"
+    ],
+    "technologies": [
+      "React"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:react-frontend:effect-dependencies",
+        "field": "content",
+        "start": 0,
+        "end": 242,
+        "contentHash": "41029a2461981630a248f3f7b5dce6079bce7722238e72cbc5ca76279dce88c4"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:react-frontend:strict-effect-probe",
+    "question": "How does Strict Mode probe Effect cleanup?",
+    "variations": [
+      "Explain the extra development Effect cycle.",
+      "How does remounting expose a missing Effect cleanup?",
+      "Explain why a ref cannot repair a leaked Effect connection."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "React Strict Mode Effect probe",
+      "strict effect probe"
+    ],
+    "technologies": [
+      "React"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:react-frontend:strict-effect-probe",
+        "field": "content",
+        "start": 0,
+        "end": 229,
+        "contentHash": "4ae150aab75d49d835a41707f8d5e36201d336725a8d72918f3b18c32722ca21"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:react-frontend:stable-list-key",
+    "question": "What is a React list key?",
+    "variations": [
+      "What identity does a stable key provide?",
+      "Define the purpose of keys among React siblings.",
+      "What makes a generated random React key unsuitable?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "React list key identity",
+      "stable list key"
+    ],
+    "technologies": [
+      "React"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:react-frontend:stable-list-key",
+        "field": "content",
+        "start": 0,
+        "end": 200,
+        "contentHash": "961b6470c57e75c282e1fe4c2bd6b8fb8f490a59402b3342aa6b1ea8d03fe946"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:react-frontend:list-index-key",
+    "question": "Why can an index key mix up React item state?",
+    "variations": [
+      "Troubleshoot wrong state after reordering a React list.",
+      "Why are data identifiers safer than changing list indexes?",
+      "Investigate a React list with inserted items and index keys."
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "troubleshooting"
+    ],
+    "topicAnchors": [
+      "React index key reordering",
+      "list index key"
+    ],
+    "technologies": [
+      "React"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:react-frontend:list-index-key",
+        "field": "content",
+        "start": 0,
+        "end": 203,
+        "contentHash": "23143c9809344c320bf8b94db615e14b5d97536d131de664e0c7615433a6ff5f"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:react-frontend:key-not-prop",
+    "question": "How does React treat key versus ordinary props?",
+    "variations": [
+      "Explain why a child cannot read its key prop.",
+      "How does a list child receive a data identifier?",
+      "Explain supplying a separate identifier alongside key."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept",
+      "comparison"
+    ],
+    "topicAnchors": [
+      "React key prop visibility",
+      "key not prop"
+    ],
+    "technologies": [
+      "React"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:react-frontend:key-not-prop",
+        "field": "content",
+        "start": 0,
+        "end": 168,
+        "contentHash": "67337f7ad0b1b7bef16b858e861c4cc3e57d6f83f55958eb638850ecdc7be911"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:python-fastapi:append-extend",
+    "question": "Compare Python append versus extend.",
+    "variations": [
+      "What is the difference between list append and extend?",
+      "Explain append versus extend for adding a list.",
+      "Compare nesting a list with extending its members."
+    ],
+    "intent": "comparison",
+    "supportedIntents": [
+      "comparison"
+    ],
+    "topicAnchors": [
+      "Python append versus extend",
+      "append extend"
+    ],
+    "technologies": [
+      "Python"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:python-fastapi:append-extend",
+        "field": "content",
+        "start": 0,
+        "end": 210,
+        "contentHash": "205cb520db5667fb06d4acc2159bac69002bf1790fd6b1f66876fb814291a869"
+      }
+    ],
+    "comparisonTargets": [
+      "Python append",
+      "extend"
+    ],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:python-fastapi:dict-set",
+    "question": "Compare a Python set versus dictionary.",
+    "variations": [
+      "What is the difference between a set and a dictionary?",
+      "Explain a Python set versus a key value mapping.",
+      "Compare empty braces with an empty set."
+    ],
+    "intent": "comparison",
+    "supportedIntents": [
+      "comparison"
+    ],
+    "topicAnchors": [
+      "Python set versus dictionary",
+      "dict set"
+    ],
+    "technologies": [
+      "Python"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:python-fastapi:dict-set",
+        "field": "content",
+        "start": 0,
+        "end": 198,
+        "contentHash": "6c08af3c37294a8faecc6f18c5513a29054ff520b79494dc79d8848e0d493cb4"
+      }
+    ],
+    "comparisonTargets": [
+      "Python set",
+      "dictionary"
+    ],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:python-fastapi:mutating-list-return",
+    "question": "Why does assigning list.sort produce None?",
+    "variations": [
+      "Troubleshoot a Python list replaced by None after sort.",
+      "Why is an in-place list sort not a new list result?",
+      "Investigate a variable assigned the result of list.sort."
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "troubleshooting"
+    ],
+    "topicAnchors": [
+      "Python list sort return",
+      "mutating list return"
+    ],
+    "technologies": [
+      "Python"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:python-fastapi:mutating-list-return",
+        "field": "content",
+        "start": 0,
+        "end": 207,
+        "contentHash": "28bcd95862d573d85b504575451e478a2f4d670693ff0edc3157d837f6f21fef"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:python-fastapi:async-route",
+    "question": "How do I choose async def for a FastAPI route?",
+    "variations": [
+      "How can I write a route using asynchronous I/O in FastAPI?",
+      "How should I avoid blocking work inside an async FastAPI route?",
+      "How to implement an asynchronous FastAPI path operation?"
+    ],
+    "intent": "implementation",
+    "supportedIntents": [
+      "implementation"
+    ],
+    "topicAnchors": [
+      "FastAPI asynchronous route",
+      "async route"
+    ],
+    "technologies": [
+      "FastAPI"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:python-fastapi:async-route",
+        "field": "content",
+        "start": 0,
+        "end": 240,
+        "contentHash": "3cefe23f3a9607d20cfe9e710954d7850b218728d07ff8298abfdda3aa5c5e6f"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:python-fastapi:def-threadpool",
+    "question": "How does FastAPI execute a def path operation?",
+    "variations": [
+      "Explain the thread pool for synchronous FastAPI dependencies.",
+      "How does a normal def endpoint avoid running directly on the event loop?",
+      "Explain which synchronous functions FastAPI dispatches externally."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "FastAPI def thread pool",
+      "def threadpool"
+    ],
+    "technologies": [
+      "FastAPI"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:python-fastapi:def-threadpool",
+        "field": "content",
+        "start": 0,
+        "end": 221,
+        "contentHash": "fcb3692c97e7b4cbf8699eb9ed5931608fb7f744c218cec33eed06a04bea7beb"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:python-fastapi:utility-direct-call",
+    "question": "How does FastAPI treat directly called helper functions?",
+    "variations": [
+      "Explain synchronous utility calls inside a FastAPI coroutine.",
+      "How does a helper differ from a framework-invoked dependency?",
+      "Explain why def alone does not schedule a helper externally."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "FastAPI helper function execution",
+      "utility direct call"
+    ],
+    "technologies": [
+      "FastAPI"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:python-fastapi:utility-direct-call",
+        "field": "content",
+        "start": 0,
+        "end": 214,
+        "contentHash": "960fca6e8fcfcec08cc8f33696a8825f93819f5b46ec3fa5c95d3e162a3d5ba7"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:postgresql-sql:read-committed",
+    "question": "How does PostgreSQL Read Committed choose a snapshot?",
+    "variations": [
+      "Explain statement snapshots under Read Committed.",
+      "How does committed data change between SELECT statements?",
+      "Explain the default PostgreSQL isolation level."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "PostgreSQL Read Committed",
+      "read committed"
+    ],
+    "technologies": [
+      "PostgreSQL"
+    ],
+    "versions": [
+      "postgresql 17"
+    ],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:postgresql-sql:read-committed",
+        "field": "content",
+        "start": 0,
+        "end": 229,
+        "contentHash": "02632b4c590a4a30d49286923521658e232bcefffdb3f39c3d91849ced7a810d"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:postgresql-sql:repeatable-read",
+    "question": "How does PostgreSQL Repeatable Read keep a snapshot?",
+    "variations": [
+      "Explain the snapshot lifetime of Repeatable Read.",
+      "How does Repeatable Read differ from statement snapshots?",
+      "Explain concurrent update failures under Repeatable Read."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "PostgreSQL Repeatable Read",
+      "repeatable read"
+    ],
+    "technologies": [
+      "PostgreSQL"
+    ],
+    "versions": [
+      "postgresql 17"
+    ],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:postgresql-sql:repeatable-read",
+        "field": "content",
+        "start": 0,
+        "end": 271,
+        "contentHash": "9841adab5acecb2d27d8d1838170d86b77135a12355cfcbb6e283db0d464fc09"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:postgresql-sql:serializable-retry",
+    "question": "Why does PostgreSQL return SQLSTATE 40001?",
+    "variations": [
+      "Troubleshoot a PostgreSQL serialization failure.",
+      "Investigate a Serializable transaction aborted with 40001.",
+      "Why must a serialization retry cover the transaction?"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "troubleshooting"
+    ],
+    "topicAnchors": [
+      "PostgreSQL SQLSTATE 40001",
+      "serializable retry"
+    ],
+    "technologies": [
+      "PostgreSQL"
+    ],
+    "versions": [
+      "postgresql 17"
+    ],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:postgresql-sql:serializable-retry",
+        "field": "content",
+        "start": 0,
+        "end": 243,
+        "contentHash": "d625eeedeb4f3a9ab65d49d1fa0f3196e6ca1c8753e816df8da6e102c3b6291c"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:postgresql-sql:btree-leading",
+    "question": "How do leading columns affect a multicolumn B-tree?",
+    "variations": [
+      "Explain the leftmost-column rule for a PostgreSQL index.",
+      "How does equality before a range affect index scanning?",
+      "Explain choosing the order of B-tree index columns."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "PostgreSQL leading index columns",
+      "btree leading"
+    ],
+    "technologies": [
+      "PostgreSQL"
+    ],
+    "versions": [
+      "postgresql 17"
+    ],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:postgresql-sql:btree-leading",
+        "field": "content",
+        "start": 0,
+        "end": 250,
+        "contentHash": "e6fd8a97c40f7dc9ab8589d6dc4f987f417fc150d5570e093cb83da8b75151c5"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:postgresql-sql:gin-columns",
+    "question": "How does multicolumn GIN differ from B-tree column ordering?",
+    "variations": [
+      "Explain conditions on columns of a multicolumn GIN index.",
+      "How does a PostgreSQL GIN index use different indexed columns?",
+      "Explain why B-tree leading-column advice is not universal."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "PostgreSQL multicolumn GIN",
+      "gin columns"
+    ],
+    "technologies": [
+      "PostgreSQL"
+    ],
+    "versions": [
+      "postgresql 17"
+    ],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:postgresql-sql:gin-columns",
+        "field": "content",
+        "start": 0,
+        "end": 234,
+        "contentHash": "c7ff7f73d2f935a32df100d69366a4348cc60928e61cc534ce88b5624d6c3447"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:postgresql-sql:include-distinction",
+    "question": "What is the distinction between index keys and INCLUDE columns?",
+    "variations": [
+      "Define a non-key included index column.",
+      "What separates multiple index keys from included payload?",
+      "What does INCLUDE not automatically provide?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "PostgreSQL INCLUDE columns",
+      "include distinction"
+    ],
+    "technologies": [
+      "PostgreSQL"
+    ],
+    "versions": [
+      "postgresql 17"
+    ],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:postgresql-sql:include-distinction",
+        "field": "content",
+        "start": 0,
+        "end": 256,
+        "contentHash": "1c9e684ca92e3febe3cad830e1fb0ebd2acbedee064d9362bc3e700d8aaaf820"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:mongodb-redis:document-atomicity",
+    "question": "What is MongoDB single-document atomicity?",
+    "variations": [
+      "What guarantee applies to updating several fields of one document?",
+      "Define atomicity for a MongoDB document update.",
+      "What does a single-document write guarantee exclude?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "MongoDB single document atomicity",
+      "document atomicity"
+    ],
+    "technologies": [
+      "MongoDB"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:mongodb-redis:document-atomicity",
+        "field": "content",
+        "start": 0,
+        "end": 200,
+        "contentHash": "c87b7dcff2e5dbeeb48ad81054ba61410a325ac933fe1741030f7888bd3e0029"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:mongodb-redis:conditional-update",
+    "question": "How does a MongoDB conditional update prevent stale writes?",
+    "variations": [
+      "Explain matching an expected value before updating MongoDB.",
+      "How does an update filter help with competing writers?",
+      "Explain why an identifier-only filter can allow replacement."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "MongoDB conditional update",
+      "conditional update"
+    ],
+    "technologies": [
+      "MongoDB"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:mongodb-redis:conditional-update",
+        "field": "content",
+        "start": 0,
+        "end": 226,
+        "contentHash": "8bc522379215db615f29f3abfbbeee051e9b9b1213a93ae85843628ec62bbab6"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:mongodb-redis:transaction-boundary",
+    "question": "How do transactions relate to MongoDB document design?",
+    "variations": [
+      "Explain the trade-off of a multi-document MongoDB transaction.",
+      "How does document modeling reduce transaction requirements?",
+      "Explain why a transaction cannot replace schema design."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "MongoDB transaction modeling",
+      "transaction boundary"
+    ],
+    "technologies": [
+      "MongoDB"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:mongodb-redis:transaction-boundary",
+        "field": "content",
+        "start": 0,
+        "end": 233,
+        "contentHash": "1341fb69ccf0eda0a31ed8bd2d59a4b2661665c5d09bf35e22e90ccb3c84578c"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:mongodb-redis:key-expiration",
+    "question": "How does Redis EXPIRE set a key timeout?",
+    "variations": [
+      "Explain assigning expiry in seconds to a Redis key.",
+      "How does EXPIRE behave for an absent key?",
+      "Explain checking whether an expiration was applied."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "Redis EXPIRE timeout",
+      "key expiration"
+    ],
+    "technologies": [
+      "Redis"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:mongodb-redis:key-expiration",
+        "field": "content",
+        "start": 0,
+        "end": 194,
+        "contentHash": "1f07f0d1756ff3d38d9388427e442969652ec1fd8750607e16e8f6a10d6080ae"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:mongodb-redis:expiry-update",
+    "question": "How does modifying a Redis value affect its timeout?",
+    "variations": [
+      "Explain why INCR preserves expiry but replacement may not.",
+      "How does SET normally affect a prior Redis expiration?",
+      "Explain timeout preservation for in-place Redis updates."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "Redis timeout preservation",
+      "expiry update"
+    ],
+    "technologies": [
+      "Redis"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:mongodb-redis:expiry-update",
+        "field": "content",
+        "start": 0,
+        "end": 211,
+        "contentHash": "64d5239833d057e03276cbbf33860019d9fcee98b7c1b08e4ee7061e3d521930"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:mongodb-redis:expire-conditions",
+    "question": "How to configure conditional Redis EXPIRE?",
+    "variations": [
+      "How can I configure expiry only when a condition matches?",
+      "Configure a Redis timeout using the EXPIRE condition options.",
+      "How to set up a conditional expiration policy in Redis?"
+    ],
+    "intent": "configuration",
+    "supportedIntents": [
+      "configuration"
+    ],
+    "topicAnchors": [
+      "Redis conditional EXPIRE",
+      "expire conditions"
+    ],
+    "technologies": [
+      "Redis"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:mongodb-redis:expire-conditions",
+        "field": "content",
+        "start": 0,
+        "end": 236,
+        "contentHash": "30cc388a4901097cb10b11b7e804f50ab63ed35df1f6b2af3e07957382fdac6a"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:http-rest:safe-idempotent",
+    "question": "Compare HTTP safety versus idempotency.",
+    "variations": [
+      "What is the difference between safe and idempotent HTTP methods?",
+      "Explain HTTP safety versus repeated-request effects.",
+      "Compare a safe HTTP method with an idempotent method."
+    ],
+    "intent": "comparison",
+    "supportedIntents": [
+      "comparison"
+    ],
+    "topicAnchors": [
+      "HTTP safety versus idempotency",
+      "safe idempotent"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:http-rest:safe-idempotent",
+        "field": "content",
+        "start": 0,
+        "end": 244,
+        "contentHash": "70fd4443fcf4d49ff4efd88cc1dde9fac5d0420884b94b4eadf1fa1f2ec3d106"
+      }
+    ],
+    "comparisonTargets": [
+      "HTTP safety",
+      "idempotency"
+    ],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:http-rest:put-post",
+    "question": "Compare HTTP PUT versus POST.",
+    "variations": [
+      "What is the difference between PUT and POST retry semantics?",
+      "Explain HTTP PUT versus POST idempotency.",
+      "Compare replacing a resource with POST processing."
+    ],
+    "intent": "comparison",
+    "supportedIntents": [
+      "comparison"
+    ],
+    "topicAnchors": [
+      "HTTP PUT versus POST",
+      "put post"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:http-rest:put-post",
+        "field": "content",
+        "start": 0,
+        "end": 238,
+        "contentHash": "1cc79a278d7c3e363011cadaaed317004ff8c858dc5509f8bf2fb365cce82812"
+      }
+    ],
+    "comparisonTargets": [
+      "HTTP PUT",
+      "POST"
+    ],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:http-rest:head-response",
+    "question": "What is an HTTP HEAD response?",
+    "variations": [
+      "What does HEAD return compared with GET?",
+      "Define the purpose of the HTTP HEAD method.",
+      "What does a missing HEAD response body mean?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "HTTP HEAD response",
+      "head response"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:http-rest:head-response",
+        "field": "content",
+        "start": 0,
+        "end": 216,
+        "contentHash": "3d9d5bb7469c28e97ccf3d89c20b008b18a373f970d32270828e61c766b96a25"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:http-rest:no-cache-no-store",
+    "question": "Compare HTTP no-cache versus no-store.",
+    "variations": [
+      "What is the difference between storing and validating cached HTTP responses?",
+      "Explain HTTP no-store versus no-cache behavior.",
+      "Compare forbidding storage with requiring cache revalidation."
+    ],
+    "intent": "comparison",
+    "supportedIntents": [
+      "comparison"
+    ],
+    "topicAnchors": [
+      "HTTP no-cache versus no-store",
+      "no cache no store"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:http-rest:no-cache-no-store",
+        "field": "content",
+        "start": 0,
+        "end": 239,
+        "contentHash": "52ad8eeaad2e98263c0caee4c665f718aabb2a7713785deb8b02e631e0e5d6f3"
+      }
+    ],
+    "comparisonTargets": [
+      "HTTP no-cache",
+      "no-store"
+    ],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:http-rest:private-cache",
+    "question": "How to configure HTTP private caching?",
+    "variations": [
+      "Configure cache control for a user-specific response.",
+      "How can I configure a response to avoid shared caching?",
+      "How to set up private rather than shared HTTP caching?"
+    ],
+    "intent": "configuration",
+    "supportedIntents": [
+      "configuration"
+    ],
+    "topicAnchors": [
+      "HTTP private cache control",
+      "private cache"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:http-rest:private-cache",
+        "field": "content",
+        "start": 0,
+        "end": 220,
+        "contentHash": "10df13588af4568f0251a31f3e3b92037c477c231e09ef3463c478245a6303b3"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:http-rest:etag-revalidation",
+    "question": "How does ETag revalidation work?",
+    "variations": [
+      "Explain If-None-Match and HTTP 304.",
+      "How does a cache validate a stored representation?",
+      "Explain reusing a representation after a 304 response."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "HTTP ETag revalidation",
+      "etag revalidation"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:http-rest:etag-revalidation",
+        "field": "content",
+        "start": 0,
+        "end": 204,
+        "contentHash": "f62983edf73aa9cfd151dc1f1f714e39b23de280ab4efb1477681a17b99f6045"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:authentication-security:password-hashing",
+    "question": "How does password hashing differ from reversible storage?",
+    "variations": [
+      "Explain verifying a password with a stored hash.",
+      "How does hashing support password verification?",
+      "Explain why recoverable password encryption is unsuitable."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "password hashing",
+      "password hashing"
+    ],
+    "technologies": [
+      "Security"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:authentication-security:password-hashing",
+        "field": "content",
+        "start": 0,
+        "end": 260,
+        "contentHash": "36e2717a1716daef2af2c14a2311554c0cf8f547a4edf8abbefdeeaab15a7ab1"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:authentication-security:password-salt",
+    "question": "What is a password salt?",
+    "variations": [
+      "Define a salt used in password hashing.",
+      "What prevents equal passwords from sharing an unsalted hash?",
+      "What is the purpose of a per-password random salt?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "password salt",
+      "password salt"
+    ],
+    "technologies": [
+      "Security"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:authentication-security:password-salt",
+        "field": "content",
+        "start": 0,
+        "end": 253,
+        "contentHash": "1c18c132d9d7292f773a06118beffed4b3184ed646bce1719ab1c09d55919620"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:authentication-security:salt-pepper",
+    "question": "Compare password salt versus pepper.",
+    "variations": [
+      "What is the difference between password salting and peppering?",
+      "Explain a stored salt versus a separate pepper secret.",
+      "Compare database-resident salts with separately protected peppers."
+    ],
+    "intent": "comparison",
+    "supportedIntents": [
+      "comparison"
+    ],
+    "topicAnchors": [
+      "password salt versus pepper",
+      "salt pepper"
+    ],
+    "technologies": [
+      "Security"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:authentication-security:salt-pepper",
+        "field": "content",
+        "start": 0,
+        "end": 243,
+        "contentHash": "82dc66363446c194b99278040b77a25fe285c1d173f391a4f936973c6047d202"
+      }
+    ],
+    "comparisonTargets": [
+      "password salt",
+      "pepper"
+    ],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:authentication-security:deny-default",
+    "question": "How to configure deny-by-default authorization?",
+    "variations": [
+      "Configure access when no permission rule matches.",
+      "How can I configure a safe default authorization decision?",
+      "How to set up explicit permission grants for new routes?"
+    ],
+    "intent": "configuration",
+    "supportedIntents": [
+      "configuration"
+    ],
+    "topicAnchors": [
+      "authorization deny by default",
+      "deny default"
+    ],
+    "technologies": [
+      "Security"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:authentication-security:deny-default",
+        "field": "content",
+        "start": 0,
+        "end": 200,
+        "contentHash": "3bd50e41b55519727ef122c22c30a7bf81f501d311f40d224955c940288b3392"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:authentication-security:every-request",
+    "question": "How does per-request authorization protect an API?",
+    "variations": [
+      "Explain why a UI permission check is insufficient.",
+      "How does server-side authorization apply to later requests?",
+      "Explain permission validation on alternate API paths."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "authorization every request",
+      "every request"
+    ],
+    "technologies": [
+      "Security"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:authentication-security:every-request",
+        "field": "content",
+        "start": 0,
+        "end": 256,
+        "contentHash": "3b5ff5635ce0d16ee4b62dcbec28d51f0d6ecce8e0ed039600d2153b0f26b8aa"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:authentication-security:object-ownership",
+    "question": "Why can a logged-in user still be denied a resource?",
+    "variations": [
+      "Troubleshoot authorization based only on a supplied object ID.",
+      "Investigate a resource endpoint that checks login but not ownership.",
+      "Why does hiding a link fail to enforce object permissions?"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "troubleshooting"
+    ],
+    "topicAnchors": [
+      "resource ownership authorization",
+      "object ownership"
+    ],
+    "technologies": [
+      "Security"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:authentication-security:object-ownership",
+        "field": "content",
+        "start": 0,
+        "end": 229,
+        "contentHash": "31a991f977a2522e7b4e970320066e11f917ba411adabb4fbea7d7571ffbb6c2"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:docker-containers:multi-stage-build",
+    "question": "What is a Docker multi-stage build?",
+    "variations": [
+      "Define separate build and runtime stages in Docker.",
+      "What keeps build tools out of a final container image?",
+      "What is the purpose of multiple FROM stages?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "Docker multi-stage build",
+      "multi stage build"
+    ],
+    "technologies": [
+      "Docker"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:docker-containers:multi-stage-build",
+        "field": "content",
+        "start": 0,
+        "end": 219,
+        "contentHash": "8da4bda37de81640afc5cb3848c95ae7a34f50b8ef88fa9fdec99f34a2444117"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:docker-containers:copy-from-stage",
+    "question": "How do I copy artifacts from a named Docker stage?",
+    "variations": [
+      "How can I implement an artifact copy between Docker build stages?",
+      "How to use COPY --from with a build-stage name?",
+      "How should I copy a built artifact into a runtime image?"
+    ],
+    "intent": "implementation",
+    "supportedIntents": [
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Docker COPY --from",
+      "copy from stage"
+    ],
+    "technologies": [
+      "Docker"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:docker-containers:copy-from-stage",
+        "field": "content",
+        "start": 0,
+        "end": 209,
+        "contentHash": "1327137f79f565d2d681eb7171b403a26c1e3c88d78719a01a301afd39bcafd1"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:docker-containers:build-target",
+    "question": "How to configure a Docker build target?",
+    "variations": [
+      "Configure a build that stops at an intermediate Docker stage.",
+      "How can I configure a named testing stage as the build result?",
+      "How to set up a Docker build targeting a debug stage?"
+    ],
+    "intent": "configuration",
+    "supportedIntents": [
+      "configuration"
+    ],
+    "topicAnchors": [
+      "Docker build target",
+      "build target"
+    ],
+    "technologies": [
+      "Docker"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:docker-containers:build-target",
+        "field": "content",
+        "start": 0,
+        "end": 215,
+        "contentHash": "1a8b4b9f6a6abe11ad4cfb3c042e8aa7c03397a61255410af0db2ba2b7043d43"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:docker-containers:volume-lifecycle",
+    "question": "How does a Docker volume outlive a container?",
+    "variations": [
+      "Explain persistence outside a container writable layer.",
+      "How does removing a container affect a named volume?",
+      "Explain the lifecycle of volume-backed container data."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "Docker volume lifecycle",
+      "volume lifecycle"
+    ],
+    "technologies": [
+      "Docker"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:docker-containers:volume-lifecycle",
+        "field": "content",
+        "start": 0,
+        "end": 232,
+        "contentHash": "0e63c2959b8d0131fdc91d37a1949c120c99fd48d8756cd3acc2772a5929bd4b"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:docker-containers:volume-bind",
+    "question": "Compare Docker volume versus bind mount.",
+    "variations": [
+      "What is the difference between a managed volume and a host-path mount?",
+      "Explain a Docker volume versus binding a host directory.",
+      "Compare host coupling of bind mounts and volumes."
+    ],
+    "intent": "comparison",
+    "supportedIntents": [
+      "comparison"
+    ],
+    "topicAnchors": [
+      "Docker volume versus bind mount",
+      "volume bind"
+    ],
+    "technologies": [
+      "Docker"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:docker-containers:volume-bind",
+        "field": "content",
+        "start": 0,
+        "end": 220,
+        "contentHash": "252c246d79d400e1eb16574697216312f8c8b3d96f32a7fec5ec5590b9114f16"
+      }
+    ],
+    "comparisonTargets": [
+      "Docker volume",
+      "bind mount"
+    ],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:docker-containers:mount-obscures",
+    "question": "Why do Docker image files disappear behind a mount?",
+    "variations": [
+      "Troubleshoot files hidden after mounting a container directory.",
+      "Investigate a Docker volume masking existing image contents.",
+      "Why can a mount hide files without deleting the image layer?"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "troubleshooting"
+    ],
+    "topicAnchors": [
+      "Docker mount obscured files",
+      "mount obscures"
+    ],
+    "technologies": [
+      "Docker"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:docker-containers:mount-obscures",
+        "field": "content",
+        "start": 0,
+        "end": 255,
+        "contentHash": "0d39fb3e8ae4bf4a782852a00f424a15904612894578070d57c5d72f8d921b6b"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:git-github:restore-index",
+    "question": "How does git restore --staged affect the index?",
+    "variations": [
+      "Explain unstaging while preserving the working tree.",
+      "How does restoring the index differ from restoring files?",
+      "Explain why --staged does not itself edit working files."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "Git restore staged",
+      "restore index"
+    ],
+    "technologies": [
+      "Git"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:git-github:restore-index",
+        "field": "content",
+        "start": 0,
+        "end": 218,
+        "contentHash": "d3fda626654557ce5a3b88921791715b8beb0db7bd6d2e86c17f69a2bb503d2a"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:git-github:restore-source",
+    "question": "How does git restore --source select content?",
+    "variations": [
+      "Explain restoring paths without moving a branch pointer.",
+      "How does a restore source differ from switching branches?",
+      "Explain copying committed file state into a restore destination."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "Git restore source",
+      "restore source"
+    ],
+    "technologies": [
+      "Git"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:git-github:restore-source",
+        "field": "content",
+        "start": 0,
+        "end": 229,
+        "contentHash": "b6fe0364bbe20c52109998edf50867f3dbd022fca53f63e4b53130c9467f46d8"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:git-github:restore-loss",
+    "question": "Why can git restore discard local edits?",
+    "variations": [
+      "Troubleshoot treating a working-tree restore as a new commit.",
+      "Why should paths and diffs be checked before restoring files?",
+      "Investigate lost uncommitted changes after restoring a path."
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "troubleshooting"
+    ],
+    "topicAnchors": [
+      "Git restore uncommitted edits",
+      "restore loss"
+    ],
+    "technologies": [
+      "Git"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:git-github:restore-loss",
+        "field": "content",
+        "start": 0,
+        "end": 217,
+        "contentHash": "9182c6d4ff3b23b5b91a8619ea56c018a297e8f83cdb76bf299ee2f50b94d4ef"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:git-github:revert-commit",
+    "question": "What is a Git revert commit?",
+    "variations": [
+      "Define reversing a committed change while preserving history.",
+      "What records an inverse change without removing the original commit?",
+      "What is the purpose of git revert for shared history?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "Git revert commit",
+      "revert commit"
+    ],
+    "technologies": [
+      "Git"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:git-github:revert-commit",
+        "field": "content",
+        "start": 0,
+        "end": 216,
+        "contentHash": "d1be9b3017abd592770f0c85c573cfc67d0c254e258b21ceeaed08715a26ec89"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:git-github:merge-mainline",
+    "question": "How does a mainline parent affect reverting a merge?",
+    "variations": [
+      "Explain why reverting a merge needs a parent choice.",
+      "How does Git decide the change represented by a merge revert?",
+      "Explain selecting the perspective for a merge's inverse."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "Git merge revert mainline",
+      "merge mainline"
+    ],
+    "technologies": [
+      "Git"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:git-github:merge-mainline",
+        "field": "content",
+        "start": 0,
+        "end": 223,
+        "contentHash": "d1ce7d2f688e4f0f74389a9434f0cfab9370ea7d102b12f252309e2861c5e22e"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:git-github:revert-remerge",
+    "question": "How does reverting a merge affect later merges?",
+    "variations": [
+      "Explain why a merge revert does not erase ancestry.",
+      "How does Git treat commits from a previously reverted merge?",
+      "Explain reintroducing changes after a merge was reverted."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "Git merge revert ancestry",
+      "revert remerge"
+    ],
+    "technologies": [
+      "Git"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:git-github:revert-remerge",
+        "field": "content",
+        "start": 0,
+        "end": 238,
+        "contentHash": "3815b8b0d0b0ce391a74c54663fc448972f613553ef9cb1828621996a7eeb842"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:linux-terminal:pipe-eof",
+    "question": "How does a Linux pipe signal end-of-file?",
+    "variations": [
+      "Explain why an open writer keeps a pipe reader waiting.",
+      "How does closing every write descriptor affect pipe reads?",
+      "Explain pipe EOF after a producer exits."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "Linux pipe EOF",
+      "pipe eof"
+    ],
+    "technologies": [
+      "Linux"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:linux-terminal:pipe-eof",
+        "field": "content",
+        "start": 0,
+        "end": 220,
+        "contentHash": "626866e0a69e1adf8412ebec3439c06d06d1e59d17de0a736c6d7dd4e217179c"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:linux-terminal:pipe-closed-reader",
+    "question": "Why does a pipe write raise SIGPIPE or EPIPE?",
+    "variations": [
+      "Troubleshoot writing to a Linux pipe without readers.",
+      "Investigate a broken pipe after the receiving process exits.",
+      "Why does ignoring SIGPIPE still leave a write failure?"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "troubleshooting"
+    ],
+    "topicAnchors": [
+      "Linux SIGPIPE EPIPE",
+      "pipe closed reader"
+    ],
+    "technologies": [
+      "Linux"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:linux-terminal:pipe-closed-reader",
+        "field": "content",
+        "start": 0,
+        "end": 231,
+        "contentHash": "9198f33f75e6eaf6b3d068e4994d59b722c97855a3b81f2b75c44130eee1d425"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:linux-terminal:pipe-capacity",
+    "question": "How does finite pipe capacity affect a writer?",
+    "variations": [
+      "Explain blocking writes to a full Linux pipe.",
+      "How does a nonblocking pipe report a full buffer?",
+      "Explain producer backpressure on a pipe."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "Linux pipe capacity",
+      "pipe capacity"
+    ],
+    "technologies": [
+      "Linux"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:linux-terminal:pipe-capacity",
+        "field": "content",
+        "start": 0,
+        "end": 204,
+        "contentHash": "b14118cb48a53453e5e24688e8a4fbf27092c987e29f3be6740cce65914e545c"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:linux-terminal:uncatchable-signals",
+    "question": "What is special about SIGKILL and SIGSTOP?",
+    "variations": [
+      "What signals cannot an application catch or block?",
+      "Define the handling restrictions on SIGKILL and SIGSTOP.",
+      "What prevents cleanup handlers from intercepting SIGKILL?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "Linux SIGKILL SIGSTOP",
+      "uncatchable signals"
+    ],
+    "technologies": [
+      "Linux"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:linux-terminal:uncatchable-signals",
+        "field": "content",
+        "start": 0,
+        "end": 206,
+        "contentHash": "836241fadc2468a8ded4cdc1d974d4e273e5ee553d897107fc18d228d1e58dfe"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:linux-terminal:signal-mask",
+    "question": "How does a Linux thread signal mask work?",
+    "variations": [
+      "Explain a signal mask versus a signal disposition.",
+      "How does blocking a signal differ from ignoring it?",
+      "Explain per-thread control over blocked signals."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "Linux signal mask",
+      "signal mask"
+    ],
+    "technologies": [
+      "Linux"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:linux-terminal:signal-mask",
+        "field": "content",
+        "start": 0,
+        "end": 224,
+        "contentHash": "f8816e021d2ad97bda7ee484112d85439006e96f220aab15e5d9ffc311fd32b8"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:linux-terminal:pending-signals",
+    "question": "How do blocked Linux signals become pending?",
+    "variations": [
+      "Explain pending standard signals versus queued real-time signals.",
+      "How does repeated delivery of a standard signal affect counting?",
+      "Explain why a standard signal is not a reliable counter."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "Linux pending signals",
+      "pending signals"
+    ],
+    "technologies": [
+      "Linux"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:linux-terminal:pending-signals",
+        "field": "content",
+        "start": 0,
+        "end": 221,
+        "contentHash": "00ed0df7d7d607cff111f2b46cef0d087d6cdebee9e4acee17d4da50143a0858"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:networking-dns:domain-hierarchy",
+    "question": "What is a hierarchical domain name?",
+    "variations": [
+      "Define labels in a DNS domain name.",
+      "What separates a domain name from a URL path?",
+      "What is the purpose of the rightmost domain labels?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "DNS domain hierarchy",
+      "domain hierarchy"
+    ],
+    "technologies": [
+      "DNS"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:networking-dns:domain-hierarchy",
+        "field": "content",
+        "start": 0,
+        "end": 205,
+        "contentHash": "cb6d474df673194413345f7aeb274e0621e493335fa605ccf69b1e7c53b08871"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:networking-dns:name-resolution",
+    "question": "How does DNS name resolution help locate a service?",
+    "variations": [
+      "Explain a domain name versus a network address.",
+      "How does resolving a name differ from checking an application?",
+      "Explain why successful DNS does not prove service health."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "DNS name resolution",
+      "name resolution"
+    ],
+    "technologies": [
+      "DNS"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:networking-dns:name-resolution",
+        "field": "content",
+        "start": 0,
+        "end": 239,
+        "contentHash": "54265668a8396e40be752230f2abd65cd7b28228092d4eaf275827a3223b6f02"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:networking-dns:dns-cache-delay",
+    "question": "Why do clients see different DNS answers after a change?",
+    "variations": [
+      "Troubleshoot a DNS change that some clients cannot see.",
+      "Investigate an old address retained by a DNS resolver.",
+      "Why is a DNS change not immediately visible everywhere?"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "troubleshooting"
+    ],
+    "topicAnchors": [
+      "DNS cached record delay",
+      "dns cache delay"
+    ],
+    "technologies": [
+      "DNS"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:networking-dns:dns-cache-delay",
+        "field": "content",
+        "start": 0,
+        "end": 256,
+        "contentHash": "59fedc305cf471bf8687a6e08377a596f86a0a28e0c4a76973fa003f574869a3"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:networking-dns:tls-goals",
+    "question": "What protections does TLS provide?",
+    "variations": [
+      "Define confidentiality and integrity for a TLS connection.",
+      "What does HTTPS add to HTTP transport?",
+      "What does TLS not prove about application decisions?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "TLS connection protection",
+      "tls goals"
+    ],
+    "technologies": [
+      "TLS"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:networking-dns:tls-goals",
+        "field": "content",
+        "start": 0,
+        "end": 262,
+        "contentHash": "9dd86085e1ca3bb283faae8f79690787510d1fb1c06bc3c1c8001c4ff1dcaef6"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:networking-dns:certificate-auth",
+    "question": "How does certificate validation authenticate a TLS server?",
+    "variations": [
+      "Explain checking a certificate against the intended hostname.",
+      "How does disabling verification weaken encrypted TLS?",
+      "Explain why encryption alone cannot identify a server."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "TLS certificate validation",
+      "certificate auth"
+    ],
+    "technologies": [
+      "TLS"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:networking-dns:certificate-auth",
+        "field": "content",
+        "start": 0,
+        "end": 242,
+        "contentHash": "fb4e3975b0826cc98cac51f2366ad950395efff044ad5c9d504f4610eafb5323"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:networking-dns:tls-authorization",
+    "question": "Compare TLS versus application authorization.",
+    "variations": [
+      "What is the difference between TLS protection and resource permissions?",
+      "Explain TLS authentication versus application access control.",
+      "Compare an encrypted connection with an authorized operation."
+    ],
+    "intent": "comparison",
+    "supportedIntents": [
+      "comparison"
+    ],
+    "topicAnchors": [
+      "TLS versus application authorization",
+      "tls authorization"
+    ],
+    "technologies": [
+      "TLS"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:networking-dns:tls-authorization",
+        "field": "content",
+        "start": 0,
+        "end": 244,
+        "contentHash": "2f879dd67bee673bdc1aee18cb6c07dd6d6cb1ce6e3e205cb0d28208f3bed16d"
+      }
+    ],
+    "comparisonTargets": [
+      "TLS",
+      "application authorization"
+    ],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:cloud-deployment:tcp-http-health",
+    "question": "Compare Render TCP versus HTTP health check.",
+    "variations": [
+      "What is the difference between a listening socket and HTTP readiness?",
+      "Explain a Render TCP probe versus application health logic.",
+      "Compare transport availability with application readiness checks."
+    ],
+    "intent": "comparison",
+    "supportedIntents": [
+      "comparison"
+    ],
+    "topicAnchors": [
+      "Render TCP versus HTTP health check",
+      "tcp http health"
+    ],
+    "technologies": [
+      "Render",
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:cloud-deployment:tcp-http-health",
+        "field": "content",
+        "start": 0,
+        "end": 241,
+        "contentHash": "e8ddf230390e48797395f40a6d6fcd70117a38a2c013b13ed5aada919a941bca"
+      }
+    ],
+    "comparisonTargets": [
+      "Render TCP",
+      "HTTP health check"
+    ],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:cloud-deployment:http-health-status",
+    "question": "How to configure a Render HTTP health response?",
+    "variations": [
+      "Configure the status returned by a healthy Render endpoint.",
+      "How can I configure success and failure codes for a Render health check?",
+      "How to set up an inexpensive HTTP readiness endpoint on Render?"
+    ],
+    "intent": "configuration",
+    "supportedIntents": [
+      "configuration"
+    ],
+    "topicAnchors": [
+      "Render HTTP health status",
+      "http health status"
+    ],
+    "technologies": [
+      "Render",
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:cloud-deployment:http-health-status",
+        "field": "content",
+        "start": 0,
+        "end": 206,
+        "contentHash": "cd4b029247019e6acad32128ef7e16b8b42bbbed9ec1b8f00690d2fb3e3da42b"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:cloud-deployment:service-probe-types",
+    "question": "What health probes do Render service types support?",
+    "variations": [
+      "What distinguishes web-service and private-service health checks?",
+      "Define the supported Render health-check types.",
+      "What service type supports a custom HTTP health path?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "Render service health probe types",
+      "service probe types"
+    ],
+    "technologies": [
+      "Render",
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:cloud-deployment:service-probe-types",
+        "field": "content",
+        "start": 0,
+        "end": 206,
+        "contentHash": "d25f48c1a32f41429b2a99da4b66c3f2682efd265801b409a0fb4fef598ca18d"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:cloud-deployment:preview-production",
+    "question": "Compare Vercel Preview versus Production.",
+    "variations": [
+      "What is the difference between a preview build and production verification?",
+      "Explain Vercel Production versus a branch Preview deployment.",
+      "Compare testing a preview with verifying a production backend."
+    ],
+    "intent": "comparison",
+    "supportedIntents": [
+      "comparison"
+    ],
+    "topicAnchors": [
+      "Vercel Preview versus Production",
+      "preview production"
+    ],
+    "technologies": [
+      "Vercel"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:cloud-deployment:preview-production",
+        "field": "content",
+        "start": 0,
+        "end": 226,
+        "contentHash": "1081552176fdfde7718a81dd4f72cde8551ae07aa204baee28942b59ce7f3568"
+      }
+    ],
+    "comparisonTargets": [
+      "Vercel Preview",
+      "Production"
+    ],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:cloud-deployment:preview-trigger",
+    "question": "How does a Vercel branch push create a Preview?",
+    "variations": [
+      "Explain automatic Preview deployments for pull requests.",
+      "How does a branch Preview differ from a Production promotion?",
+      "Explain checking which branch is configured for production."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "Vercel preview trigger",
+      "preview trigger"
+    ],
+    "technologies": [
+      "Vercel"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:cloud-deployment:preview-trigger",
+        "field": "content",
+        "start": 0,
+        "end": 252,
+        "contentHash": "0421cef05db37c7be0d233fc6d367312231cb282403d20fc3e2611f5e43f733b"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:cloud-deployment:environment-values",
+    "question": "How to configure Vercel variables for Preview and Production?",
+    "variations": [
+      "Configure environment-specific deployment values on Vercel.",
+      "How can I configure separate Preview and Production settings?",
+      "How to set up correctly scoped Vercel environment variables?"
+    ],
+    "intent": "configuration",
+    "supportedIntents": [
+      "configuration"
+    ],
+    "topicAnchors": [
+      "Vercel environment scope",
+      "environment values"
+    ],
+    "technologies": [
+      "Vercel"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:cloud-deployment:environment-values",
+        "field": "content",
+        "start": 0,
+        "end": 256,
+        "contentHash": "088c492e80e58e3a50bc96c18b099e54b6ac0109982f37595cd2c7d79707bd53"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:architecture-patterns:circuit-states",
+    "question": "What are circuit breaker states?",
+    "variations": [
+      "Define closed open and half-open circuit states.",
+      "What purpose does a half-open recovery probe serve?",
+      "What limits repeated calls to a failing dependency?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "circuit breaker states",
+      "circuit states"
+    ],
+    "technologies": [
+      "Architecture"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:architecture-patterns:circuit-states",
+        "field": "content",
+        "start": 0,
+        "end": 222,
+        "contentHash": "4b5e2340511a6fafa9fe98a96703e81c5948824d52b1934d83ab8a188a55f113"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:architecture-patterns:retry-breaker",
+    "question": "Compare retry versus circuit breaker.",
+    "variations": [
+      "What is the difference between retrying and opening a circuit?",
+      "Explain a retry policy versus a circuit-breaker decision.",
+      "Compare repeating a failed call with temporarily refusing it."
+    ],
+    "intent": "comparison",
+    "supportedIntents": [
+      "comparison"
+    ],
+    "topicAnchors": [
+      "retry versus circuit breaker",
+      "retry breaker"
+    ],
+    "technologies": [
+      "Architecture"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:architecture-patterns:retry-breaker",
+        "field": "content",
+        "start": 0,
+        "end": 245,
+        "contentHash": "1a2b8f3b45846bd9fdae8a13a9237febd254f6b5ad512e1534826e62b76b1ef6"
+      }
+    ],
+    "comparisonTargets": [
+      "retry",
+      "circuit breaker"
+    ],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:architecture-patterns:breaker-scope",
+    "question": "How to configure circuit breaker scope?",
+    "variations": [
+      "Configure failure thresholds for one dependency.",
+      "How can I configure recovery timing and fallback for a circuit?",
+      "How to set up a breaker without disabling unrelated services?"
+    ],
+    "intent": "configuration",
+    "supportedIntents": [
+      "configuration"
+    ],
+    "topicAnchors": [
+      "circuit breaker scope",
+      "breaker scope"
+    ],
+    "technologies": [
+      "Architecture"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:architecture-patterns:breaker-scope",
+        "field": "content",
+        "start": 0,
+        "end": 245,
+        "contentHash": "73a978db26db85b2dd45e1dd8f3c6a3baee24c0720513f468e33a5ce78b0a35b"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:architecture-patterns:cache-aside-flow",
+    "question": "How does cache-aside lookup work?",
+    "variations": [
+      "Explain the read-miss-populate flow of cache-aside.",
+      "How does an application load data after a cache miss?",
+      "Explain why an absent cache entry is not absent source data."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "cache-aside lookup",
+      "cache aside flow"
+    ],
+    "technologies": [
+      "Architecture"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:architecture-patterns:cache-aside-flow",
+        "field": "content",
+        "start": 0,
+        "end": 233,
+        "contentHash": "bd23a9ccfee7386dc1b064d84f74e054ad128e4a331a190f15e2d2901266a224"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:architecture-patterns:cache-invalidation",
+    "question": "How do I invalidate data after a cache-aside update?",
+    "variations": [
+      "How can I implement authoritative updates with cache invalidation?",
+      "How should I handle concurrent readers during cache-aside invalidation?",
+      "How to implement an update without treating cached data as authoritative?"
+    ],
+    "intent": "implementation",
+    "supportedIntents": [
+      "implementation"
+    ],
+    "topicAnchors": [
+      "cache-aside invalidation",
+      "cache invalidation"
+    ],
+    "technologies": [
+      "Architecture"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:architecture-patterns:cache-invalidation",
+        "field": "content",
+        "start": 0,
+        "end": 252,
+        "contentHash": "b51b860a41f2b4267c9c5ec20bb5fdab5a900f44dbeedbe0e60a464b50e0a9d7"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:architecture-patterns:local-cache-consistency",
+    "question": "Why can application instances disagree with local caches?",
+    "variations": [
+      "Troubleshoot stale values across separate in-process caches.",
+      "Investigate an assumption that local caches share updates.",
+      "Why does changing one instance not invalidate every local cache?"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "troubleshooting"
+    ],
+    "topicAnchors": [
+      "local cache consistency",
+      "local cache consistency"
+    ],
+    "technologies": [
+      "Architecture"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:architecture-patterns:local-cache-consistency",
+        "field": "content",
+        "start": 0,
+        "end": 248,
+        "contentHash": "55646a077d31db745827fe1d80e5978cc1b0a1682e25ecf6de6a0fa0007c17a4"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:testing-debugging:await-subtests",
+    "question": "How do I await Node asynchronous subtests?",
+    "variations": [
+      "How can I implement a parent test that waits for subtests?",
+      "How should I keep required promises within a Node test lifetime?",
+      "How to implement completion handling for asynchronous subtests?"
+    ],
+    "intent": "implementation",
+    "supportedIntents": [
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Node asynchronous subtests",
+      "await subtests"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [
+      "node 24.4.1",
+      "node.js 24.4.1"
+    ],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:testing-debugging:await-subtests",
+        "field": "content",
+        "start": 0,
+        "end": 237,
+        "contentHash": "98327135872102bdba750469d13b4fc6d8ad5e1990c7e0d8c272ecdb4bb61a0f"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:testing-debugging:test-cleanup",
+    "question": "How do I register cleanup in Node tests?",
+    "variations": [
+      "How can I implement resource release after a failed test?",
+      "How should I arrange teardown alongside resource acquisition?",
+      "How to implement reliable cleanup hooks for test resources?"
+    ],
+    "intent": "implementation",
+    "supportedIntents": [
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Node test cleanup hooks",
+      "test cleanup"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [
+      "node 24.4.1",
+      "node.js 24.4.1"
+    ],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:testing-debugging:test-cleanup",
+        "field": "content",
+        "start": 0,
+        "end": 239,
+        "contentHash": "cd607842b9c8dfdede3400efeec300396bffcc3c996cf22454b880cc8f416978"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:testing-debugging:mock-restoration",
+    "question": "How do test-context mocks get restored in Node?",
+    "variations": [
+      "Explain scoped mocks versus global mock lifecycle.",
+      "How does a mock differ from checking a live service?",
+      "Explain the lifecycle of a Node test-context mock."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "Node scoped mocks",
+      "mock restoration"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [
+      "node 24.4.1",
+      "node.js 24.4.1"
+    ],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:testing-debugging:mock-restoration",
+        "field": "content",
+        "start": 0,
+        "end": 246,
+        "contentHash": "aa0092c88516cd2e2ff59dbbbff0fce8749425109e7affb64f63c91c0c659841"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:testing-debugging:fixture-injection",
+    "question": "How does pytest inject fixtures into tests?",
+    "variations": [
+      "Explain requesting a fixture through a test parameter.",
+      "How does one pytest fixture depend on another?",
+      "Explain explicit fixture dependencies in pytest."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "pytest fixture injection",
+      "fixture injection"
+    ],
+    "technologies": [
+      "pytest"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:testing-debugging:fixture-injection",
+        "field": "content",
+        "start": 0,
+        "end": 216,
+        "contentHash": "33aa6f732e1ec8c171a6725d4f4928195fa01245c1040813be6e4b7ba9437ae2"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:testing-debugging:fixture-scope",
+    "question": "How to configure pytest fixture scope?",
+    "variations": [
+      "Configure a fixture lifetime for a test versus a session.",
+      "How can I configure fixture reuse without shared-state surprises?",
+      "How to set up pytest resource lifetime deliberately?"
+    ],
+    "intent": "configuration",
+    "supportedIntents": [
+      "configuration"
+    ],
+    "topicAnchors": [
+      "pytest fixture scope",
+      "fixture scope"
+    ],
+    "technologies": [
+      "pytest"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:testing-debugging:fixture-scope",
+        "field": "content",
+        "start": 0,
+        "end": 223,
+        "contentHash": "6867e36982b2ddedc0eb8f9314adfd2b470bf7f9ddceaf8175c20c81372cc224"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:testing-debugging:yield-teardown",
+    "question": "How do I implement teardown in a pytest yield fixture?",
+    "variations": [
+      "How should I handle setup failure before fixture yield?",
+      "How can I implement cleanup around yielded test resources?",
+      "How to implement a yield fixture with deliberate teardown?"
+    ],
+    "intent": "implementation",
+    "supportedIntents": [
+      "implementation"
+    ],
+    "topicAnchors": [
+      "pytest yield teardown",
+      "yield teardown"
+    ],
+    "technologies": [
+      "pytest"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:testing-debugging:yield-teardown",
+        "field": "content",
+        "start": 0,
+        "end": 246,
+        "contentHash": "55535763e93208e1812bbfb1483bd10ddfb0ca1a0bc058d31147f9dc824fb1e7"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:generative-ai:schema-json",
+    "question": "Compare valid JSON versus schema adherence.",
+    "variations": [
+      "What is the difference between parseable JSON and structured output?",
+      "Explain JSON syntax versus a constrained response schema.",
+      "Compare a schema-conforming response with factual correctness."
+    ],
+    "intent": "comparison",
+    "supportedIntents": [
+      "comparison"
+    ],
+    "topicAnchors": [
+      "JSON versus schema adherence",
+      "schema json"
+    ],
+    "technologies": [
+      "LLM"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:generative-ai:schema-json",
+        "field": "content",
+        "start": 0,
+        "end": 247,
+        "contentHash": "2668c374ae4318e357826cf4bbd5ac8946369da9d1a0ec9227dabfa9e130fef4"
+      }
+    ],
+    "comparisonTargets": [
+      "JSON",
+      "schema adherence"
+    ],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:generative-ai:schema-facts",
+    "question": "How does structured output relate to factual validation?",
+    "variations": [
+      "Explain why a response schema cannot prove truth.",
+      "How does application validation follow structured output parsing?",
+      "Explain mistakes inside a schema-conforming model response."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "structured output factual validation",
+      "schema facts"
+    ],
+    "technologies": [
+      "LLM"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:generative-ai:schema-facts",
+        "field": "content",
+        "start": 0,
+        "end": 216,
+        "contentHash": "83a57e7533e4ff66a93fe3c8e59d06f82ce3a23d524b5bc9231d89ec1876e285"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:generative-ai:schema-refusal",
+    "question": "How do I handle a structured-output refusal?",
+    "variations": [
+      "How can I implement refusal handling before parsing model data?",
+      "How should I handle an incomplete structured response?",
+      "How to implement a separate path for a model refusal?"
+    ],
+    "intent": "implementation",
+    "supportedIntents": [
+      "implementation"
+    ],
+    "topicAnchors": [
+      "structured output refusal",
+      "schema refusal"
+    ],
+    "technologies": [
+      "LLM"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:generative-ai:schema-refusal",
+        "field": "content",
+        "start": 0,
+        "end": 241,
+        "contentHash": "10d2301c22abf774f99f933aac845347887bfc56e5b94fb71569a6e25cae2022"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:generative-ai:input-token-count",
+    "question": "How does Gemini input token counting work?",
+    "variations": [
+      "Explain what a count-tokens request measures.",
+      "How does counting input differ from reserving output capacity?",
+      "Explain the external request involved in provider token counting."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "Gemini input token count",
+      "input token count"
+    ],
+    "technologies": [
+      "Gemini"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:generative-ai:input-token-count",
+        "field": "content",
+        "start": 0,
+        "end": 259,
+        "contentHash": "0cef51c4da6df461ca50d64db0aa360a4fcfa90ab16d08bfc23139df1d6b0845"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:generative-ai:multimodal-tokens",
+    "question": "How does Gemini count multimodal input?",
+    "variations": [
+      "Explain why text character counts cannot measure image requests.",
+      "How does token accounting include non-text content?",
+      "Explain accounting for audio or video alongside text."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "Gemini multimodal token accounting",
+      "multimodal tokens"
+    ],
+    "technologies": [
+      "Gemini"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:generative-ai:multimodal-tokens",
+        "field": "content",
+        "start": 0,
+        "end": 213,
+        "contentHash": "674829bb2af38cfa2ca3e33dddd00c4d378caac790c336c006b69a9b51fb2764"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:generative-ai:usage-versus-estimate",
+    "question": "Compare a token estimate versus reported usage.",
+    "variations": [
+      "What is the difference between an input estimate and response usage?",
+      "Explain predicted input size versus measured provider accounting.",
+      "Compare a reserved budget with usage returned after generation."
+    ],
+    "intent": "comparison",
+    "supportedIntents": [
+      "comparison"
+    ],
+    "topicAnchors": [
+      "token estimate versus usage",
+      "usage versus estimate"
+    ],
+    "technologies": [
+      "Gemini"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:generative-ai:usage-versus-estimate",
+        "field": "content",
+        "start": 0,
+        "end": 246,
+        "contentHash": "2572f21ef5abd57f6de3a1b7134ca54dd80192505bfa75d912601d5cf6171f78"
+      }
+    ],
+    "comparisonTargets": [
+      "token estimate",
+      "usage"
+    ],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:rag-vectors:cosine-distance",
+    "question": "How does pgvector cosine distance relate to similarity?",
+    "variations": [
+      "Explain ordering by the cosine distance operator.",
+      "How does one minus cosine distance produce similarity?",
+      "Explain why distance and similarity use different threshold directions."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "pgvector cosine distance",
+      "cosine distance"
+    ],
+    "technologies": [
+      "pgvector"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:rag-vectors:cosine-distance",
+        "field": "content",
+        "start": 0,
+        "end": 232,
+        "contentHash": "9307e1f319d14df35809c7c8daaa9ab8a748eb7deb582a4581d31a41c9cd9d2c"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:rag-vectors:approximate-recall",
+    "question": "Compare pgvector exact versus approximate search.",
+    "variations": [
+      "What is the difference between exact neighbors and approximate indexes?",
+      "Explain approximate retrieval speed versus recall.",
+      "Compare a fast vector index with complete neighbor retention."
+    ],
+    "intent": "comparison",
+    "supportedIntents": [
+      "comparison"
+    ],
+    "topicAnchors": [
+      "pgvector exact versus approximate search",
+      "approximate recall"
+    ],
+    "technologies": [
+      "pgvector"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:rag-vectors:approximate-recall",
+        "field": "content",
+        "start": 0,
+        "end": 260,
+        "contentHash": "6ff7da0c0bcf712ab2fb3e200407509a4438668d37453a78114c4a0039cc4ee3"
+      }
+    ],
+    "comparisonTargets": [
+      "pgvector exact",
+      "approximate search"
+    ],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:rag-vectors:ann-filtering",
+    "question": "How does filtering affect approximate pgvector retrieval?",
+    "variations": [
+      "Explain filtered result depth with approximate vector indexes.",
+      "How do iterative scans help filtered vector searches?",
+      "Explain why filtering candidates can reduce ANN results."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "pgvector filtered ANN",
+      "ann filtering"
+    ],
+    "technologies": [
+      "pgvector"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:rag-vectors:ann-filtering",
+        "field": "content",
+        "start": 0,
+        "end": 265,
+        "contentHash": "f73bee4a662ffc239bb22e26afbad3a4911efd10aa61bbef937a7dc2fc58b781"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:rag-vectors:bm25-saturation",
+    "question": "How does BM25 term-frequency saturation work?",
+    "variations": [
+      "Explain the role of BM25 k1.",
+      "How does repetition affect a BM25 term score?",
+      "Explain why repeated keywords do not add score linearly."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "BM25 term saturation",
+      "bm25 saturation"
+    ],
+    "technologies": [
+      "BM25"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:rag-vectors:bm25-saturation",
+        "field": "content",
+        "start": 0,
+        "end": 246,
+        "contentHash": "4e49d452bbc8de737a1a98f87243ceaf6a1123337d5e86c3e06f2e6d17a47779"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:rag-vectors:bm25-length",
+    "question": "How does BM25 document-length normalization work?",
+    "variations": [
+      "Explain the role of the BM25 b parameter.",
+      "How does b affect length-normalized term contributions?",
+      "Explain evaluating normalization for a particular corpus."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "BM25 length normalization",
+      "bm25 length"
+    ],
+    "technologies": [
+      "BM25"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:rag-vectors:bm25-length",
+        "field": "content",
+        "start": 0,
+        "end": 246,
+        "contentHash": "0e9de4e2462ab898a413e79d53c63030d32ca5c6ea5f4b119c68b945e4b43353"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:rag-vectors:bm25-defaults",
+    "question": "How to configure initial BM25 k1 and b values?",
+    "variations": [
+      "Configure BM25 using documented provisional defaults.",
+      "How can I configure BM25 without treating its score as confidence?",
+      "How to set up BM25 defaults before corpus evaluation?"
+    ],
+    "intent": "configuration",
+    "supportedIntents": [
+      "configuration"
+    ],
+    "topicAnchors": [
+      "BM25 default parameters",
+      "bm25 defaults"
+    ],
+    "technologies": [
+      "BM25"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:rag-vectors:bm25-defaults",
+        "field": "content",
+        "start": 0,
+        "end": 224,
+        "contentHash": "d7f1831cc0bdf15d94884b2884e838e28efdb1d0995e2e1c833447d687424caa"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:agents-mcp:tool-schema",
+    "question": "What is an MCP tool input schema?",
+    "variations": [
+      "Define a named tool interface in MCP.",
+      "What does MCP tool discovery describe?",
+      "What does a declared tool schema not authorize?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "MCP tool schema",
+      "tool schema"
+    ],
+    "technologies": [
+      "MCP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:agents-mcp:tool-schema",
+        "field": "content",
+        "start": 0,
+        "end": 221,
+        "contentHash": "433c45f3f137b8d617cc192983bc8a54db2968a9936b4551aed6a1f558c6a407"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:agents-mcp:tool-execution-error",
+    "question": "How does MCP report a tool execution error?",
+    "variations": [
+      "Explain isError versus a protocol-level failure.",
+      "How does a successful transport carry a failed tool result?",
+      "Explain checking MCP tool-result status before using evidence."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "MCP isError result",
+      "tool execution error"
+    ],
+    "technologies": [
+      "MCP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:agents-mcp:tool-execution-error",
+        "field": "content",
+        "start": 0,
+        "end": 254,
+        "contentHash": "569c7db6821b0dc227ee1d4599c09ddb6276428dcb1acf7c8e6020b5268d42b1"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:agents-mcp:tool-human-control",
+    "question": "How does user control apply to MCP tools?",
+    "variations": [
+      "Explain model-controlled tools without unrestricted permission.",
+      "How does an application bound an MCP tool invocation?",
+      "Explain visibility and authorization for exposed tools."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "MCP tool control",
+      "tool human control"
+    ],
+    "technologies": [
+      "MCP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:agents-mcp:tool-human-control",
+        "field": "content",
+        "start": 0,
+        "end": 289,
+        "contentHash": "6cc06b84578e4cb1a9fab6318eded10e65f3d2b8e2f198f40f9742d88afe5e89"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:agents-mcp:resource-uri",
+    "question": "What is an MCP resource URI?",
+    "variations": [
+      "Define an MCP resource used for contextual data.",
+      "What identifies a resource exposed by an MCP server?",
+      "What distinguishes a resource URI from a local file path?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "MCP resource URI",
+      "resource uri"
+    ],
+    "technologies": [
+      "MCP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:agents-mcp:resource-uri",
+        "field": "content",
+        "start": 0,
+        "end": 224,
+        "contentHash": "e9cb2e5580e02aaadfd19a239ea209cc4ffe3f67394682a0cc5499af7ce6ebe6"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:agents-mcp:resource-tool",
+    "question": "Compare MCP resources versus tools.",
+    "variations": [
+      "What is the difference between contextual resources and tool operations?",
+      "Explain application-driven resources versus model-controlled tools.",
+      "Compare MCP data inclusion with operation invocation."
+    ],
+    "intent": "comparison",
+    "supportedIntents": [
+      "comparison"
+    ],
+    "topicAnchors": [
+      "MCP resources versus tools",
+      "resource tool"
+    ],
+    "technologies": [
+      "MCP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:agents-mcp:resource-tool",
+        "field": "content",
+        "start": 0,
+        "end": 240,
+        "contentHash": "265a85eab5dc60dfc087bb20231d702ee10134ba205d78a7e2edd956ec6041b7"
+      }
+    ],
+    "comparisonTargets": [
+      "MCP resources",
+      "tools"
+    ],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:agents-mcp:resource-subscription",
+    "question": "How to configure MCP resource subscriptions?",
+    "variations": [
+      "Configure resource updates according to advertised MCP capabilities.",
+      "How can I configure subscriptions without assuming server support?",
+      "How to set up MCP resource notifications deliberately?"
+    ],
+    "intent": "configuration",
+    "supportedIntents": [
+      "configuration"
+    ],
+    "topicAnchors": [
+      "MCP resource subscriptions",
+      "resource subscription"
+    ],
+    "technologies": [
+      "MCP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:agents-mcp:resource-subscription",
+        "field": "content",
+        "start": 0,
+        "end": 274,
+        "contentHash": "4fe0d0a0fad18d45c43824c0134b36ccce8c2f6b3fd9bcc42d7586c8b2130e77"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:langchain-langgraph:agent-harness",
+    "question": "What is a LangChain agent harness?",
+    "variations": [
+      "Define the harness surrounding a model and tools.",
+      "What gives a LangChain agent its context and execution constraints?",
+      "What is included around the LangChain model loop?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "LangChain agent harness",
+      "agent harness"
+    ],
+    "technologies": [
+      "LangChain"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:langchain-langgraph:agent-harness",
+        "field": "content",
+        "start": 0,
+        "end": 240,
+        "contentHash": "973ae5241368631fcc3b359c63adf284d2f1ee1e678a1b72479316319db94647"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:langchain-langgraph:create-agent",
+    "question": "How do I construct a JavaScript LangChain agent?",
+    "variations": [
+      "How can I implement an agent using createAgent?",
+      "How should I select a model and tools for a LangChain agent?",
+      "How to implement an explicitly configured LangChain agent?"
+    ],
+    "intent": "implementation",
+    "supportedIntents": [
+      "implementation"
+    ],
+    "topicAnchors": [
+      "LangChain createAgent",
+      "create agent"
+    ],
+    "technologies": [
+      "LangChain",
+      "JavaScript"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:langchain-langgraph:create-agent",
+        "field": "content",
+        "start": 0,
+        "end": 248,
+        "contentHash": "b841e9d9d87c3dafd9b86bb57c827042f08e16f5222f55be04582cc884c114cb"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:langchain-langgraph:agent-middleware",
+    "question": "How does LangChain agent middleware work?",
+    "variations": [
+      "Explain customization around a LangChain agent loop.",
+      "How does middleware differ from a prompt-only execution constraint?",
+      "Explain composing agent controls for a defined concern."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "LangChain agent middleware",
+      "agent middleware"
+    ],
+    "technologies": [
+      "LangChain"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:langchain-langgraph:agent-middleware",
+        "field": "content",
+        "start": 0,
+        "end": 231,
+        "contentHash": "71467477a8cd5f1e57f63e4709973374af232f160f1825d9bd325f12dfcc0e9e"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:langchain-langgraph:checkpoint-store",
+    "question": "Compare LangGraph checkpointer versus store.",
+    "variations": [
+      "What is the difference between thread checkpoints and long-term stores?",
+      "Explain a LangGraph store versus persisted graph state.",
+      "Compare conversation continuity with cross-thread application memory."
+    ],
+    "intent": "comparison",
+    "supportedIntents": [
+      "comparison"
+    ],
+    "topicAnchors": [
+      "LangGraph checkpointer versus store",
+      "checkpoint store"
+    ],
+    "technologies": [
+      "LangGraph"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:langchain-langgraph:checkpoint-store",
+        "field": "content",
+        "start": 0,
+        "end": 267,
+        "contentHash": "9403b95a3dfa59aba62ef6d32a3c215d0a31ccb4d05cb4769faa592fe24eee58"
+      }
+    ],
+    "comparisonTargets": [
+      "LangGraph checkpointer",
+      "store"
+    ],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:langchain-langgraph:thread-identity",
+    "question": "How to configure LangGraph thread identity?",
+    "variations": [
+      "Configure a thread identifier for checkpointed graph state.",
+      "How can I configure thread persistence without assuming user authorization?",
+      "How to set up a checkpoint thread identifier in LangGraph?"
+    ],
+    "intent": "configuration",
+    "supportedIntents": [
+      "configuration"
+    ],
+    "topicAnchors": [
+      "LangGraph thread identity",
+      "thread identity"
+    ],
+    "technologies": [
+      "LangGraph"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:langchain-langgraph:thread-identity",
+        "field": "content",
+        "start": 0,
+        "end": 220,
+        "contentHash": "25f04df08a60e27c953ca0f6c5b7f5852d0102bde7193931e73f8fe3047f8f87"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:langchain-langgraph:memory-lifetime",
+    "question": "How does LangGraph separate persistence lifetimes?",
+    "variations": [
+      "Explain graph-state persistence versus durable application information.",
+      "How does memory lifetime guide the choice of LangGraph persistence?",
+      "Explain retaining information beyond one graph run."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "LangGraph memory lifetime",
+      "memory lifetime"
+    ],
+    "technologies": [
+      "LangGraph"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:langchain-langgraph:memory-lifetime",
+        "field": "content",
+        "start": 0,
+        "end": 250,
+        "contentHash": "fbc87ebc1d6417fb443827490ff9d49580e24654e250d6c7db8d746859aa92ad"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:performance-concurrency:worker-shared-memory",
+    "question": "Compare Node worker copy versus transfer.",
+    "variations": [
+      "What is the difference between cloning and transferring worker data?",
+      "Explain worker message copying versus shared memory.",
+      "Compare transferred buffers with SharedArrayBuffer access."
+    ],
+    "intent": "comparison",
+    "supportedIntents": [
+      "comparison"
+    ],
+    "topicAnchors": [
+      "Node worker copy versus transfer",
+      "worker shared memory"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [
+      "node 24.4.1",
+      "node.js 24.4.1"
+    ],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:performance-concurrency:worker-shared-memory",
+        "field": "content",
+        "start": 0,
+        "end": 251,
+        "contentHash": "172e06e3349391e64911bb07239d8f810511162a953c1eb7e0c7b9e230307de5"
+      }
+    ],
+    "comparisonTargets": [
+      "Node worker copy",
+      "transfer"
+    ],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:performance-concurrency:transfer-detachment",
+    "question": "Why do buffer views become unusable after worker transfer?",
+    "variations": [
+      "Troubleshoot detached ArrayBuffers after a Node worker message.",
+      "Investigate a transfer list invalidating other buffer views.",
+      "Why does transferring one buffer affect views sharing its allocation?"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "troubleshooting"
+    ],
+    "topicAnchors": [
+      "Node ArrayBuffer transfer detachment",
+      "transfer detachment"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [
+      "node 24.4.1",
+      "node.js 24.4.1"
+    ],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:performance-concurrency:transfer-detachment",
+        "field": "content",
+        "start": 0,
+        "end": 232,
+        "contentHash": "9c4ea71f532a00f3f3fab0e25aff94aaedca9c005c7f9da58fb73086f46262db"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:performance-concurrency:worker-pool-overhead",
+    "question": "How do I reuse Node workers for repeated jobs?",
+    "variations": [
+      "How can I implement a worker pool without per-job startup?",
+      "How should I account for worker creation overhead?",
+      "How to implement repeated CPU jobs using reusable workers?"
+    ],
+    "intent": "implementation",
+    "supportedIntents": [
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Node worker pool reuse",
+      "worker pool overhead"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [
+      "node 24.4.1",
+      "node.js 24.4.1"
+    ],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:performance-concurrency:worker-pool-overhead",
+        "field": "content",
+        "start": 0,
+        "end": 254,
+        "contentHash": "89c74e2d7c71d5f5079dbbb1cf95c5b7484856df4b76257f226216ceb1485a43"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:performance-concurrency:regex-blocking",
+    "question": "Why can a regular expression block Node's event loop?",
+    "variations": [
+      "Troubleshoot slow regex processing of untrusted inputs.",
+      "Investigate pathological backtracking in a Node request handler.",
+      "Why do ordinary regex examples fail to reveal worst-case work?"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "troubleshooting"
+    ],
+    "topicAnchors": [
+      "Node regular expression blocking",
+      "regex blocking"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [
+      "node 24.4.1",
+      "node.js 24.4.1"
+    ],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:performance-concurrency:regex-blocking",
+        "field": "content",
+        "start": 0,
+        "end": 251,
+        "contentHash": "21a0a399a294449e70253652b751a4ac391c62d0d8f1fd81eaea757bda1394de"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:performance-concurrency:task-partition",
+    "question": "How do I partition long-running Node work?",
+    "variations": [
+      "How can I implement bounded work units that yield?",
+      "How should I reduce scheduling starvation from a long task?",
+      "How to implement task partitioning without claiming less total work?"
+    ],
+    "intent": "implementation",
+    "supportedIntents": [
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Node task partitioning",
+      "task partition"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [
+      "node 24.4.1",
+      "node.js 24.4.1"
+    ],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:performance-concurrency:task-partition",
+        "field": "content",
+        "start": 0,
+        "end": 241,
+        "contentHash": "e0fdb520357a24f737fe4db6c5e24afa68b495655328f5eb214bd9de6ab710a3"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:performance-concurrency:worker-pool-fairness",
+    "question": "How do long jobs affect Node worker-pool fairness?",
+    "variations": [
+      "Explain finite capacity in Node's worker pool.",
+      "How does task-time variability delay other queued operations?",
+      "Explain why asynchronous work can still queue behind long jobs."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "Node worker pool fairness",
+      "worker pool fairness"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [
+      "node 24.4.1",
+      "node.js 24.4.1"
+    ],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:performance-concurrency:worker-pool-fairness",
+        "field": "content",
+        "start": 0,
+        "end": 247,
+        "contentHash": "cb47319a4550b394d25c88d2451ade0e384fe9e856496e5e2d815f68d2743bab"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:brag-project:snapshot-brand",
+    "question": "How does BRAG recognize an authoritative snapshot?",
+    "variations": [
+      "Explain private snapshot branding in BRAG.",
+      "How does a claimed corpus identity differ from loader-owned authority?",
+      "Explain rejecting a forged snapshot-shaped object."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "BRAG snapshot branding",
+      "snapshot brand"
+    ],
+    "technologies": [
+      "BRAG"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:brag-project:snapshot-brand",
+        "field": "content",
+        "start": 0,
+        "end": 244,
+        "contentHash": "7d02356b5a85a7776a199c8f3e6cf21f39fba84f768f2ca65bad7a9121b8d9fe"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:brag-project:candidate-hashes",
+    "question": "How does BRAG validate a persisted candidate?",
+    "variations": [
+      "Explain text and metadata integrity checks against a snapshot.",
+      "How does source and category checking supplement corpus identity?",
+      "Explain why a candidate's fingerprint label is insufficient."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "BRAG candidate integrity",
+      "candidate hashes"
+    ],
+    "technologies": [
+      "BRAG"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:brag-project:candidate-hashes",
+        "field": "content",
+        "start": 0,
+        "end": 242,
+        "contentHash": "7c44defd0a7a116b41e229917c59e2f2d76222cc1811f8079dab45e91c9788be"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:brag-project:owned-fast-path",
+    "question": "How does BRAG avoid rehashing owned candidates safely?",
+    "variations": [
+      "Explain the immutable candidate validation shortcut.",
+      "How does owned metadata differ from copied candidate JSON?",
+      "Explain why reconstructed rows still need full validation."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "BRAG immutable candidate fast path",
+      "owned fast path"
+    ],
+    "technologies": [
+      "BRAG"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:brag-project:owned-fast-path",
+        "field": "content",
+        "start": 0,
+        "end": 244,
+        "contentHash": "7923132c2f0276d41b475d203ca6e9d2b8480bb7098cbb33536f3adb38d580ca"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:brag-project:owned-turn-transaction",
+    "question": "How does BRAG persist an owned V2 turn?",
+    "variations": [
+      "Explain transactional ownership checking during BRAG persistence.",
+      "How does a failed V2 write preserve investigation history?",
+      "Explain committing messages evidence and usage together."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "BRAG owned turn transaction",
+      "owned turn transaction"
+    ],
+    "technologies": [
+      "BRAG"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:brag-project:owned-turn-transaction",
+        "field": "content",
+        "start": 0,
+        "end": 231,
+        "contentHash": "763d1d3df2d84ec0b91909c51f0f481b6127466d7e41efc3bb19b672ba3f48a2"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:brag-project:history-citation-link",
+    "question": "How does BRAG associate citations with saved turns?",
+    "variations": [
+      "Explain message and request identity in evidence hydration.",
+      "How does BRAG keep historical message shapes compatible?",
+      "Explain reconstructing citations for the correct assistant message."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "BRAG citation history association",
+      "history citation link"
+    ],
+    "technologies": [
+      "BRAG"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:brag-project:history-citation-link",
+        "field": "content",
+        "start": 0,
+        "end": 249,
+        "contentHash": "d160ae381c6409aaeff4c3c6504cd1e17f16b79c42f8bf27733129b74182fd29"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:brag-project:redacted-span",
+    "question": "How does BRAG describe redacted source spans?",
+    "variations": [
+      "Explain original source hashes versus redacted stored content.",
+      "How does a redaction marker affect source reconstruction claims?",
+      "Explain why attribution is separate from redaction."
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept"
+    ],
+    "topicAnchors": [
+      "BRAG redacted source spans",
+      "redacted span"
+    ],
+    "technologies": [
+      "BRAG"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:brag-project:redacted-span",
+        "field": "content",
+        "start": 0,
+        "end": 260,
+        "contentHash": "3629208f8def0d9b1d64c8c37a6bd8b494aff6bb282def003e6053ff31a0b6c6"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:legacy:ai-001",
+    "question": "What is artificial intelligence?",
+    "variations": [
+      "What does AI mean?",
+      "What is meant by machine intelligence?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "artificial intelligence",
+      "artificial intelligence"
+    ],
+    "technologies": [
+      "LLM"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ai-001",
+        "field": "content",
+        "start": 0,
+        "end": 144,
+        "contentHash": "0bd2afc438636e7e4626769abd65e6ff63c65d57396f81fe64c7262d4cc35413"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+  },
+  {
+    "id": "qa:legacy:ml-001",
+    "question": "What is machine learning?",
+    "variations": [
+      "What does learning from data mean?",
+      "What is the AI subset called machine learning?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "machine learning",
+      "machine learning"
+    ],
+    "technologies": [
+      "LLM"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ml-001",
+        "field": "content",
+        "start": 0,
+        "end": 153,
+        "contentHash": "2c6a8685e8c012f15f7652ed3a0e1c7dce9e73dc58de8931777faf14e414d91c"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+  },
+  {
+    "id": "qa:legacy:llm-001",
+    "question": "What is a large language model?",
+    "variations": [
+      "What does LLM mean?",
+      "What is a text-trained language model?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "large language models",
+      "large language models"
+    ],
+    "technologies": [
+      "LLM"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "llm-001",
+        "field": "content",
+        "start": 0,
+        "end": 156,
+        "contentHash": "04d5de5782a27e419f369fb1503166007717101c15df4e55fe9a8b3eaa4646cc"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+  },
+  {
+    "id": "qa:legacy:rag-002",
+    "question": "What is RAG?",
+    "variations": [
+      "What does retrieval-augmented generation mean?",
+      "What enhances a model answer with retrieved context?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "RAG",
+      "RAG"
+    ],
+    "technologies": [
+      "RAG"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "rag-002",
+        "field": "content",
+        "start": 0,
+        "end": 157,
+        "contentHash": "3aa797b4ec1fe35ff17103c27f5cb780565c991580a87066a5cfda4dd0568e56"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+  },
+  {
+    "id": "qa:legacy:retrieval-001",
+    "question": "What is knowledge retrieval?",
+    "variations": [
+      "What does retrieval mean in information search?",
+      "What finds relevant passages for a query?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "retrieval",
+      "retrieval"
+    ],
+    "technologies": [
+      "RAG"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "retrieval-001",
+        "field": "content",
+        "start": 0,
+        "end": 157,
+        "contentHash": "92d94660ca3a10c8ce75fabc066692fec6d64ac9f5e905c90ac897dc2710c5e9"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+  },
+  {
+    "id": "qa:legacy:augmentation-001",
+    "question": "What is augmentation in RAG?",
+    "variations": [
+      "What adds retrieved facts to a model prompt?",
+      "What does the augmentation stage do?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "augmentation",
+      "augmentation"
+    ],
+    "technologies": [
+      "RAG"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "augmentation-001",
+        "field": "content",
+        "start": 0,
+        "end": 134,
+        "contentHash": "40a9412edfd99c78fbb0de71419241eeac2de2d5bc1955e6b1e76a926110dca8"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+  },
+  {
+    "id": "qa:legacy:generation-001",
+    "question": "What is generation in RAG?",
+    "variations": [
+      "What does the final RAG stage do?",
+      "What processes an augmented prompt into an answer?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "generation",
+      "generation"
+    ],
+    "technologies": [
+      "RAG"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "generation-001",
+        "field": "content",
+        "start": 0,
+        "end": 144,
+        "contentHash": "e8e5fffac58f4568421f92db5209c89b732e3d4c6178b09a6a3617303406712c"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+  },
+  {
+    "id": "qa:legacy:hallucination-001",
+    "question": "What is an LLM hallucination?",
+    "variations": [
+      "What is meant by unsupported model output?",
+      "What does model hallucination describe?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "hallucination",
+      "hallucination"
+    ],
+    "technologies": [
+      "LLM"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "hallucination-001",
+        "field": "content",
+        "start": 0,
+        "end": 144,
+        "contentHash": "23c2cf17c954acee45052b28f43bba1afeed734bd4530eebed5db35d84ed5b52"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+  },
+  {
+    "id": "qa:legacy:prompt-eng-001",
+    "question": "What is prompt engineering?",
+    "variations": [
+      "What does designing a model input mean?",
+      "What is the practice of refining model prompts?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "prompt engineering",
+      "prompt engineering"
+    ],
+    "technologies": [
+      "LLM"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "prompt-eng-001",
+        "field": "content",
+        "start": 0,
+        "end": 151,
+        "contentHash": "9634d724c880d4fc5ea24ca86395d3c898d2cad129c76b83c5930eacdcfea0ac"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+  },
+  {
+    "id": "qa:legacy:tokens-001",
+    "question": "What are model tokens?",
+    "variations": [
+      "What units does a language model process?",
+      "What are tokenizer-dependent text building blocks?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "tokens",
+      "tokens"
+    ],
+    "technologies": [
+      "LLM"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "tokens-001",
+        "field": "content",
+        "start": 0,
+        "end": 140,
+        "contentHash": "895e168ee00b0223e9773d34765fbc127306b9dd4e6f1de874e7f7ea8ddf91e1"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+  },
+  {
+    "id": "qa:legacy:embeddings-001",
+    "question": "What are embeddings?",
+    "variations": [
+      "What represents text as numerical vectors?",
+      "What enables mathematical comparison of text vectors?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "embeddings",
+      "embeddings"
+    ],
+    "technologies": [
+      "RAG"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "embeddings-001",
+        "field": "content",
+        "start": 0,
+        "end": 131,
+        "contentHash": "8f06f705fc4ba797b01b8680a446e3a44d48baeba63b3e525861f0922f8432cc"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+  },
+  {
+    "id": "qa:legacy:semantic-001",
+    "question": "What is semantic search?",
+    "variations": [
+      "What retrieves by conceptual meaning?",
+      "What searches beyond exact keyword matching?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "semantic search",
+      "semantic search"
+    ],
+    "technologies": [
+      "RAG"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "semantic-001",
+        "field": "content",
+        "start": 0,
+        "end": 145,
+        "contentHash": "c6d16d6bf5c321fb43e4b43545067ecd92a1079bc7683893432095357e107237"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+  },
+  {
+    "id": "qa:legacy:vector-db-001",
+    "question": "What is a vector database?",
+    "variations": [
+      "What stores and searches high-dimensional vectors?",
+      "What storage engine supports embedding similarity queries?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "vector database",
+      "vector database"
+    ],
+    "technologies": [
+      "RAG"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "vector-db-001",
+        "field": "content",
+        "start": 0,
+        "end": 152,
+        "contentHash": "f4de8aa1f925f5f7f53efda5f0962c84f5997d074bc7aec1369d1ab0dc349232"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+  },
+  {
+    "id": "qa:legacy:chunking-001",
+    "question": "What is document chunking?",
+    "variations": [
+      "What splits source documents before indexing?",
+      "What does chunking mean in retrieval preparation?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "chunking",
+      "chunking"
+    ],
+    "technologies": [
+      "RAG"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "chunking-001",
+        "field": "content",
+        "start": 0,
+        "end": 137,
+        "contentHash": "30aa8a46d798bb311a1ec7629b5f2010015b84868451c0c2c48c80689f4e9917"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+  },
+  {
+    "id": "qa:legacy:general:node-001",
+    "question": "What is Node.js?",
+    "variations": [
+      "What runs JavaScript outside a browser?",
+      "What is the cross-platform V8-based runtime?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "Node.js",
+      "Node.js"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "general:node-001",
+        "field": "content",
+        "start": 0,
+        "end": 144,
+        "contentHash": "26e07af71cd5b4423da38a092e11627d257b39a8349417dba6bb187f372ce6de"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+  },
+  {
+    "id": "qa:legacy:express-001",
+    "question": "What is Express.js?",
+    "variations": [
+      "What is the Express web framework?",
+      "What Node framework supports web applications and REST APIs?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "Express.js",
+      "Express.js"
+    ],
+    "technologies": [
+      "Express"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "express-001",
+        "field": "content",
+        "start": 0,
+        "end": 176,
+        "contentHash": "28749f9c5e42daf359fcb97f2c0e694c4bb8f7c192a396b5a01fea99406fa0f1"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+  },
+  {
+    "id": "qa:legacy:rest-api-001",
+    "question": "What is a REST API?",
+    "variations": [
+      "What does a REST-conforming interface mean?",
+      "What is an API organized around REST constraints?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "REST API",
+      "REST API"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "rest-api-001",
+        "field": "content",
+        "start": 0,
+        "end": 164,
+        "contentHash": "1701f624890a26cb973e0983af0cdb9467c70204e1f962e824d0ec711fda027e"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+  },
+  {
+    "id": "qa:legacy:middleware-001",
+    "question": "What is Express middleware?",
+    "variations": [
+      "What executes between an Express request and response?",
+      "What supports request parsing logging and authentication?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "middleware",
+      "middleware"
+    ],
+    "technologies": [
+      "Express"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "middleware-001",
+        "field": "content",
+        "start": 0,
+        "end": 160,
+        "contentHash": "99ec61a04e09aa2dee7cb8e00a5b7a504b8e707ce58d2374ad7cfccb2d307bbf"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+  },
+  {
+    "id": "qa:legacy:env-vars-001",
+    "question": "What are environment variables?",
+    "variations": [
+      "What configures deployment values outside source code?",
+      "What are external key-value application settings?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "environment variables",
+      "environment variables"
+    ],
+    "technologies": [
+      "Configuration"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "env-vars-001",
+        "field": "content",
+        "start": 0,
+        "end": 144,
+        "contentHash": "a6ebcdd8f38340ba727a5eaa2669aa4e3c6313326d779ac9e2b25a3650b75b23"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+  },
+  {
+    "id": "qa:legacy:api-keys-001",
+    "question": "What is an API key?",
+    "variations": [
+      "What authenticates an application to an upstream API?",
+      "What identifier is used for API client authentication?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "API keys",
+      "API keys"
+    ],
+    "technologies": [
+      "Security"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "api-keys-001",
+        "field": "content",
+        "start": 0,
+        "end": 128,
+        "contentHash": "338955a9f201557e7cd12e2deaaa52c0e3341b89d544ca4df31f05ed5d11afd2"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+  },
+  {
+    "id": "qa:legacy:http-req-001",
+    "question": "What is an HTTP request?",
+    "variations": [
+      "What does a client send to an HTTP server?",
+      "What contains a method target headers and optional payload?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "HTTP request",
+      "HTTP request"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "http-req-001",
+        "field": "content",
+        "start": 0,
+        "end": 151,
+        "contentHash": "f25aac2cc01d8263dce836cb03aa0d2e6db09135bfa4d5b12b2f10128f80a5e3"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+  },
+  {
+    "id": "qa:legacy:http-res-001",
+    "question": "What is an HTTP response?",
+    "variations": [
+      "What does an HTTP server send back to a client?",
+      "What contains an HTTP status headers and a response body?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "HTTP response",
+      "HTTP response"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "http-res-001",
+        "field": "content",
+        "start": 0,
+        "end": 145,
+        "contentHash": "1465ffa991fdca0e0b645ffbbca6ce6f5d07df8d13e7527b1885dccc307abc3c"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+  },
+  {
+    "id": "qa:legacy:json-001",
+    "question": "What is JSON?",
+    "variations": [
+      "What is JavaScript Object Notation?",
+      "What is the text-based language-independent data exchange format?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "JSON",
+      "JSON"
+    ],
+    "technologies": [
+      "JSON"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "json-001",
+        "field": "content",
+        "start": 0,
+        "end": 151,
+        "contentHash": "265994b4f6b8b5f20bf83802f40c36b3f74ebf19175648074065444a5078049c"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+  },
+  {
+    "id": "qa:legacy:react-001",
+    "question": "What is React?",
+    "variations": [
+      "What library builds component-based user interfaces?",
+      "What is the UI library originally developed by Meta?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition"
+    ],
+    "topicAnchors": [
+      "React",
+      "React"
+    ],
+    "technologies": [
+      "React"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "react-001",
+        "field": "content",
+        "start": 0,
+        "end": 157,
+        "contentHash": "749b8355e3c16e6ead2631cd69cd74e29f4201bf77b3e1243cd1bc48270cb83a"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+  }
+]

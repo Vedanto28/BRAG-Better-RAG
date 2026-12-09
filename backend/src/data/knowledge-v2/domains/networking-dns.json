@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ki:networking-dns:domain-hierarchy",
+    "title": "DNS domain hierarchy",
+    "topic": "DNS domain hierarchy",
+    "category": "Networking",
+    "domain": "networking-dns",
+    "knowledgeType": "definition",
+    "content": "A domain name is a hierarchical name made from labels, with broader labels toward the right. It is not the path of a web resource. The URL path is interpreted separately after the host has been identified.",
+    "keywords": [
+      "DNS domain hierarchy",
+      "DNS",
+      "domain hierarchy"
+    ],
+    "applicability": {
+      "technology": "DNS",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "mdn-domain",
+        "title": "Domain hierarchy, name resolution and refreshing",
+        "publisher": "MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_domain_name",
+        "section": "Domain hierarchy, name resolution and refreshing",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:networking-dns:name-resolution",
+    "title": "DNS name resolution",
+    "topic": "DNS name resolution",
+    "category": "Networking",
+    "domain": "networking-dns",
+    "knowledgeType": "concept",
+    "content": "DNS resolution maps a requested domain name through the naming system to records used for locating services. A human-readable name and an IP address are different identifiers; the DNS name is not a guarantee that an application is healthy.",
+    "keywords": [
+      "DNS name resolution",
+      "DNS",
+      "name resolution"
+    ],
+    "applicability": {
+      "technology": "DNS",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "mdn-domain",
+        "title": "Domain hierarchy, name resolution and refreshing",
+        "publisher": "MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_domain_name",
+        "section": "Domain hierarchy, name resolution and refreshing",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:networking-dns:dns-cache-delay",
+    "title": "DNS cached record delay",
+    "topic": "DNS cached record delay",
+    "category": "Networking",
+    "domain": "networking-dns",
+    "knowledgeType": "troubleshooting",
+    "content": "DNS changes can remain temporarily hidden by cached records. Different resolvers can retain an earlier answer until their cache expires. Check authoritative records and the resolver actually used before assuming every client sees a new address immediately.",
+    "keywords": [
+      "DNS cached record delay",
+      "DNS",
+      "dns cache delay"
+    ],
+    "applicability": {
+      "technology": "DNS",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "mdn-domain",
+        "title": "Domain hierarchy, name resolution and refreshing",
+        "publisher": "MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_domain_name",
+        "section": "Domain hierarchy, name resolution and refreshing",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:networking-dns:tls-goals",
+    "title": "TLS connection protection",
+    "topic": "TLS connection protection",
+    "category": "Networking",
+    "domain": "networking-dns",
+    "knowledgeType": "definition",
+    "content": "TLS protects communications using encryption, integrity protection and peer authentication. HTTPS uses TLS for HTTP transport. These protections apply to the connection; they do not by themselves establish that application data or business decisions are correct.",
+    "keywords": [
+      "TLS connection protection",
+      "TLS",
+      "tls goals"
+    ],
+    "applicability": {
+      "technology": "TLS",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "mdn-tls",
+        "title": "TLS confidentiality, integrity and authentication",
+        "publisher": "MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Transport_Layer_Security",
+        "section": "TLS confidentiality, integrity and authentication",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:networking-dns:certificate-auth",
+    "title": "TLS certificate validation",
+    "topic": "TLS certificate validation",
+    "category": "Networking",
+    "domain": "networking-dns",
+    "knowledgeType": "concept",
+    "content": "A TLS server certificate participates in authenticating the server endpoint. Clients must validate trust and the intended hostname. Accepting any certificate or disabling verification removes that protection even if traffic remains encrypted.",
+    "keywords": [
+      "TLS certificate validation",
+      "TLS",
+      "certificate auth"
+    ],
+    "applicability": {
+      "technology": "TLS",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "mdn-tls",
+        "title": "TLS confidentiality, integrity and authentication",
+        "publisher": "MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Transport_Layer_Security",
+        "section": "TLS confidentiality, integrity and authentication",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:networking-dns:tls-authorization",
+    "title": "TLS versus application authorization",
+    "topic": "TLS versus application authorization",
+    "category": "Networking",
+    "domain": "networking-dns",
+    "knowledgeType": "comparison",
+    "content": "TLS authenticates and protects a network connection, whereas application authorization decides which actions a caller may perform. A secure transport does not grant resource permissions; protected endpoints still need server-side access checks.",
+    "keywords": [
+      "TLS versus application authorization",
+      "TLS",
+      "tls authorization"
+    ],
+    "applicability": {
+      "technology": "TLS",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "mdn-tls",
+        "title": "TLS confidentiality, integrity and authentication",
+        "publisher": "MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Transport_Layer_Security",
+        "section": "TLS confidentiality, integrity and authentication",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  }
+]

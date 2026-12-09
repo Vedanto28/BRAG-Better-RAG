@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ki:python-fastapi:append-extend",
+    "title": "Python append versus extend",
+    "topic": "Python append versus extend",
+    "category": "Backend",
+    "domain": "python-fastapi",
+    "knowledgeType": "comparison",
+    "content": "Python list.append adds one object as a single element. list.extend iterates an iterable and adds its elements individually. Appending a list therefore nests it, while extending with that list adds its members.",
+    "keywords": [
+      "Python append versus extend",
+      "Python",
+      "append extend"
+    ],
+    "applicability": {
+      "technology": "Python",
+      "versionScope": "Python 3.15.3 documentation"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "python-data",
+        "title": "Lists, sets and dictionaries",
+        "publisher": "Python",
+        "url": "https://docs.python.org/3/tutorial/datastructures.html",
+        "section": "Lists, sets and dictionaries",
+        "version": "Python 3.15.3 documentation",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:python-fastapi:dict-set",
+    "title": "Python set versus dictionary",
+    "topic": "Python set versus dictionary",
+    "category": "Backend",
+    "domain": "python-fastapi",
+    "knowledgeType": "comparison",
+    "content": "A Python set stores distinct elements and supports membership and set operations. A dictionary associates keys with values. Empty braces create a dictionary; use set() when an empty set is required.",
+    "keywords": [
+      "Python set versus dictionary",
+      "Python",
+      "dict set"
+    ],
+    "applicability": {
+      "technology": "Python",
+      "versionScope": "Python 3.15.3 documentation"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "python-data",
+        "title": "Lists, sets and dictionaries",
+        "publisher": "Python",
+        "url": "https://docs.python.org/3/tutorial/datastructures.html",
+        "section": "Lists, sets and dictionaries",
+        "version": "Python 3.15.3 documentation",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:python-fastapi:mutating-list-return",
+    "title": "Python list sort return",
+    "topic": "Python list sort return",
+    "category": "Backend",
+    "domain": "python-fastapi",
+    "knowledgeType": "troubleshooting",
+    "content": "Many Python list methods that only mutate the list, such as sort, return None. Assigning that return value to the list variable loses the reference to the list; use sorted when a new sorted result is needed.",
+    "keywords": [
+      "Python list sort return",
+      "Python",
+      "mutating list return"
+    ],
+    "applicability": {
+      "technology": "Python",
+      "versionScope": "Python 3.15.3 documentation"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "python-data",
+        "title": "Lists, sets and dictionaries",
+        "publisher": "Python",
+        "url": "https://docs.python.org/3/tutorial/datastructures.html",
+        "section": "Lists, sets and dictionaries",
+        "version": "Python 3.15.3 documentation",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:python-fastapi:async-route",
+    "title": "FastAPI asynchronous route",
+    "topic": "FastAPI asynchronous route",
+    "category": "Backend",
+    "domain": "python-fastapi",
+    "knowledgeType": "implementation",
+    "content": "In FastAPI, use async def for path operations that await compatible asynchronous I/O. Calling blocking library work directly inside that coroutine can block the event loop; async syntax alone does not make a blocking operation asynchronous.",
+    "keywords": [
+      "FastAPI asynchronous route",
+      "FastAPI",
+      "async route"
+    ],
+    "applicability": {
+      "technology": "FastAPI",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "fastapi-async",
+        "title": "Path operations, dependencies and utility functions",
+        "publisher": "FastAPI",
+        "url": "https://fastapi.tiangolo.com/async/",
+        "section": "Path operations, dependencies and utility functions",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:python-fastapi:def-threadpool",
+    "title": "FastAPI def thread pool",
+    "topic": "FastAPI def thread pool",
+    "category": "Backend",
+    "domain": "python-fastapi",
+    "knowledgeType": "concept",
+    "content": "FastAPI runs ordinary def path operations and ordinary def dependencies in an external thread pool and awaits them. This behavior is specific to functions FastAPI invokes, not every synchronous function in an application.",
+    "keywords": [
+      "FastAPI def thread pool",
+      "FastAPI",
+      "def threadpool"
+    ],
+    "applicability": {
+      "technology": "FastAPI",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "fastapi-async",
+        "title": "Path operations, dependencies and utility functions",
+        "publisher": "FastAPI",
+        "url": "https://fastapi.tiangolo.com/async/",
+        "section": "Path operations, dependencies and utility functions",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:python-fastapi:utility-direct-call",
+    "title": "FastAPI helper function execution",
+    "topic": "FastAPI helper function execution",
+    "category": "Backend",
+    "domain": "python-fastapi",
+    "knowledgeType": "concept",
+    "content": "A helper function called directly from application code follows normal Python calling semantics. FastAPI does not automatically move that helper into a thread pool merely because the function was declared with def.",
+    "keywords": [
+      "FastAPI helper function execution",
+      "FastAPI",
+      "utility direct call"
+    ],
+    "applicability": {
+      "technology": "FastAPI",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "fastapi-async",
+        "title": "Path operations, dependencies and utility functions",
+        "publisher": "FastAPI",
+        "url": "https://fastapi.tiangolo.com/async/",
+        "section": "Path operations, dependencies and utility functions",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  }
+]

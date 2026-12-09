@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ki:react-frontend:effect-purpose",
+    "title": "React Effect synchronization",
+    "topic": "React Effect synchronization",
+    "category": "Frontend",
+    "domain": "react-frontend",
+    "knowledgeType": "definition",
+    "content": "A React Effect synchronizes a component with an external system after rendering. Computing a value entirely from existing props or state usually belongs in rendering rather than an Effect that sets more state.",
+    "keywords": [
+      "React Effect synchronization",
+      "React",
+      "effect purpose"
+    ],
+    "applicability": {
+      "technology": "React",
+      "versionScope": "React documentation 19.3"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "react-effects",
+        "title": "Effects, dependency comparisons and development remounts",
+        "publisher": "React",
+        "url": "https://react.dev/learn/synchronizing-with-effects",
+        "section": "Effects, dependency comparisons and development remounts",
+        "version": "React documentation 19.3",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:react-frontend:effect-dependencies",
+    "title": "React Effect dependencies",
+    "topic": "React Effect dependencies",
+    "category": "Frontend",
+    "domain": "react-frontend",
+    "knowledgeType": "concept",
+    "content": "React compares Effect dependencies with Object.is. An object or function recreated during rendering can therefore make a dependency change on every render. Fix the actual dependency relationship rather than suppressing the dependency checker.",
+    "keywords": [
+      "React Effect dependencies",
+      "React",
+      "effect dependencies"
+    ],
+    "applicability": {
+      "technology": "React",
+      "versionScope": "React documentation 19.3"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "react-effects",
+        "title": "Effects, dependency comparisons and development remounts",
+        "publisher": "React",
+        "url": "https://react.dev/learn/synchronizing-with-effects",
+        "section": "Effects, dependency comparisons and development remounts",
+        "version": "React documentation 19.3",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:react-frontend:strict-effect-probe",
+    "title": "React Strict Mode Effect probe",
+    "topic": "React Strict Mode Effect probe",
+    "category": "Frontend",
+    "domain": "react-frontend",
+    "knowledgeType": "concept",
+    "content": "In development Strict Mode, React performs an extra Effect setup and cleanup cycle to expose missing cleanup. An Effect should remain correct after remounting; hiding repeated setup with a ref does not repair a leaked connection.",
+    "keywords": [
+      "React Strict Mode Effect probe",
+      "React",
+      "strict effect probe"
+    ],
+    "applicability": {
+      "technology": "React",
+      "versionScope": "React documentation 19.3"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "react-effects",
+        "title": "Effects, dependency comparisons and development remounts",
+        "publisher": "React",
+        "url": "https://react.dev/learn/synchronizing-with-effects",
+        "section": "Effects, dependency comparisons and development remounts",
+        "version": "React documentation 19.3",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:react-frontend:stable-list-key",
+    "title": "React list key identity",
+    "topic": "React list key identity",
+    "category": "Frontend",
+    "domain": "react-frontend",
+    "knowledgeType": "definition",
+    "content": "A React list key gives a sibling item stable identity across renders. Keys must be unique within that sibling list and stable over time; generating a random key during rendering defeats that identity.",
+    "keywords": [
+      "React list key identity",
+      "React",
+      "stable list key"
+    ],
+    "applicability": {
+      "technology": "React",
+      "versionScope": "React documentation 19.3"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "react-keys",
+        "title": "Rules of keys and stable list identity",
+        "publisher": "React",
+        "url": "https://react.dev/learn/rendering-lists",
+        "section": "Rules of keys and stable list identity",
+        "version": "React documentation 19.3",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:react-frontend:list-index-key",
+    "title": "React index key reordering",
+    "topic": "React index key reordering",
+    "category": "Frontend",
+    "domain": "react-frontend",
+    "knowledgeType": "troubleshooting",
+    "content": "Using an array index as a React key can attach state to the wrong item after insertions, deletion or reordering. Prefer a stable identifier from the data when list identity must survive those operations.",
+    "keywords": [
+      "React index key reordering",
+      "React",
+      "list index key"
+    ],
+    "applicability": {
+      "technology": "React",
+      "versionScope": "React documentation 19.3"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "react-keys",
+        "title": "Rules of keys and stable list identity",
+        "publisher": "React",
+        "url": "https://react.dev/learn/rendering-lists",
+        "section": "Rules of keys and stable list identity",
+        "version": "React documentation 19.3",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:react-frontend:key-not-prop",
+    "title": "React key prop visibility",
+    "topic": "React key prop visibility",
+    "category": "Frontend",
+    "domain": "react-frontend",
+    "knowledgeType": "concept",
+    "content": "React uses key to identify an element but does not pass key as an ordinary component prop. If the child needs an identifier, provide a separate prop as well as the key.",
+    "keywords": [
+      "React key prop visibility",
+      "React",
+      "key not prop"
+    ],
+    "applicability": {
+      "technology": "React",
+      "versionScope": "React documentation 19.3"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "react-keys",
+        "title": "Rules of keys and stable list identity",
+        "publisher": "React",
+        "url": "https://react.dev/learn/rendering-lists",
+        "section": "Rules of keys and stable list identity",
+        "version": "React documentation 19.3",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  }
+]

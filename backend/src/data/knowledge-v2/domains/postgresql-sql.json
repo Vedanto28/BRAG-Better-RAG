@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ki:postgresql-sql:read-committed",
+    "title": "PostgreSQL Read Committed",
+    "topic": "PostgreSQL Read Committed",
+    "category": "Databases",
+    "domain": "postgresql-sql",
+    "knowledgeType": "concept",
+    "content": "Under PostgreSQL Read Committed, each ordinary SELECT observes committed data as of that statement's start. Two statements in the same transaction can therefore observe different committed data. It is the default isolation level.",
+    "keywords": [
+      "PostgreSQL Read Committed",
+      "PostgreSQL",
+      "read committed"
+    ],
+    "applicability": {
+      "technology": "PostgreSQL",
+      "versionScope": "PostgreSQL 17"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "pg-isolation",
+        "title": "Read Committed, Repeatable Read and Serializable",
+        "publisher": "PostgreSQL",
+        "url": "https://www.postgresql.org/docs/17/transaction-iso.html",
+        "section": "Read Committed, Repeatable Read and Serializable",
+        "version": "PostgreSQL 17",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:postgresql-sql:repeatable-read",
+    "title": "PostgreSQL Repeatable Read",
+    "topic": "PostgreSQL Repeatable Read",
+    "category": "Databases",
+    "domain": "postgresql-sql",
+    "knowledgeType": "concept",
+    "content": "PostgreSQL Repeatable Read uses a transaction snapshot established by its first non-transaction-control statement. Later reads use that snapshot. Applications must still handle serialization failures when concurrent updates prevent the transaction from completing safely.",
+    "keywords": [
+      "PostgreSQL Repeatable Read",
+      "PostgreSQL",
+      "repeatable read"
+    ],
+    "applicability": {
+      "technology": "PostgreSQL",
+      "versionScope": "PostgreSQL 17"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "pg-isolation",
+        "title": "Read Committed, Repeatable Read and Serializable",
+        "publisher": "PostgreSQL",
+        "url": "https://www.postgresql.org/docs/17/transaction-iso.html",
+        "section": "Read Committed, Repeatable Read and Serializable",
+        "version": "PostgreSQL 17",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:postgresql-sql:serializable-retry",
+    "title": "PostgreSQL SQLSTATE 40001",
+    "topic": "PostgreSQL SQLSTATE 40001",
+    "category": "Databases",
+    "domain": "postgresql-sql",
+    "knowledgeType": "troubleshooting",
+    "content": "PostgreSQL Serializable can abort a transaction when concurrent work cannot be ordered safely. SQLSTATE 40001 indicates serialization failure. Retry the complete transaction with a bounded policy rather than replaying only its final statement.",
+    "keywords": [
+      "PostgreSQL SQLSTATE 40001",
+      "PostgreSQL",
+      "serializable retry"
+    ],
+    "applicability": {
+      "technology": "PostgreSQL",
+      "versionScope": "PostgreSQL 17"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "pg-isolation",
+        "title": "Read Committed, Repeatable Read and Serializable",
+        "publisher": "PostgreSQL",
+        "url": "https://www.postgresql.org/docs/17/transaction-iso.html",
+        "section": "Read Committed, Repeatable Read and Serializable",
+        "version": "PostgreSQL 17",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:postgresql-sql:btree-leading",
+    "title": "PostgreSQL leading index columns",
+    "topic": "PostgreSQL leading index columns",
+    "category": "Databases",
+    "domain": "postgresql-sql",
+    "knowledgeType": "concept",
+    "content": "A multicolumn PostgreSQL B-tree index is most efficient when constraints restrict leading columns. Equality constraints on leading columns and a range on the first non-equality column can restrict the scanned portion; column order affects usefulness.",
+    "keywords": [
+      "PostgreSQL leading index columns",
+      "PostgreSQL",
+      "btree leading"
+    ],
+    "applicability": {
+      "technology": "PostgreSQL",
+      "versionScope": "PostgreSQL 17"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "pg-indexes",
+        "title": "Multicolumn B-tree, GIN and INCLUDE distinctions",
+        "publisher": "PostgreSQL",
+        "url": "https://www.postgresql.org/docs/17/indexes-multicolumn.html",
+        "section": "Multicolumn B-tree, GIN and INCLUDE distinctions",
+        "version": "PostgreSQL 17",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:postgresql-sql:gin-columns",
+    "title": "PostgreSQL multicolumn GIN",
+    "topic": "PostgreSQL multicolumn GIN",
+    "category": "Databases",
+    "domain": "postgresql-sql",
+    "knowledgeType": "concept",
+    "content": "For a PostgreSQL multicolumn GIN index, search effectiveness does not depend on which indexed columns have query conditions in the same way as a B-tree's leading-column behavior. Choose the index method for the operators and workload.",
+    "keywords": [
+      "PostgreSQL multicolumn GIN",
+      "PostgreSQL",
+      "gin columns"
+    ],
+    "applicability": {
+      "technology": "PostgreSQL",
+      "versionScope": "PostgreSQL 17"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "pg-indexes",
+        "title": "Multicolumn B-tree, GIN and INCLUDE distinctions",
+        "publisher": "PostgreSQL",
+        "url": "https://www.postgresql.org/docs/17/indexes-multicolumn.html",
+        "section": "Multicolumn B-tree, GIN and INCLUDE distinctions",
+        "version": "PostgreSQL 17",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:postgresql-sql:include-distinction",
+    "title": "PostgreSQL INCLUDE columns",
+    "topic": "PostgreSQL INCLUDE columns",
+    "category": "Databases",
+    "domain": "postgresql-sql",
+    "knowledgeType": "definition",
+    "content": "Multiple key columns and INCLUDE columns are separate index capabilities in PostgreSQL. An included column is not automatically another search key. Verify the selected index method's support before treating stored payload columns as multicolumn predicates.",
+    "keywords": [
+      "PostgreSQL INCLUDE columns",
+      "PostgreSQL",
+      "include distinction"
+    ],
+    "applicability": {
+      "technology": "PostgreSQL",
+      "versionScope": "PostgreSQL 17"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "pg-indexes",
+        "title": "Multicolumn B-tree, GIN and INCLUDE distinctions",
+        "publisher": "PostgreSQL",
+        "url": "https://www.postgresql.org/docs/17/indexes-multicolumn.html",
+        "section": "Multicolumn B-tree, GIN and INCLUDE distinctions",
+        "version": "PostgreSQL 17",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  }
+]
