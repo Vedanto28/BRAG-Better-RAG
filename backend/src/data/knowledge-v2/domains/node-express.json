@@ -478,5 +478,67 @@
         "verifiedAt": "2026-12-09"
       }
     ]
+  },
+  {
+    "id": "ki:node-express:worker-message-example",
+    "title": "Node worker message example",
+    "topic": "Node worker message example",
+    "category": "Backend",
+    "domain": "node-express",
+    "knowledgeType": "implementation",
+    "content": "Save this ESM example as worker-demo.mjs and execute it with Node. The main thread creates a worker running the same file; the worker sends a computed value back. The message handler should print 42. The error handler reports failure without printing private inputs. This is a messaging demonstration, not a benchmark or a production worker-pool implementation.\n\n```js\nimport { Worker, isMainThread, parentPort } from \"node:worker_threads\";\nif (isMainThread) {\n  const task = new Worker(new URL(import.meta.url));\n  task.once(\"message\", value => console.log(value));\n  task.once(\"error\", () => { process.exitCode = 1; });\n} else {\n  parentPort.postMessage(6 * 7);\n}\n```",
+    "keywords": [
+      "Node worker message example",
+      "worker messages",
+      "worker message",
+      "worker message passing"
+    ],
+    "applicability": {
+      "technology": "Node",
+      "versionScope": "Node worker_threads API; example executed on Node 24.4.1"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "completion:worker-message-example",
+        "title": "Node worker message example",
+        "publisher": "Node",
+        "url": "https://nodejs.org/api/worker_threads.html",
+        "section": "worker_threads.parentPort",
+        "version": "Node worker_threads API; example executed on Node 24.4.1",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:node-express:router-mount-example",
+    "title": "Express router mounting example",
+    "topic": "Express router mounting example",
+    "category": "Backend",
+    "domain": "node-express",
+    "knowledgeType": "implementation",
+    "content": "With Express installed, this ESM module exports an application with a mounted router. A GET request to /tools/status returns a JSON object whose ready property is true. Mounting adds the /tools prefix to router paths. Authentication and application-specific validation are separate concerns; this example exposes only a constant status value. The application is exported without opening a listening socket so a test or the hosting entry point can own startup.\n\n```js\nimport express from \"express\";\nconst app = express();\nconst tools = express.Router();\ntools.get(\"/status\", (req, res) => res.json({ ready: true }));\napp.use(\"/tools\", tools);\nexport default app;\n```",
+    "keywords": [
+      "Express router mounting example",
+      "router mounting",
+      "mounting an Express router",
+      "mounts an Express router"
+    ],
+    "applicability": {
+      "technology": "Express",
+      "versionScope": "Express 5"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "completion:router-mount-example",
+        "title": "Express router mounting example",
+        "publisher": "Express",
+        "url": "https://expressjs.com/en/guide/routing/",
+        "section": "express.Router",
+        "version": "Express 5",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
   }
 ]

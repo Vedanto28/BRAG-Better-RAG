@@ -1,6 +1,10 @@
 export function renderLocalAnswer(answer,units,{detail='standard'}={}){
   const references=units.map(u=>u.label).join(' '),text=units.map(u=>u.text).join('\n\n');
-  if(units.some(u=>u.evidenceType==='diagnostic_hypothesis'))return `Curated diagnostic guidance; no repository defect has been observed.\n\n${text} ${references}`;
+  if(units.some(u=>u.evidenceType==='diagnostic_hypothesis')){
+    const titles={symptoms:'Symptoms',commonCauses:'Possible causes',investigationSteps:'Investigation',typicalEvidence:'Evidence to inspect',typicalFix:'Possible resolution',codeSearchHints:'Code search hints'};
+    const groups=new Map();for(const u of units){const title=titles[u.answerField]||'Curated guidance';if(!groups.has(title))groups.set(title,[]);groups.get(title).push(`${u.text} ${u.label}`);}
+    return 'Curated diagnostic guidance; no repository defect has been observed.\n\n'+[...groups].map(([title,items])=>`${title}\n${items.map(t=>`- ${t}`).join('\n')}`).join('\n\n');
+  }
   if(detail==='concise'||['definition','concept'].includes(answer.intent))return `${text} ${references}`;
   if(answer.intent==='troubleshooting')return `Curated troubleshooting guidance; no repository defect has been observed.\n\n${text} ${references}`;
   if(answer.intent==='comparison')return `${text}\n\nSources: ${references}`;

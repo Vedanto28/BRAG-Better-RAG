@@ -1,0 +1,665 @@
+{
+  "releaseIdentity": "85325120ce2ff22c6509380a646de4e957e721b79659b2961e4d6f156c6541cc",
+  "corpusIdentity": "b100a8ce42057f962705119b3c774aecae44b91616fef182c3ab4ffb4f968e4b",
+  "total": 44,
+  "accepted": 44,
+  "rows": [
+    {
+      "parentId": "node-003",
+      "answerId": "qa:diagnostic:node-003",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "pg-002",
+      "answerId": "qa:diagnostic:pg-002",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "auth-002",
+      "answerId": "qa:diagnostic:auth-002",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "rest-001",
+      "answerId": "qa:diagnostic:rest-001",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "rest-002",
+      "answerId": "qa:diagnostic:rest-002",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "auth-005",
+      "answerId": "qa:diagnostic:auth-005",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "auth-006",
+      "answerId": "qa:diagnostic:auth-006",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "pg-001",
+      "answerId": "qa:diagnostic:pg-001",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "pg-003",
+      "answerId": "qa:diagnostic:pg-003",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "redis-001",
+      "answerId": "qa:diagnostic:redis-001",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "redis-002",
+      "answerId": "qa:diagnostic:redis-002",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "mongo-001",
+      "answerId": "qa:diagnostic:mongo-001",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "node-001",
+      "answerId": "qa:diagnostic:node-001",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "node-002",
+      "answerId": "qa:diagnostic:node-002",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "async-001",
+      "answerId": "qa:diagnostic:async-001",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "async-002",
+      "answerId": "qa:diagnostic:async-002",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "net-001",
+      "answerId": "qa:diagnostic:net-001",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "docker-001",
+      "answerId": "qa:diagnostic:docker-001",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "docker-002",
+      "answerId": "qa:diagnostic:docker-002",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "ws-001",
+      "answerId": "qa:diagnostic:ws-001",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "frontend:effect-race",
+      "answerId": "qa:diagnostic:frontend:effect-race",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "frontend:asset-base",
+      "answerId": "qa:diagnostic:frontend:asset-base",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "infra:ci-cache-drift",
+      "answerId": "qa:diagnostic:infra:ci-cache-drift",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "retrieval:empty-vector",
+      "answerId": "qa:diagnostic:retrieval:empty-vector",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "auth-003",
+      "answerId": "qa:diagnostic:auth-003",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "auth-004",
+      "answerId": "qa:diagnostic:auth-004",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "db-001",
+      "answerId": "qa:diagnostic:db-001",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "db-002",
+      "answerId": "qa:diagnostic:db-002",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "db-004",
+      "answerId": "qa:diagnostic:db-004",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "cors-001",
+      "answerId": "qa:diagnostic:cors-001",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "cors-002",
+      "answerId": "qa:diagnostic:cors-002",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "cors-003",
+      "answerId": "qa:diagnostic:cors-003",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "cors-004",
+      "answerId": "qa:diagnostic:cors-004",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "env-001",
+      "answerId": "qa:diagnostic:env-001",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "env-002",
+      "answerId": "qa:diagnostic:env-002",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "env-003",
+      "answerId": "qa:diagnostic:env-003",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "env-004",
+      "answerId": "qa:diagnostic:env-004",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "debugging:async-002",
+      "answerId": "qa:diagnostic:debugging:async-002",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "async-003",
+      "answerId": "qa:diagnostic:async-003",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "async-004",
+      "answerId": "qa:diagnostic:async-004",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "mid-001",
+      "answerId": "qa:diagnostic:mid-001",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "mid-002",
+      "answerId": "qa:diagnostic:mid-002",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "mid-003",
+      "answerId": "qa:diagnostic:mid-003",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    },
+    {
+      "parentId": "mid-004",
+      "answerId": "qa:diagnostic:mid-004",
+      "decision": "local_answer_accepted",
+      "reason": "governed_answer_covers_request",
+      "fields": [
+        "symptoms",
+        "commonCauses",
+        "investigationSteps",
+        "typicalEvidence",
+        "typicalFix"
+      ],
+      "citationValid": true,
+      "curatedHypotheses": true
+    }
+  ]
+}

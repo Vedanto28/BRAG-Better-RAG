@@ -1,0 +1,66 @@
+{
+  "updated": "2026-12-09",
+  "releaseIdentity": "85325120ce2ff22c6509380a646de4e957e721b79659b2961e4d6f156c6541cc",
+  "items": [
+    {
+      "requirement": "general concept and facet matching",
+      "status": "partial",
+      "files": "answerConcepts.js, answerSufficiency.js, questionAnswerIndex.js",
+      "evidence": "Historical routine 39/272 versus 42/272; broad paraphrase support remains weak"
+    },
+    {
+      "requirement": "multi-record composition",
+      "status": "partial",
+      "files": "answerComposition.js, localAnswerEngine.js",
+      "evidence": "Simple independent two-part questions work; causal multi-record synthesis and comprehensive conflicts incomplete"
+    },
+    {
+      "requirement": "diagnostic QA",
+      "status": "implemented",
+      "files": "question-answer.json, phase-4-completion-diagnostic-coverage.json",
+      "evidence": "44/44 canonical diagnostic queries accepted; independent factual review pending"
+    },
+    {
+      "requirement": "rich answers and code",
+      "status": "partial",
+      "files": "answerRenderer.js, question-answer.json",
+      "evidence": "Grouped diagnostics and two source-backed code records; broad guide coverage incomplete"
+    },
+    {
+      "requirement": "targeted knowledge",
+      "status": "implemented",
+      "files": "domains/node-express.json, domains/postgresql-sql.json",
+      "evidence": "Four source-reviewed new parents"
+    },
+    {
+      "requirement": "follow-up context",
+      "status": "partial",
+      "files": "localAnswerEngine.js",
+      "evidence": "Bounded single-topic references; comparison follow-ups incomplete"
+    },
+    {
+      "requirement": "network-blocked configured path",
+      "status": "implemented",
+      "files": "test/helpers/localOnlySmoke.js",
+      "evidence": "Cold and concurrent accepted requests with provider imports and transports blocked"
+    },
+    {
+      "requirement": "representative benchmark",
+      "status": "pending",
+      "files": "phase-4-completion-regression.json",
+      "evidence": "Existing regressions only; independent fresh 200-query set not completed"
+    },
+    {
+      "requirement": "independent human factual review",
+      "status": "pending",
+      "files": "sources.json",
+      "evidence": "Agent review only"
+    },
+    {
+      "requirement": "production activation",
+      "status": "pending",
+      "files": "README.md",
+      "evidence": "Legacy defaults and disabled flags; live checks remain operational prerequisites"
+    }
+  ]
+}

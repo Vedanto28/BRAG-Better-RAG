@@ -1,4 +1,5 @@
 import {tokenizeTechnical} from './lexicalRetrieval.js';
+import {assessAnswerFacets} from './answerConcepts.js';
 const language=new Set('please could would tell me about define describe give explain explanation work works mean means used use when where which why what is are does do how i we you a an the to in of for with and or on difference between briefly brief concise short detailed step by guide help understanding understand affect affects need needs correct purpose role behavior behaviour'.split(' '));
 const semanticForm=token=>/^[a-z]{5,}$/.test(token)&&!/ss$|us$|is$/.test(token)?token.replace(/ies$/,'y').replace(/s$/,''):token;
 export function decideAnswerSufficiency(analysis,candidates,release){
@@ -24,13 +25,13 @@ export function decideAnswerSufficiency(analysis,candidates,release){
     if(analysis.versions.some(v=>!(a.versions||[]).map(s=>s.toLowerCase()).includes(v))){rejected.add('version_mismatch');return false;}
     if(a.comparisonTargets?.length&&analysis.intent==='comparison'&&!a.comparisonTargets.every(target=>tokenizeTechnical(target).every(t=>analysis.terms.includes(t))))return false;
     if(candidate.matchType==='reviewed_question')return true;
-    // Ranking is only candidate generation. Require authored anchors and complete
-    // substantive vocabulary coverage, plus supported intent/applicability.
+    // Ranking generates candidates; concept/anchor and source-backed facet
+    // coverage independently determine whether an answer is complete.
     const anchorCovered=a.topicAnchors.some(anchor=>tokenizeTechnical(anchor).every(t=>queryTerms.has(semanticForm(t))));
     const rareTopicCovered=candidate.topicSignals.some(t=>queryTerms.has(semanticForm(t)))&&candidate.answerTerms.filter(t=>queryTerms.has(semanticForm(t))).length>=2;
-    if(!anchorCovered&&!rareTopicCovered){rejected.add('topic_anchor_not_covered');return false;}
-    const vocabulary=new Set([...candidate.questionTerms,...candidate.answerTerms,...a.topicAnchors.flatMap(tokenizeTechnical)].map(semanticForm));
-    const covered=queryTerms.size>=2&&[...queryTerms].every(t=>vocabulary.has(t));if(!covered)rejected.add('query_vocabulary_not_covered');return covered;
+    if(!anchorCovered&&!rareTopicCovered&&!candidate.conceptIds?.length){rejected.add('topic_anchor_not_covered');return false;}
+    const coverage=assessAnswerFacets(analysis,candidate,tokenizeTechnical);
+    if(!coverage.covered)rejected.add(coverage.unsupportedFacets.length?'required_answer_facet_missing':'answer_qualifier_not_supported');return coverage.covered;
   });
   if(analysis.versions.length&&!accepted.length)return decision('current_information_required','version_applicability_not_established');
   if(accepted.length>1&&new Set(accepted.map(c=>JSON.stringify(c.answer.refs))).size>1)return decision('ambiguous_question','multiple_distinct_answers');

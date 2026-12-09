@@ -5739,7 +5739,7 @@
       "Node"
     ],
     "versions": [],
-    "answerVersion": 1,
+    "answerVersion": 2,
     "refs": [
       {
         "parentRecordId": "ki:node-express:event-loop-phases",
@@ -5750,7 +5750,33 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:node-express:event-loop-phases",
+        "aliases": [
+          "event loop phases",
+          "timer",
+          "timers",
+          "timer deadline",
+          "event loop poll"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ],
+      "mechanism": [
+        0
+      ],
+      "behavior": [
+        0
+      ],
+      "limitation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:node-express:nexttick-microtasks",
@@ -5772,7 +5798,7 @@
       "Node"
     ],
     "versions": [],
-    "answerVersion": 1,
+    "answerVersion": 2,
     "refs": [
       {
         "parentRecordId": "ki:node-express:nexttick-microtasks",
@@ -5783,7 +5809,32 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:node-express:nexttick-microtasks",
+        "aliases": [
+          "process.nextTick",
+          "nextTick",
+          "microtasks",
+          "promise callbacks"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ],
+      "mechanism": [
+        0
+      ],
+      "behavior": [
+        0
+      ],
+      "limitation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:node-express:worker-purpose",
@@ -5805,7 +5856,7 @@
       "Node"
     ],
     "versions": [],
-    "answerVersion": 1,
+    "answerVersion": 2,
     "refs": [
       {
         "parentRecordId": "ki:node-express:worker-purpose",
@@ -5816,7 +5867,34 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:node-express:worker-purpose",
+        "aliases": [
+          "worker threads",
+          "worker thread",
+          "CPU-intensive JavaScript"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ],
+      "mechanism": [
+        0
+      ],
+      "purpose": [
+        0
+      ],
+      "behavior": [
+        0
+      ],
+      "limitation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:node-express:shutdown-drain",
@@ -5838,7 +5916,7 @@
       "Express"
     ],
     "versions": [],
-    "answerVersion": 1,
+    "answerVersion": 2,
     "refs": [
       {
         "parentRecordId": "ki:node-express:shutdown-drain",
@@ -5849,7 +5927,33 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:node-express:shutdown-drain",
+        "aliases": [
+          "graceful shutdown",
+          "shutdown"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ],
+      "mechanism": [
+        0
+      ],
+      "purpose": [
+        0
+      ],
+      "implementation": [
+        0
+      ],
+      "limitation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:node-express:express-router",
@@ -5871,7 +5975,7 @@
       "Express"
     ],
     "versions": [],
-    "answerVersion": 1,
+    "answerVersion": 2,
     "refs": [
       {
         "parentRecordId": "ki:node-express:express-router",
@@ -5882,7 +5986,34 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:node-express:express-router",
+        "aliases": [
+          "Express Router",
+          "express.Router",
+          "mountable router"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ],
+      "mechanism": [
+        0
+      ],
+      "purpose": [
+        0
+      ],
+      "behavior": [
+        0
+      ],
+      "limitation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:node-express:express-route-params",
@@ -5904,7 +6035,7 @@
       "Express"
     ],
     "versions": [],
-    "answerVersion": 1,
+    "answerVersion": 2,
     "refs": [
       {
         "parentRecordId": "ki:node-express:express-route-params",
@@ -5915,7 +6046,33 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:node-express:express-route-params",
+        "aliases": [
+          "route parameters",
+          "req.params"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ],
+      "mechanism": [
+        0
+      ],
+      "purpose": [
+        0
+      ],
+      "behavior": [
+        0
+      ],
+      "limitation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:node-express:express-middleware-chain",
@@ -5937,7 +6094,7 @@
       "Express"
     ],
     "versions": [],
-    "answerVersion": 1,
+    "answerVersion": 2,
     "refs": [
       {
         "parentRecordId": "ki:node-express:express-middleware-chain",
@@ -5948,7 +6105,33 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:node-express:express-middleware-chain",
+        "aliases": [
+          "Express middleware",
+          "middleware control flow"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ],
+      "mechanism": [
+        0
+      ],
+      "behavior": [
+        0
+      ],
+      "cause": [
+        0
+      ],
+      "investigation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:node-express:response-headers-sent",
@@ -5970,7 +6153,7 @@
       "Node"
     ],
     "versions": [],
-    "answerVersion": 1,
+    "answerVersion": 2,
     "refs": [
       {
         "parentRecordId": "ki:node-express:response-headers-sent",
@@ -5981,7 +6164,34 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:node-express:response-headers-sent",
+        "aliases": [
+          "response.headersSent",
+          "headersSent",
+          "response headers"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ],
+      "mechanism": [
+        0
+      ],
+      "behavior": [
+        0
+      ],
+      "limitation": [
+        0
+      ],
+      "investigation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:node-express:eventemitter-sync",
@@ -6003,7 +6213,7 @@
       "Node"
     ],
     "versions": [],
-    "answerVersion": 1,
+    "answerVersion": 2,
     "refs": [
       {
         "parentRecordId": "ki:node-express:eventemitter-sync",
@@ -6014,7 +6224,30 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:node-express:eventemitter-sync",
+        "aliases": [
+          "EventEmitter",
+          "event listeners"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ],
+      "mechanism": [
+        0
+      ],
+      "behavior": [
+        0
+      ],
+      "limitation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:node-express:async-io-worker-pool",
@@ -6036,7 +6269,7 @@
       "Node"
     ],
     "versions": [],
-    "answerVersion": 1,
+    "answerVersion": 2,
     "refs": [
       {
         "parentRecordId": "ki:node-express:async-io-worker-pool",
@@ -6047,7 +6280,31 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:node-express:async-io-worker-pool",
+        "aliases": [
+          "asynchronous I/O",
+          "async I/O",
+          "worker pool"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ],
+      "mechanism": [
+        0
+      ],
+      "behavior": [
+        0
+      ],
+      "limitation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:postgresql-sql:inner-left-join",
@@ -6069,7 +6326,7 @@
       "PostgreSQL"
     ],
     "versions": [],
-    "answerVersion": 1,
+    "answerVersion": 2,
     "refs": [
       {
         "parentRecordId": "ki:postgresql-sql:inner-left-join",
@@ -6080,7 +6337,34 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:postgresql-sql:inner-left-join",
+        "aliases": [
+          "inner join",
+          "left join",
+          "inner and left joins"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ],
+      "mechanism": [
+        0
+      ],
+      "behavior": [
+        0
+      ],
+      "comparison": [
+        0
+      ],
+      "limitation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:postgresql-sql:primary-key",
@@ -6102,7 +6386,7 @@
       "PostgreSQL"
     ],
     "versions": [],
-    "answerVersion": 1,
+    "answerVersion": 2,
     "refs": [
       {
         "parentRecordId": "ki:postgresql-sql:primary-key",
@@ -6113,7 +6397,33 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:postgresql-sql:primary-key",
+        "aliases": [
+          "primary key",
+          "primary keys"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ],
+      "mechanism": [
+        0
+      ],
+      "purpose": [
+        0
+      ],
+      "behavior": [
+        0
+      ],
+      "limitation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:postgresql-sql:foreign-key",
@@ -6135,7 +6445,7 @@
       "PostgreSQL"
     ],
     "versions": [],
-    "answerVersion": 1,
+    "answerVersion": 2,
     "refs": [
       {
         "parentRecordId": "ki:postgresql-sql:foreign-key",
@@ -6146,7 +6456,33 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:postgresql-sql:foreign-key",
+        "aliases": [
+          "foreign key",
+          "foreign keys"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ],
+      "mechanism": [
+        0
+      ],
+      "purpose": [
+        0
+      ],
+      "behavior": [
+        0
+      ],
+      "limitation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:postgresql-sql:unique-null",
@@ -6168,7 +6504,7 @@
       "PostgreSQL"
     ],
     "versions": [],
-    "answerVersion": 1,
+    "answerVersion": 2,
     "refs": [
       {
         "parentRecordId": "ki:postgresql-sql:unique-null",
@@ -6179,7 +6515,32 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:postgresql-sql:unique-null",
+        "aliases": [
+          "unique constraint",
+          "unique value",
+          "unique constraints",
+          "NULLS NOT DISTINCT"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ],
+      "mechanism": [
+        0
+      ],
+      "behavior": [
+        0
+      ],
+      "limitation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:postgresql-sql:transaction-rollback",
@@ -6234,7 +6595,7 @@
       "PostgreSQL"
     ],
     "versions": [],
-    "answerVersion": 1,
+    "answerVersion": 2,
     "refs": [
       {
         "parentRecordId": "ki:postgresql-sql:btree-range",
@@ -6245,7 +6606,34 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:postgresql-sql:btree-range",
+        "aliases": [
+          "B-tree",
+          "B-tree indexes",
+          "btree index"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ],
+      "mechanism": [
+        0
+      ],
+      "purpose": [
+        0
+      ],
+      "behavior": [
+        0
+      ],
+      "limitation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:postgresql-sql:explain-analyze",
@@ -6267,7 +6655,7 @@
       "PostgreSQL"
     ],
     "versions": [],
-    "answerVersion": 1,
+    "answerVersion": 2,
     "refs": [
       {
         "parentRecordId": "ki:postgresql-sql:explain-analyze",
@@ -6278,7 +6666,38 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:postgresql-sql:explain-analyze",
+        "aliases": [
+          "EXPLAIN ANALYZE"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ],
+      "mechanism": [
+        0
+      ],
+      "purpose": [
+        0
+      ],
+      "behavior": [
+        0
+      ],
+      "comparison": [
+        0
+      ],
+      "limitation": [
+        0
+      ],
+      "investigation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:postgresql-sql:offset-pagination",
@@ -6300,7 +6719,7 @@
       "PostgreSQL"
     ],
     "versions": [],
-    "answerVersion": 1,
+    "answerVersion": 2,
     "refs": [
       {
         "parentRecordId": "ki:postgresql-sql:offset-pagination",
@@ -6311,7 +6730,31 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:postgresql-sql:offset-pagination",
+        "aliases": [
+          "OFFSET pagination",
+          "large OFFSET",
+          "LIMIT and OFFSET"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ],
+      "mechanism": [
+        0
+      ],
+      "behavior": [
+        0
+      ],
+      "limitation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:postgresql-sql:keyset-pagination",
@@ -6333,7 +6776,7 @@
       "PostgreSQL"
     ],
     "versions": [],
-    "answerVersion": 1,
+    "answerVersion": 2,
     "refs": [
       {
         "parentRecordId": "ki:postgresql-sql:keyset-pagination",
@@ -6344,7 +6787,30 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:postgresql-sql:keyset-pagination",
+        "aliases": [
+          "keyset pagination",
+          "cursor pagination"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ],
+      "mechanism": [
+        0
+      ],
+      "behavior": [
+        0
+      ],
+      "limitation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:postgresql-sql:check-constraint",
@@ -6366,7 +6832,7 @@
       "PostgreSQL"
     ],
     "versions": [],
-    "answerVersion": 1,
+    "answerVersion": 2,
     "refs": [
       {
         "parentRecordId": "ki:postgresql-sql:check-constraint",
@@ -6377,7 +6843,30 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:postgresql-sql:check-constraint",
+        "aliases": [
+          "CHECK constraint",
+          "CHECK constraints"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ],
+      "mechanism": [
+        0
+      ],
+      "behavior": [
+        0
+      ],
+      "limitation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:http-rest:401-challenge",
@@ -6399,7 +6888,7 @@
       "HTTP"
     ],
     "versions": [],
-    "answerVersion": 1,
+    "answerVersion": 2,
     "refs": [
       {
         "parentRecordId": "ki:http-rest:401-challenge",
@@ -6410,7 +6899,31 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:http-rest:401-challenge",
+        "aliases": [
+          "HTTP 401",
+          "401",
+          "WWW-Authenticate"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ],
+      "mechanism": [
+        0
+      ],
+      "behavior": [
+        0
+      ],
+      "remediation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:http-rest:403-forbidden",
@@ -6432,7 +6945,7 @@
       "HTTP"
     ],
     "versions": [],
-    "answerVersion": 1,
+    "answerVersion": 2,
     "refs": [
       {
         "parentRecordId": "ki:http-rest:403-forbidden",
@@ -6443,7 +6956,34 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:http-rest:403-forbidden",
+        "aliases": [
+          "HTTP 403",
+          "403",
+          "forbidden"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ],
+      "mechanism": [
+        0
+      ],
+      "behavior": [
+        0
+      ],
+      "comparison": [
+        0
+      ],
+      "investigation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:http-rest:502-gateway",
@@ -6465,7 +7005,7 @@
       "HTTP"
     ],
     "versions": [],
-    "answerVersion": 1,
+    "answerVersion": 2,
     "refs": [
       {
         "parentRecordId": "ki:http-rest:502-gateway",
@@ -6476,7 +7016,37 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:http-rest:502-gateway",
+        "aliases": [
+          "HTTP 502",
+          "502",
+          "bad gateway"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ],
+      "mechanism": [
+        0
+      ],
+      "behavior": [
+        0
+      ],
+      "cause": [
+        0
+      ],
+      "investigation": [
+        0
+      ],
+      "limitation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:http-rest:503-unavailable",
@@ -6498,7 +7068,7 @@
       "HTTP"
     ],
     "versions": [],
-    "answerVersion": 1,
+    "answerVersion": 2,
     "refs": [
       {
         "parentRecordId": "ki:http-rest:503-unavailable",
@@ -6509,7 +7079,34 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:http-rest:503-unavailable",
+        "aliases": [
+          "HTTP 503",
+          "503",
+          "service unavailable"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ],
+      "mechanism": [
+        0
+      ],
+      "behavior": [
+        0
+      ],
+      "cause": [
+        0
+      ],
+      "limitation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:http-rest:504-timeout",
@@ -6531,7 +7128,7 @@
       "HTTP"
     ],
     "versions": [],
-    "answerVersion": 1,
+    "answerVersion": 2,
     "refs": [
       {
         "parentRecordId": "ki:http-rest:504-timeout",
@@ -6542,7 +7139,38 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:http-rest:504-timeout",
+        "aliases": [
+          "HTTP 504",
+          "504",
+          "gateway timeout",
+          "proxy timeout"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ],
+      "mechanism": [
+        0
+      ],
+      "behavior": [
+        0
+      ],
+      "cause": [
+        0
+      ],
+      "investigation": [
+        0
+      ],
+      "limitation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:http-rest:content-type",
@@ -6564,7 +7192,7 @@
       "HTTP"
     ],
     "versions": [],
-    "answerVersion": 1,
+    "answerVersion": 2,
     "refs": [
       {
         "parentRecordId": "ki:http-rest:content-type",
@@ -6575,7 +7203,32 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:http-rest:content-type",
+        "aliases": [
+          "Content-Type"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ],
+      "mechanism": [
+        0
+      ],
+      "purpose": [
+        0
+      ],
+      "behavior": [
+        0
+      ],
+      "limitation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:http-rest:accept-header",
@@ -6597,7 +7250,7 @@
       "HTTP"
     ],
     "versions": [],
-    "answerVersion": 1,
+    "answerVersion": 2,
     "refs": [
       {
         "parentRecordId": "ki:http-rest:accept-header",
@@ -6608,7 +7261,36 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:http-rest:accept-header",
+        "aliases": [
+          "Accept header",
+          "HTTP Accept"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ],
+      "mechanism": [
+        0
+      ],
+      "purpose": [
+        0
+      ],
+      "behavior": [
+        0
+      ],
+      "comparison": [
+        0
+      ],
+      "limitation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:http-rest:bearer-token",
@@ -6630,7 +7312,7 @@
       "HTTP"
     ],
     "versions": [],
-    "answerVersion": 1,
+    "answerVersion": 2,
     "refs": [
       {
         "parentRecordId": "ki:http-rest:bearer-token",
@@ -6641,7 +7323,33 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:http-rest:bearer-token",
+        "aliases": [
+          "bearer token",
+          "bearer authentication"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ],
+      "mechanism": [
+        0
+      ],
+      "purpose": [
+        0
+      ],
+      "behavior": [
+        0
+      ],
+      "limitation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:http-rest:cookie-security",
@@ -6663,7 +7371,7 @@
       "HTTP"
     ],
     "versions": [],
-    "answerVersion": 1,
+    "answerVersion": 2,
     "refs": [
       {
         "parentRecordId": "ki:http-rest:cookie-security",
@@ -6674,7 +7382,39 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:http-rest:cookie-security",
+        "aliases": [
+          "cookie attributes",
+          "cookie security",
+          "HttpOnly",
+          "SameSite",
+          "Secure cookie"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ],
+      "mechanism": [
+        0
+      ],
+      "purpose": [
+        0
+      ],
+      "behavior": [
+        0
+      ],
+      "comparison": [
+        0
+      ],
+      "limitation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:http-rest:rate-limit-429",
@@ -6696,7 +7436,7 @@
       "HTTP"
     ],
     "versions": [],
-    "answerVersion": 1,
+    "answerVersion": 2,
     "refs": [
       {
         "parentRecordId": "ki:http-rest:rate-limit-429",
@@ -6707,7 +7447,35 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:http-rest:rate-limit-429",
+        "aliases": [
+          "HTTP 429",
+          "429",
+          "rate limiting",
+          "too many requests"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ],
+      "mechanism": [
+        0
+      ],
+      "behavior": [
+        0
+      ],
+      "remediation": [
+        0
+      ],
+      "limitation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:diagnostic:node-003",
@@ -6762,7 +7530,19 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "facetRefs": {
+      "cause": [
+        0
+      ],
+      "investigation": [
+        1,
+        2
+      ],
+      "remediation": [
+        3
+      ]
+    }
   },
   {
     "id": "qa:diagnostic:pg-002",
@@ -6817,7 +7597,19 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "facetRefs": {
+      "cause": [
+        0
+      ],
+      "investigation": [
+        1,
+        2
+      ],
+      "remediation": [
+        3
+      ]
+    }
   },
   {
     "id": "qa:diagnostic:auth-002",
@@ -6872,6 +7664,5792 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "facetRefs": {
+      "cause": [
+        0
+      ],
+      "investigation": [
+        1,
+        2
+      ],
+      "remediation": [
+        3
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:rest-001",
+    "question": "Diagnose HTTP 413 Payload Too Large / Request Entity Too Large",
+    "variations": [
+      "What possible causes and checks apply to HTTP 413 Payload Too Large / Request Entity Too Large?",
+      "How can I investigate HTTP 413 Payload Too Large / Request Entity Too Large?",
+      "Explain the troubleshooting guidance for HTTP 413 Payload Too Large / Request Entity Too Large"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "HTTP 413 Payload Too Large / Request Entity Too Large",
+      "413 Payload Too Large",
+      "request entity too large",
+      "PayloadTooLargeError: request entity too large"
+    ],
+    "technologies": [
+      "Express",
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "rest-001",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 21,
+        "contentHash": "5fbb7e3dbac1bb5ccdf2b4666d48b2d46fae9269ab94a9035f05b7cc7118788e"
+      },
+      {
+        "parentRecordId": "rest-001",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 24,
+        "contentHash": "030a8fdf037ae676398dabf81c63a551998d77099b5ebae1c05c325c2b7506b3"
+      },
+      {
+        "parentRecordId": "rest-001",
+        "field": "symptoms",
+        "index": 2,
+        "start": 0,
+        "end": 46,
+        "contentHash": "71cbf92a594a14e1497083b231041ff969bdf4a514b759491bc3d276434855ec"
+      },
+      {
+        "parentRecordId": "rest-001",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 82,
+        "contentHash": "32de22b190e98d4e74c94be26ae44cb9fe5fc4a46144c5f72e476c1d747e7d83"
+      },
+      {
+        "parentRecordId": "rest-001",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 68,
+        "contentHash": "9c13bdc655d4832a39a62cbe41f8901615aa8e102a646d0b3e46a14c78f73a54"
+      },
+      {
+        "parentRecordId": "rest-001",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 48,
+        "contentHash": "a2af1ec3cca6c272ee618d603d92675ecf014adf32f6b4f5fdf3bcb33e4959a8"
+      },
+      {
+        "parentRecordId": "rest-001",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 72,
+        "contentHash": "1309d83ad2b2cde12f6c2c61ed2a2293aa613f0ca29371981864ebe92c011fb7"
+      },
+      {
+        "parentRecordId": "rest-001",
+        "field": "investigationSteps",
+        "index": 2,
+        "start": 0,
+        "end": 56,
+        "contentHash": "fd370838dd0fff10f963f3775812c4da5889139989c727f5f4231ea7399250ac"
+      },
+      {
+        "parentRecordId": "rest-001",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 112,
+        "contentHash": "7458eea3c7152e223943d5fe2322f30cd1bb29d480acf76d3cce01ca5e9439da"
+      },
+      {
+        "parentRecordId": "rest-001",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 161,
+        "contentHash": "b5fa0e99acb46da784e8e8fd449b4fc16f884087f0f697ca4a79631ff57909ea"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1,
+        2
+      ],
+      "cause": [
+        3,
+        4
+      ],
+      "investigation": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "remediation": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:rest-002",
+    "question": "Diagnose Non-Idempotent Retry Storms & Duplicate Side Effects",
+    "variations": [
+      "What possible causes and checks apply to Non-Idempotent Retry Storms & Duplicate Side Effects?",
+      "How can I investigate Non-Idempotent Retry Storms & Duplicate Side Effects?",
+      "Explain the troubleshooting guidance for Non-Idempotent Retry Storms & Duplicate Side Effects"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Non-Idempotent Retry Storms & Duplicate Side Effects",
+      "Duplicate payment charges",
+      "Multiple database records created from single user click",
+      "Unique constraint violation on retried POST"
+    ],
+    "technologies": [
+      "Express"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "rest-002",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 25,
+        "contentHash": "0ebce3ca737ed8d8295a4a79b0cc1e6a64745992f1ee36d0ef2650ed2b1f189c"
+      },
+      {
+        "parentRecordId": "rest-002",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 56,
+        "contentHash": "059ccd278d71e77febe2c5a62028f81e31f312b287a2d11001f91b285f37cc42"
+      },
+      {
+        "parentRecordId": "rest-002",
+        "field": "symptoms",
+        "index": 2,
+        "start": 0,
+        "end": 43,
+        "contentHash": "0ddc2b40068d034ba8ea9ef530f241261ea5f0104a005b053cc27caedba129c7"
+      },
+      {
+        "parentRecordId": "rest-002",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 83,
+        "contentHash": "12de876227fa7279b2964e716c511af61c0b0cac5907ff13dcbf8cbd0563ba65"
+      },
+      {
+        "parentRecordId": "rest-002",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 76,
+        "contentHash": "602f47bdcb8b10fb3eb3a3a8eaf7d584e9dfb3e0115e838c0c5e90c8e2e93835"
+      },
+      {
+        "parentRecordId": "rest-002",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 80,
+        "contentHash": "0d97982cc1428801e66aea6b2ee6947c435c8955f098fca0b81bc0b229ee0327"
+      },
+      {
+        "parentRecordId": "rest-002",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 89,
+        "contentHash": "30ee70fe028db654c1435820010e42ca2d1639ebd46aad3c42e7a2393127c93b"
+      },
+      {
+        "parentRecordId": "rest-002",
+        "field": "investigationSteps",
+        "index": 2,
+        "start": 0,
+        "end": 56,
+        "contentHash": "b5b0548d27b09b65ddee6efd6f43fe11db5eacb21863f6161294ccda75538174"
+      },
+      {
+        "parentRecordId": "rest-002",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 132,
+        "contentHash": "8652a68bc8385c8d62223ebf126c6b2e59dff9f1dbe668c9e54f7006de1df3c0"
+      },
+      {
+        "parentRecordId": "rest-002",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 216,
+        "contentHash": "dcce1538f198c6e720f77561db900296e0bc10303971e9b0f14e6f6a0b330672"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1,
+        2
+      ],
+      "cause": [
+        3,
+        4
+      ],
+      "investigation": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "remediation": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:auth-005",
+    "question": "Diagnose JWT Token Signature Verification Failure / Secret Mismatch",
+    "variations": [
+      "What possible causes and checks apply to JWT Token Signature Verification Failure / Secret Mismatch?",
+      "How can I investigate JWT Token Signature Verification Failure / Secret Mismatch?",
+      "Explain the troubleshooting guidance for JWT Token Signature Verification Failure / Secret Mismatch"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "JWT Token Signature Verification Failure / Secret Mismatch",
+      "JsonWebTokenError: invalid signature",
+      "jwt signature is invalid",
+      "401 Unauthorized token verification failed",
+      "jwt verification failure",
+      "invalid signature",
+      "jwt malformed",
+      "jsonwebtokenerror"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "auth-005",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 36,
+        "contentHash": "3a4938a65064fa75a75654d093d43239024d843de155ae3ebc7941f4d2f53796"
+      },
+      {
+        "parentRecordId": "auth-005",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 24,
+        "contentHash": "a6eb9ec4fbe3752c84600f648edbe5cb1aebec88218ec51774b4db2b36011a88"
+      },
+      {
+        "parentRecordId": "auth-005",
+        "field": "symptoms",
+        "index": 2,
+        "start": 0,
+        "end": 42,
+        "contentHash": "1fba2dcbce6335ed6029ff3092bad8962daae448847a37c4f8487e9b45a44cb7"
+      },
+      {
+        "parentRecordId": "auth-005",
+        "field": "symptoms",
+        "index": 3,
+        "start": 0,
+        "end": 24,
+        "contentHash": "a4d8d49b57bdfb425977b550d8c076296345dd791aa2fff1f06da9991328457a"
+      },
+      {
+        "parentRecordId": "auth-005",
+        "field": "symptoms",
+        "index": 4,
+        "start": 0,
+        "end": 17,
+        "contentHash": "6e477778846eaaf90b9850a6b00165439018b8ac03b55749a1b1bd49ac1271c6"
+      },
+      {
+        "parentRecordId": "auth-005",
+        "field": "symptoms",
+        "index": 5,
+        "start": 0,
+        "end": 13,
+        "contentHash": "8e6e89679fb8a4acd7b27e96752409d8898c4656b4e1d34bdc5dee443a0003f2"
+      },
+      {
+        "parentRecordId": "auth-005",
+        "field": "symptoms",
+        "index": 6,
+        "start": 0,
+        "end": 17,
+        "contentHash": "4f55adf9a4635fe7d502ba5d893c8df12978c81308a9a09b7dedce7014a5ec28"
+      },
+      {
+        "parentRecordId": "auth-005",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 86,
+        "contentHash": "02b61997c6d629f5906265cb2299fa7a3f76fd37e74505c2bd99d673d4f03dfc"
+      },
+      {
+        "parentRecordId": "auth-005",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 54,
+        "contentHash": "1174c9d28e7b4ff2372e3619312a5d80d3a624126a2d2e8746b0caade33b26ec"
+      },
+      {
+        "parentRecordId": "auth-005",
+        "field": "commonCauses",
+        "index": 2,
+        "start": 0,
+        "end": 54,
+        "contentHash": "c97fc3e7f68480d6452b9cb52eaca161f218be0837ab8d3d92871393148fca3f"
+      },
+      {
+        "parentRecordId": "auth-005",
+        "field": "commonCauses",
+        "index": 3,
+        "start": 0,
+        "end": 25,
+        "contentHash": "4505ea85a506cf23f4c2f07c4505215367295bc158af5fc788eaabd2ae55cbc8"
+      },
+      {
+        "parentRecordId": "auth-005",
+        "field": "commonCauses",
+        "index": 4,
+        "start": 0,
+        "end": 25,
+        "contentHash": "7b994ad4684866a414e6e6e4510737d1e522305aec5e7e5ef53ed813e56456a3"
+      },
+      {
+        "parentRecordId": "auth-005",
+        "field": "commonCauses",
+        "index": 5,
+        "start": 0,
+        "end": 18,
+        "contentHash": "b185c0bf0ab9ad3a5f538509442be9993735e5447feb7800f2051564745b23a9"
+      },
+      {
+        "parentRecordId": "auth-005",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 63,
+        "contentHash": "8c178569ad118a7acee7c1c519882a96dada3d0fdf79f6d504374f7d4169b6ed"
+      },
+      {
+        "parentRecordId": "auth-005",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 117,
+        "contentHash": "f6b1d0bf605549e4b749ced31d3b5b5c13b27dcee826997602b4b86427cd1441"
+      },
+      {
+        "parentRecordId": "auth-005",
+        "field": "investigationSteps",
+        "index": 2,
+        "start": 0,
+        "end": 66,
+        "contentHash": "99331886317dd3dba7b909a3ee289f89370ae522daa4b28416d29116f287bec7"
+      },
+      {
+        "parentRecordId": "auth-005",
+        "field": "investigationSteps",
+        "index": 3,
+        "start": 0,
+        "end": 86,
+        "contentHash": "113704dd7c34ff182d3dc8925d6ef8e34a6c5cd046e6fbd1da85ceeb18a0e6cb"
+      },
+      {
+        "parentRecordId": "auth-005",
+        "field": "investigationSteps",
+        "index": 4,
+        "start": 0,
+        "end": 117,
+        "contentHash": "f6b1d0bf605549e4b749ced31d3b5b5c13b27dcee826997602b4b86427cd1441"
+      },
+      {
+        "parentRecordId": "auth-005",
+        "field": "investigationSteps",
+        "index": 5,
+        "start": 0,
+        "end": 48,
+        "contentHash": "225b2605f37199eb97bf115cbf42d71112698c0dc8aa775cfab2dcaa92dfc78a"
+      },
+      {
+        "parentRecordId": "auth-005",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 152,
+        "contentHash": "bdcaf1cc7cf86c2b2840e4a464fe2b0dbef2308c43ce28fb9abf87de9346e2f5"
+      },
+      {
+        "parentRecordId": "auth-005",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 235,
+        "contentHash": "8ccb9c0a31f6234474dc47ddf1af5e78f88a7098bd1549dc3e407f77c012347e"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "cause": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "investigation": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "remediation": [
+        20
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:auth-006",
+    "question": "Diagnose CORS Preflight (OPTIONS) 401/403 Blocking Authenticated Requests",
+    "variations": [
+      "What possible causes and checks apply to CORS Preflight (OPTIONS) 401/403 Blocking Authenticated Requests?",
+      "How can I investigate CORS Preflight (OPTIONS) 401/403 Blocking Authenticated Requests?",
+      "Explain the troubleshooting guidance for CORS Preflight (OPTIONS) 401/403 Blocking Authenticated Requests"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "CORS Preflight (OPTIONS) 401/403 Blocking Authenticated Requests",
+      "No 'Access-Control-Allow-Origin' header is present"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "auth-006",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 66,
+        "contentHash": "83303b7c475009d179264b95d18fff3bda907a1254b143d5bc37d65d8a82aa7e"
+      },
+      {
+        "parentRecordId": "auth-006",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 102,
+        "contentHash": "9a0a84dba035058c90a8c1e89e4c9deb144ab2185fc167156a5f0b615dd815bf"
+      },
+      {
+        "parentRecordId": "auth-006",
+        "field": "symptoms",
+        "index": 2,
+        "start": 0,
+        "end": 50,
+        "contentHash": "06f190fc02c334c0775f70408d9f4a222c635f4b6363f1f9aefc6d3ed78ab9e1"
+      },
+      {
+        "parentRecordId": "auth-006",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 83,
+        "contentHash": "5a725e5159516c9003f01dc7c42de880d1250a65acc63a60626b02b40fb59e34"
+      },
+      {
+        "parentRecordId": "auth-006",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 105,
+        "contentHash": "9fa3d14ce3ebebe94f1f2355f0a6284428002a237c28c29b3771047a7d21fd18"
+      },
+      {
+        "parentRecordId": "auth-006",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 65,
+        "contentHash": "b28be8476aa06971d7b6bc83d14ae225e1e9c25bf90d95474654c02d9fdf6d53"
+      },
+      {
+        "parentRecordId": "auth-006",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 83,
+        "contentHash": "e1b9dec1d30d979eab03305ca528383f5b99bcf830ffa465ad23332882004e29"
+      },
+      {
+        "parentRecordId": "auth-006",
+        "field": "investigationSteps",
+        "index": 2,
+        "start": 0,
+        "end": 62,
+        "contentHash": "4b741fc57755e310cf80c96a1e58499e396f6bca41a9cee96c3fa3241889b107"
+      },
+      {
+        "parentRecordId": "auth-006",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 125,
+        "contentHash": "f2c6efb0e0345798a0187dd4433bdce90f1ae93b3638b84b1d7a76730bcb7923"
+      },
+      {
+        "parentRecordId": "auth-006",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 161,
+        "contentHash": "1c862d7dee1126820ba64f4b0ec2ed18af51c3e4aa7975b84097ab79d26ce2fc"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1,
+        2
+      ],
+      "cause": [
+        3,
+        4
+      ],
+      "investigation": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "remediation": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:pg-001",
+    "question": "Diagnose PostgreSQL Connection Pool Exhaustion & Client Timeout",
+    "variations": [
+      "What possible causes and checks apply to PostgreSQL Connection Pool Exhaustion & Client Timeout?",
+      "How can I investigate PostgreSQL Connection Pool Exhaustion & Client Timeout?",
+      "Explain the troubleshooting guidance for PostgreSQL Connection Pool Exhaustion & Client Timeout"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "PostgreSQL Connection Pool Exhaustion & Client Timeout",
+      "error: timeout exceeded when trying to connect",
+      "pool.connect() timeout after 10000ms",
+      "connection pool exhaustion",
+      "too many connections",
+      "postgres pool timeout",
+      "db pool empty"
+    ],
+    "technologies": [
+      "PostgreSQL",
+      "Node"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "pg-001",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 46,
+        "contentHash": "e840ea30e18966d789d08a575240a60afa142c28e791df9eeaa4c9379a49a710"
+      },
+      {
+        "parentRecordId": "pg-001",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 81,
+        "contentHash": "05ef3d0edf762129a1374dc35ab1ccdf1745f231b242dc3bf9ae9cd51815b4cf"
+      },
+      {
+        "parentRecordId": "pg-001",
+        "field": "symptoms",
+        "index": 2,
+        "start": 0,
+        "end": 36,
+        "contentHash": "89680bb4bd549d02129bebd356835ae434634a2e5ece8f95e30b16ce8e702b81"
+      },
+      {
+        "parentRecordId": "pg-001",
+        "field": "symptoms",
+        "index": 3,
+        "start": 0,
+        "end": 26,
+        "contentHash": "08a57d21bbd8ce8b62d97ba368b46b55c5f46a0ee82b3a271730ece43facfb78"
+      },
+      {
+        "parentRecordId": "pg-001",
+        "field": "symptoms",
+        "index": 4,
+        "start": 0,
+        "end": 20,
+        "contentHash": "aa9870c355fe652143a28c6d39110c6527ace50b219576444daf66c7a2384d86"
+      },
+      {
+        "parentRecordId": "pg-001",
+        "field": "symptoms",
+        "index": 5,
+        "start": 0,
+        "end": 21,
+        "contentHash": "79344403ec4e5e4dc7f37ded41a4178f1be64045d61d016f34baec9fb63208bb"
+      },
+      {
+        "parentRecordId": "pg-001",
+        "field": "symptoms",
+        "index": 6,
+        "start": 0,
+        "end": 13,
+        "contentHash": "6227b950b7b4e90e2f13ee3586d8741653bd015d00264c55af0b81b4011d07ba"
+      },
+      {
+        "parentRecordId": "pg-001",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 103,
+        "contentHash": "b6a1b15d390df3bccffef7869c537f61a84cd0d5927df3f1dde7f064350cb4bf"
+      },
+      {
+        "parentRecordId": "pg-001",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 73,
+        "contentHash": "b066033b63da05d5996b25b7dcf032068ac30492b9bcbec92892c69621847208"
+      },
+      {
+        "parentRecordId": "pg-001",
+        "field": "commonCauses",
+        "index": 2,
+        "start": 0,
+        "end": 65,
+        "contentHash": "160336755175a737ccff9d0d6f33797a43c81ff979e6a7fd647d829303ec8443"
+      },
+      {
+        "parentRecordId": "pg-001",
+        "field": "commonCauses",
+        "index": 3,
+        "start": 0,
+        "end": 41,
+        "contentHash": "c9ae14bb8d4e9f78ebdc5c41923fced918b514670ae915d9cb4b446d6d31c2db"
+      },
+      {
+        "parentRecordId": "pg-001",
+        "field": "commonCauses",
+        "index": 4,
+        "start": 0,
+        "end": 34,
+        "contentHash": "da37d6f6f301c990c19d644180049d24381e3eadb8b7f3afef379b30d18d3117"
+      },
+      {
+        "parentRecordId": "pg-001",
+        "field": "commonCauses",
+        "index": 5,
+        "start": 0,
+        "end": 30,
+        "contentHash": "4abc34ca7eb3305937fa50582352c9f08704f0f0f914ced04f31b2f71a7dc346"
+      },
+      {
+        "parentRecordId": "pg-001",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 80,
+        "contentHash": "1431b0aeac29bd7588b81fc73ae2c1ca2ac8e68766b10ba146a1737922c40159"
+      },
+      {
+        "parentRecordId": "pg-001",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 90,
+        "contentHash": "da315c17580a2797f0ab6ad81abacd61d64236b2bc131eeb76292735211aa57c"
+      },
+      {
+        "parentRecordId": "pg-001",
+        "field": "investigationSteps",
+        "index": 2,
+        "start": 0,
+        "end": 56,
+        "contentHash": "2d687e11daeea8597c1195520696b142a4567ac13b50383acd4a108dd33ce40d"
+      },
+      {
+        "parentRecordId": "pg-001",
+        "field": "investigationSteps",
+        "index": 3,
+        "start": 0,
+        "end": 37,
+        "contentHash": "893c6b4626907c3e2c5f3efc164015ddd1eb5c601ff2b213a90c3d98c39d7243"
+      },
+      {
+        "parentRecordId": "pg-001",
+        "field": "investigationSteps",
+        "index": 4,
+        "start": 0,
+        "end": 30,
+        "contentHash": "dc00dacae5253df0a4a935a4d39b3cc0870d4f439872f7f3a884049538bf65e1"
+      },
+      {
+        "parentRecordId": "pg-001",
+        "field": "investigationSteps",
+        "index": 5,
+        "start": 0,
+        "end": 60,
+        "contentHash": "be8b0780b0abd0308df897a8c44ea7bf69a59c6df265212292f3faa1cbc5848f"
+      },
+      {
+        "parentRecordId": "pg-001",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 167,
+        "contentHash": "ff9c8d29aebd26502be109cc62e237c995a0f9fc0251df8ab2197dd885ce1003"
+      },
+      {
+        "parentRecordId": "pg-001",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 157,
+        "contentHash": "2df8033bf33056d73eb9023de22d08dbc63807a47a941065d22ca18274d115c4"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "cause": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "investigation": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "remediation": [
+        20
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:pg-003",
+    "question": "Diagnose PostgreSQL DNS Resolution & SSL SNI Failure (ENOTFOUND / Servername)",
+    "variations": [
+      "What possible causes and checks apply to PostgreSQL DNS Resolution & SSL SNI Failure (ENOTFOUND / Servername)?",
+      "How can I investigate PostgreSQL DNS Resolution & SSL SNI Failure (ENOTFOUND / Servername)?",
+      "Explain the troubleshooting guidance for PostgreSQL DNS Resolution & SSL SNI Failure (ENOTFOUND / Servername)"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "PostgreSQL DNS Resolution & SSL SNI Failure (ENOTFOUND / Servername)",
+      "getaddrinfo ENOTFOUND *.aws.neon.tech",
+      "SSL error: certificate verify failed / Hostname mismatch",
+      "Connection terminated unexpectedly during SSL handshake"
+    ],
+    "technologies": [
+      "PostgreSQL",
+      "Node",
+      "DNS",
+      "TLS"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "pg-003",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 37,
+        "contentHash": "5bfdb5b5eebb799b82d314082901e870d831cd6f1e879eb9216e031135471622"
+      },
+      {
+        "parentRecordId": "pg-003",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 56,
+        "contentHash": "d0e0bcadefd55daa3e214cefea83a592ae62d4a671b9e9b31e2b31ea590324ab"
+      },
+      {
+        "parentRecordId": "pg-003",
+        "field": "symptoms",
+        "index": 2,
+        "start": 0,
+        "end": 55,
+        "contentHash": "793f566f0b8b75e9aee27c6a7e1c3c142bcf93c60c109714b5b870528a753774"
+      },
+      {
+        "parentRecordId": "pg-003",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 50,
+        "contentHash": "6590e823f4ae72d47b3237063abbd05fb01e68c81688f6d77b6ae651734fe140"
+      },
+      {
+        "parentRecordId": "pg-003",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 73,
+        "contentHash": "09c659873d4a6e908fbdac0f4a1b1e64a9ab56c432426198b6fe93cad74cf6a5"
+      },
+      {
+        "parentRecordId": "pg-003",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 49,
+        "contentHash": "2d136873abb47d2785f34d2f81347d6d3162e71b58ed4612b47945a672b94ce6"
+      },
+      {
+        "parentRecordId": "pg-003",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 83,
+        "contentHash": "f424d4889ce00f53d383a0d9fe9d64ef528e7f9af5edc0a77c1316225f79eb67"
+      },
+      {
+        "parentRecordId": "pg-003",
+        "field": "investigationSteps",
+        "index": 2,
+        "start": 0,
+        "end": 55,
+        "contentHash": "0886b01725ea297dc98a9277f5215a7eeef97940ff7c8e8b5e3abb686fe7e2a8"
+      },
+      {
+        "parentRecordId": "pg-003",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 164,
+        "contentHash": "7e2248cd423d2181b45a857e9f447e8bbba0874870307345c49e5bb6a761c386"
+      },
+      {
+        "parentRecordId": "pg-003",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 175,
+        "contentHash": "2700c2dcc69117bd2008ab4eca3f9f2d8a17ce3ec256cc56f787ec7bd4597fda"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1,
+        2
+      ],
+      "cause": [
+        3,
+        4
+      ],
+      "investigation": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "remediation": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:redis-001",
+    "question": "Diagnose Redis Connection Refused / Command Timeout / ECONNREFUSED",
+    "variations": [
+      "What possible causes and checks apply to Redis Connection Refused / Command Timeout / ECONNREFUSED?",
+      "How can I investigate Redis Connection Refused / Command Timeout / ECONNREFUSED?",
+      "Explain the troubleshooting guidance for Redis Connection Refused / Command Timeout / ECONNREFUSED"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Redis Connection Refused / Command Timeout / ECONNREFUSED",
+      "Error: connect ECONNREFUSED 127.0.0.1:6379",
+      "Command timed out after 5000ms",
+      "Redis connection is not open (enableOfflineQueue is false)"
+    ],
+    "technologies": [
+      "Redis"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "redis-001",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 42,
+        "contentHash": "9b2d41f618eb2be371ccfe0c6880e6127f74bb7aaa86b87441d218051d93285f"
+      },
+      {
+        "parentRecordId": "redis-001",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 30,
+        "contentHash": "1bfa818abe41a78e8eb138dfbd16b45770ad737334c3da9343a0a2ec4f20027c"
+      },
+      {
+        "parentRecordId": "redis-001",
+        "field": "symptoms",
+        "index": 2,
+        "start": 0,
+        "end": 58,
+        "contentHash": "3ea897791fcae29b557c04ee8a94ce4517a3399514e45ea72d9b8dcb6ddf2f17"
+      },
+      {
+        "parentRecordId": "redis-001",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 61,
+        "contentHash": "cce342bac2034e9d79615b9e022176fda6dda84507bf3f00f139c8d17fec268d"
+      },
+      {
+        "parentRecordId": "redis-001",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 104,
+        "contentHash": "45b06c0e47c1d6191c7dd08ddb5f017aa3f37783a5ed5bf65a614fb9ac5ae807"
+      },
+      {
+        "parentRecordId": "redis-001",
+        "field": "commonCauses",
+        "index": 2,
+        "start": 0,
+        "end": 53,
+        "contentHash": "1e637cc58cb1241a8e5cb74e2f69e3e5181ae378cd0fae7df880f6bc2fa98d47"
+      },
+      {
+        "parentRecordId": "redis-001",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 61,
+        "contentHash": "885676be37a43d01def36618cb1a952176a5c0e68f6a2bb8e25e2738775d539b"
+      },
+      {
+        "parentRecordId": "redis-001",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 80,
+        "contentHash": "5c1a21357867d5ead19f4aee53ddd24dc9efd827a054b15fc144123d30696267"
+      },
+      {
+        "parentRecordId": "redis-001",
+        "field": "investigationSteps",
+        "index": 2,
+        "start": 0,
+        "end": 77,
+        "contentHash": "a26c0c1e15336e682738dea97b7065e3609cb61438523a07ead39c1cadda2143"
+      },
+      {
+        "parentRecordId": "redis-001",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 115,
+        "contentHash": "6f836bfe42830142248667851bdd6458c9957c16f927648d6f2c5f4e98a09de9"
+      },
+      {
+        "parentRecordId": "redis-001",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 153,
+        "contentHash": "069a40cc975092879df16dfe31439f702b1b0d3aa7ede06b8cfe20dd0bba14ce"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1,
+        2
+      ],
+      "cause": [
+        3,
+        4,
+        5
+      ],
+      "investigation": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "remediation": [
+        10
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:redis-002",
+    "question": "Diagnose Cache Stampede / Thundering Herd on TTL Expiration",
+    "variations": [
+      "What possible causes and checks apply to Cache Stampede / Thundering Herd on TTL Expiration?",
+      "How can I investigate Cache Stampede / Thundering Herd on TTL Expiration?",
+      "Explain the troubleshooting guidance for Cache Stampede / Thundering Herd on TTL Expiration"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Cache Stampede / Thundering Herd on TTL Expiration",
+      "Spike in API latency for popular endpoint every hour",
+      "Cascading timeouts across backend microservices"
+    ],
+    "technologies": [
+      "Redis"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "redis-002",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 60,
+        "contentHash": "6197e7a0d6fe9cf653447849406ccc3df12d8341ab87ef5bc5ffad0fb9f5d41b"
+      },
+      {
+        "parentRecordId": "redis-002",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 52,
+        "contentHash": "5b72115b50b6e739189665d6d4005c8781a806466e5c8d89bb6a2b2a98c483c4"
+      },
+      {
+        "parentRecordId": "redis-002",
+        "field": "symptoms",
+        "index": 2,
+        "start": 0,
+        "end": 47,
+        "contentHash": "11ad34393d1a14463434975197f7e8c59caeba7c1fafa631ef20e783433256ca"
+      },
+      {
+        "parentRecordId": "redis-002",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 123,
+        "contentHash": "14ef1313dc06854e31bf3a437b075356e57da56f92d12a5682e4b18b46fe250a"
+      },
+      {
+        "parentRecordId": "redis-002",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 81,
+        "contentHash": "87286f40d283a60f3cf3b75ea1c776768593ab4884b5ff3df86e66cfc0416e10"
+      },
+      {
+        "parentRecordId": "redis-002",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 66,
+        "contentHash": "5bdbc45f69a16ed784949138fc7a9241fa813d70fc1c37e18a73e80b114bce8f"
+      },
+      {
+        "parentRecordId": "redis-002",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 58,
+        "contentHash": "f2584d0a1ca7e6b2faa075692895ed85454877314ef42fd5295da6e565fa0bcb"
+      },
+      {
+        "parentRecordId": "redis-002",
+        "field": "investigationSteps",
+        "index": 2,
+        "start": 0,
+        "end": 52,
+        "contentHash": "8b282c37be5030f28d783cf3325e5ff9377f017065ec0110477eb5feee4a985c"
+      },
+      {
+        "parentRecordId": "redis-002",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 122,
+        "contentHash": "38fcb6d16e8bd25fd131ba8a68dd6234d9177ea36b470e5b5428190d5683481b"
+      },
+      {
+        "parentRecordId": "redis-002",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 204,
+        "contentHash": "b1dcecba6f59d61e03a79368d57ac8b50fc3afb73977ddc81b1c6f3eea07c4a0"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1,
+        2
+      ],
+      "cause": [
+        3,
+        4
+      ],
+      "investigation": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "remediation": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:mongo-001",
+    "question": "Diagnose MongoDB Write Concern Timeout / Buffering Timed Out",
+    "variations": [
+      "What possible causes and checks apply to MongoDB Write Concern Timeout / Buffering Timed Out?",
+      "How can I investigate MongoDB Write Concern Timeout / Buffering Timed Out?",
+      "Explain the troubleshooting guidance for MongoDB Write Concern Timeout / Buffering Timed Out"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "MongoDB Write Concern Timeout / Buffering Timed Out",
+      "MongoServerError: waiting for replication timed out",
+      "wtimeout exceeded"
+    ],
+    "technologies": [
+      "MongoDB"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "mongo-001",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 78,
+        "contentHash": "b62e91acbde1bd1d23e89f82d3a4fe48114b4cfd5914b0b062d37c5cbe13d67a"
+      },
+      {
+        "parentRecordId": "mongo-001",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 51,
+        "contentHash": "8aa289200fa57db11ab2a9ad10516737dfa657fbc92514b8b9f08ac159ce7a52"
+      },
+      {
+        "parentRecordId": "mongo-001",
+        "field": "symptoms",
+        "index": 2,
+        "start": 0,
+        "end": 17,
+        "contentHash": "14b069831c382869ef0b0d6fc72633ee74d898ba1e228c8d76ceadcef5652b7f"
+      },
+      {
+        "parentRecordId": "mongo-001",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 72,
+        "contentHash": "e19f7aba4792c617dd4d7b0c4235afd9e2762315af69d68344978458bb30b492"
+      },
+      {
+        "parentRecordId": "mongo-001",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 83,
+        "contentHash": "06a5a0fefce1299ba15b408de4e7125882b333d0aad7d644432a7ae36210b1ab"
+      },
+      {
+        "parentRecordId": "mongo-001",
+        "field": "commonCauses",
+        "index": 2,
+        "start": 0,
+        "end": 61,
+        "contentHash": "025d5e0c22675979adae18d65bdbc7e0822bf1bd0bef8c0dd2de158354ae76c8"
+      },
+      {
+        "parentRecordId": "mongo-001",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 81,
+        "contentHash": "a248053cd2ec017fb37f01eb18ad506b9fa35bb9b1fb4d12421bdb04039e286c"
+      },
+      {
+        "parentRecordId": "mongo-001",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 52,
+        "contentHash": "63d1bcfd1dcca28bb2e8911cbef9cb4c102a230c25f80d4ab631af46383e6fd2"
+      },
+      {
+        "parentRecordId": "mongo-001",
+        "field": "investigationSteps",
+        "index": 2,
+        "start": 0,
+        "end": 76,
+        "contentHash": "9a0e43b9a10d0e228543bec425a1791e6305ab3fa9f100a997bdfb16c0f47fe2"
+      },
+      {
+        "parentRecordId": "mongo-001",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 126,
+        "contentHash": "eec28f80a9da31340dc9a58bcc62e615394300f9fca12616a698a8bb1c27f61c"
+      },
+      {
+        "parentRecordId": "mongo-001",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 142,
+        "contentHash": "aa8c275e84e640a7b92f9d81ad1f1cd8392f9306e374fc352a0a42253301114b"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1,
+        2
+      ],
+      "cause": [
+        3,
+        4,
+        5
+      ],
+      "investigation": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "remediation": [
+        10
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:node-001",
+    "question": "Diagnose Node.js Event Loop Lag & CPU-Bound Blocking Operations",
+    "variations": [
+      "What possible causes and checks apply to Node.js Event Loop Lag & CPU-Bound Blocking Operations?",
+      "How can I investigate Node.js Event Loop Lag & CPU-Bound Blocking Operations?",
+      "Explain the troubleshooting guidance for Node.js Event Loop Lag & CPU-Bound Blocking Operations"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Node.js Event Loop Lag & CPU-Bound Blocking Operations",
+      "High API latency under load despite low database latency",
+      "Heartbeat/Health check timeouts during request processing",
+      "WebSocket ping timeouts"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "node-001",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 56,
+        "contentHash": "6a3d70abba1800f68b46a0103cae328d2c19cee74d7b779ec1e9e03cc859cdc6"
+      },
+      {
+        "parentRecordId": "node-001",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 57,
+        "contentHash": "08f1b883a93618cf9aa189282034fc7374117ad4b7f7943e9b7a2d7a534ae7bc"
+      },
+      {
+        "parentRecordId": "node-001",
+        "field": "symptoms",
+        "index": 2,
+        "start": 0,
+        "end": 23,
+        "contentHash": "e70b8662a95b4c750db7e516e84f9ed7d6413a922e08bd1a364f35585e6cb49e"
+      },
+      {
+        "parentRecordId": "node-001",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 157,
+        "contentHash": "b377cdb282d6141454d77063ee9db88faffcd5a068881339f591e4cc636a0cb7"
+      },
+      {
+        "parentRecordId": "node-001",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 67,
+        "contentHash": "6f921a0454768240142c6202c592fbccdfded664dc7a8d2c206adb6dcd48ec25"
+      },
+      {
+        "parentRecordId": "node-001",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 65,
+        "contentHash": "a017b146a3cdc3785ec58a4a3c563da5bef10f7ebac170864bfb4668d1668292"
+      },
+      {
+        "parentRecordId": "node-001",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 69,
+        "contentHash": "933e49067bfea4faca4e7e4951d9c4bdca4a38868ac881fcbef8972f456a0cda"
+      },
+      {
+        "parentRecordId": "node-001",
+        "field": "investigationSteps",
+        "index": 2,
+        "start": 0,
+        "end": 76,
+        "contentHash": "33f957ca2afff5bfeaaf5f64de7c850e25b7c8c845462da4a0938f8bb1f63abc"
+      },
+      {
+        "parentRecordId": "node-001",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 114,
+        "contentHash": "105aa5272ec836ba9ca5e0ee6a4295a4fce904ea2b0af66dd1715aca1d50e38a"
+      },
+      {
+        "parentRecordId": "node-001",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 157,
+        "contentHash": "28522dd898da01de9094126f06d28721e9c1ee80566b3d0b2e596c914d35acc6"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1,
+        2
+      ],
+      "cause": [
+        3,
+        4
+      ],
+      "investigation": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "remediation": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:node-002",
+    "question": "Diagnose Process Heap Out of Memory (OOM) & Garbage Collection Thrashing",
+    "variations": [
+      "What possible causes and checks apply to Process Heap Out of Memory (OOM) & Garbage Collection Thrashing?",
+      "How can I investigate Process Heap Out of Memory (OOM) & Garbage Collection Thrashing?",
+      "Explain the troubleshooting guidance for Process Heap Out of Memory (OOM) & Garbage Collection Thrashing"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Process Heap Out of Memory (OOM) & Garbage Collection Thrashing",
+      "Container killed with Exit Code 137 (OOMKilled)"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "node-002",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 104,
+        "contentHash": "dedc1bcafc7bef7669e068961090a000c365f7e03d04ae3bcbddfbcd4dc10c84"
+      },
+      {
+        "parentRecordId": "node-002",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 47,
+        "contentHash": "15aa346ff2830bf7cbf10838148d7881a0ef19cbc25abcd0f910622a4bc9b93f"
+      },
+      {
+        "parentRecordId": "node-002",
+        "field": "symptoms",
+        "index": 2,
+        "start": 0,
+        "end": 68,
+        "contentHash": "8dc20f798780eaf5d90e460ff879c0604d96c03ebfcc49f1c5687304aa980bb8"
+      },
+      {
+        "parentRecordId": "node-002",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 57,
+        "contentHash": "2b2850bca0025252f5446f6bb129bfc92cd32175b88eaced5102c586e991e95a"
+      },
+      {
+        "parentRecordId": "node-002",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 85,
+        "contentHash": "03be4dfa00d24283e5decae5492c814ce8313bf9b41288035aa0b3c29de0e78c"
+      },
+      {
+        "parentRecordId": "node-002",
+        "field": "commonCauses",
+        "index": 2,
+        "start": 0,
+        "end": 43,
+        "contentHash": "22d39f88af0dd681ef24eca06debb0f9ab44a1b717c8a6cc359a07c51e903070"
+      },
+      {
+        "parentRecordId": "node-002",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 92,
+        "contentHash": "8be94ca08ff10634bbf5bdc6efe7143fc782c3c46217bfe8af5d2054963b3f06"
+      },
+      {
+        "parentRecordId": "node-002",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 79,
+        "contentHash": "3c6b0590fbd98b8096b680aba29c9610c1eb83e43da10d84f25f0dee178ef717"
+      },
+      {
+        "parentRecordId": "node-002",
+        "field": "investigationSteps",
+        "index": 2,
+        "start": 0,
+        "end": 48,
+        "contentHash": "3d3c3779b1973599040fc6150de7ca55d88b7dbe03928cd0a80c5568aa9ede7f"
+      },
+      {
+        "parentRecordId": "node-002",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 139,
+        "contentHash": "9165730fb8955ea3837d046463b7b44b9653e6284e3bc6fd680e3a84d0730e53"
+      },
+      {
+        "parentRecordId": "node-002",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 194,
+        "contentHash": "ab7b3068ff07c2364354cfbdbbbad735a8a6b87bddbc5be3d9225ed54eb7088e"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1,
+        2
+      ],
+      "cause": [
+        3,
+        4,
+        5
+      ],
+      "investigation": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "remediation": [
+        10
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:async-001",
+    "question": "Diagnose Unhandled Promise Rejections in Background Tasks & Process Crash",
+    "variations": [
+      "What possible causes and checks apply to Unhandled Promise Rejections in Background Tasks & Process Crash?",
+      "How can I investigate Unhandled Promise Rejections in Background Tasks & Process Crash?",
+      "Explain the troubleshooting guidance for Unhandled Promise Rejections in Background Tasks & Process Crash"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Unhandled Promise Rejections in Background Tasks & Process Crash",
+      "Uncaught exception inside async function",
+      "unhandled promise rejection",
+      "unhandledrejection",
+      "unhandled rejection"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "async-001",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 61,
+        "contentHash": "addd72324627a6f5d113b2ffa322237f83434298ba859187ede13bf2735292f2"
+      },
+      {
+        "parentRecordId": "async-001",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 60,
+        "contentHash": "6bba7f37a103da345239de3a8e9aeaf5a85be5d42304ac6931377a6e4cdb36cb"
+      },
+      {
+        "parentRecordId": "async-001",
+        "field": "symptoms",
+        "index": 2,
+        "start": 0,
+        "end": 40,
+        "contentHash": "adf6f68f7cd4c2a8f9cf1dbdb70c688fd9649b4664e54db877886c638e867bb5"
+      },
+      {
+        "parentRecordId": "async-001",
+        "field": "symptoms",
+        "index": 3,
+        "start": 0,
+        "end": 27,
+        "contentHash": "cbabd5a23230656f46936571ece462190a8a852311196a77e759dc0189c5e117"
+      },
+      {
+        "parentRecordId": "async-001",
+        "field": "symptoms",
+        "index": 4,
+        "start": 0,
+        "end": 18,
+        "contentHash": "d00c62233358e8fc46a97636861c901bb589231df55e37d8b29d848230577f77"
+      },
+      {
+        "parentRecordId": "async-001",
+        "field": "symptoms",
+        "index": 5,
+        "start": 0,
+        "end": 19,
+        "contentHash": "c98ceb0668a59f8ab3c6bdcfc39096bdd6521cccf5cc6482e470e3d608cbd91a"
+      },
+      {
+        "parentRecordId": "async-001",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 90,
+        "contentHash": "69e558581a3e25577739946c723cf2e64b1e229548c2b90e95269f1e82a1405f"
+      },
+      {
+        "parentRecordId": "async-001",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 89,
+        "contentHash": "26c6110b2ad03524be7e41e664cfa4224a285851c753485ad30125acb530863e"
+      },
+      {
+        "parentRecordId": "async-001",
+        "field": "commonCauses",
+        "index": 2,
+        "start": 0,
+        "end": 39,
+        "contentHash": "20db84ecf0475a3c88b6739713c404f9b6a442d620a75c83b2212b885c3f28a3"
+      },
+      {
+        "parentRecordId": "async-001",
+        "field": "commonCauses",
+        "index": 3,
+        "start": 0,
+        "end": 53,
+        "contentHash": "c96b576da3d499da42c8d77f954740bf00bb36181bb7fd79c6b0de65d548aa1d"
+      },
+      {
+        "parentRecordId": "async-001",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 88,
+        "contentHash": "f638ebf4074e6152d55fb1b6e84f823cfecb9b24a98aaba6ed413b8547309ba8"
+      },
+      {
+        "parentRecordId": "async-001",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 49,
+        "contentHash": "1690fa33110f58d4431c52243d20904f848c75e51d3694e0bc7f7b3be76dd43b"
+      },
+      {
+        "parentRecordId": "async-001",
+        "field": "investigationSteps",
+        "index": 2,
+        "start": 0,
+        "end": 57,
+        "contentHash": "df6c1ce22367130034bd3d644848bcf0dfb0382ea3fe5b2b31b4a2368d8f4a50"
+      },
+      {
+        "parentRecordId": "async-001",
+        "field": "investigationSteps",
+        "index": 3,
+        "start": 0,
+        "end": 40,
+        "contentHash": "5e06dc248c56ac96293165a492939226596878c49e0ecc3ec0630c4108dae5b7"
+      },
+      {
+        "parentRecordId": "async-001",
+        "field": "investigationSteps",
+        "index": 4,
+        "start": 0,
+        "end": 69,
+        "contentHash": "27e184aa34e1f6562a57f7a43727a7461cbad15e2a00159369c4375f2a1f6916"
+      },
+      {
+        "parentRecordId": "async-001",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 130,
+        "contentHash": "0adf927b4432d2dac398a1485ff5597122058dd8313e7a5abf636db9f5deff76"
+      },
+      {
+        "parentRecordId": "async-001",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 196,
+        "contentHash": "1969b49e417ed8ca29c70360b594edd4d3cd97a17947856b589ee7a9d05805a9"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cause": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "investigation": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remediation": [
+        16
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:async-002",
+    "question": "Diagnose Concurrent Async State Mutation Race Conditions",
+    "variations": [
+      "What possible causes and checks apply to Concurrent Async State Mutation Race Conditions?",
+      "How can I investigate Concurrent Async State Mutation Race Conditions?",
+      "Explain the troubleshooting guidance for Concurrent Async State Mutation Race Conditions"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Concurrent Async State Mutation Race Conditions",
+      "Inventory count negative despite check",
+      "Account balance overwritten by concurrent transaction",
+      "Lost updates in read-modify-write workflows"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "async-002",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 38,
+        "contentHash": "6bea8f72e345bc14deb5f15e80827d564b99132c4ef95832c26266ae9dd4cfe5"
+      },
+      {
+        "parentRecordId": "async-002",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 53,
+        "contentHash": "6c9dacd4abbe450c02f452b108659133f56a1ca0864b657491facbb6d050de57"
+      },
+      {
+        "parentRecordId": "async-002",
+        "field": "symptoms",
+        "index": 2,
+        "start": 0,
+        "end": 43,
+        "contentHash": "193db206f26be10a6bb58d82ace668dbbec9feee2d950926447305633e31a105"
+      },
+      {
+        "parentRecordId": "async-002",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 111,
+        "contentHash": "f443cd8e03a0a80f857af7a97815996974e25521fb065f9af915fbb016b01fb4"
+      },
+      {
+        "parentRecordId": "async-002",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 68,
+        "contentHash": "b7b363e3372a90996fe9bcee5aa6e85358d1cdf0c8b6e4015210acf93b62691f"
+      },
+      {
+        "parentRecordId": "async-002",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 67,
+        "contentHash": "b20f5153456c96241a613643b634709a5bdcc42c068c246cca1da9a0cd9710bb"
+      },
+      {
+        "parentRecordId": "async-002",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 65,
+        "contentHash": "02a2cbf0846610f07e428ff6db20a04ca31d25a8a6217a6b5dda85e08fd2116a"
+      },
+      {
+        "parentRecordId": "async-002",
+        "field": "investigationSteps",
+        "index": 2,
+        "start": 0,
+        "end": 73,
+        "contentHash": "83de102811c2f899c52766d0a4e9d09ab181ba5f445deaf1dd3e4e01e743ea79"
+      },
+      {
+        "parentRecordId": "async-002",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 135,
+        "contentHash": "837a4cdb7b4b6d985666ba0a7f9261c4d2ad0211390b27b42a057cfa2457c6f1"
+      },
+      {
+        "parentRecordId": "async-002",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 177,
+        "contentHash": "7f0cf3a9b2b161da3bdd444c633be14fc7ea77b3c7c4353a71d4bd1be399f496"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1,
+        2
+      ],
+      "cause": [
+        3,
+        4
+      ],
+      "investigation": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "remediation": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:net-001",
+    "question": "Diagnose ECONNRESET / Socket Hang Up on Upstream HTTP Service",
+    "variations": [
+      "What possible causes and checks apply to ECONNRESET / Socket Hang Up on Upstream HTTP Service?",
+      "How can I investigate ECONNRESET / Socket Hang Up on Upstream HTTP Service?",
+      "Explain the troubleshooting guidance for ECONNRESET / Socket Hang Up on Upstream HTTP Service"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "ECONNRESET / Socket Hang Up on Upstream HTTP Service",
+      "Error: socket hang up",
+      "FetchError: request to ... failed, reason: read ECONNRESET",
+      "502 Bad Gateway / 504 Gateway Timeout"
+    ],
+    "technologies": [
+      "Node",
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "net-001",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 21,
+        "contentHash": "123a5b715129da06aa06cee1907dd5cab6eda382bd11ac2a4339e13247ab524b"
+      },
+      {
+        "parentRecordId": "net-001",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 58,
+        "contentHash": "3158008f31d112973ebcbd969e6843f750160fe0ed87433ebfef99ccdafce1e0"
+      },
+      {
+        "parentRecordId": "net-001",
+        "field": "symptoms",
+        "index": 2,
+        "start": 0,
+        "end": 37,
+        "contentHash": "e1cd437351a9d2f0ce3bb04a5f81282d63ded5591c21c95d20a80dc64178a45c"
+      },
+      {
+        "parentRecordId": "net-001",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 113,
+        "contentHash": "e4b72d0217928664b27345a2ea10c522a147222b5cf67ab9191a1fe21cb4de66"
+      },
+      {
+        "parentRecordId": "net-001",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 66,
+        "contentHash": "07dec2c153a7d1af74012e4fc156bdf40ce6919a634598da7a9948cc219889e6"
+      },
+      {
+        "parentRecordId": "net-001",
+        "field": "commonCauses",
+        "index": 2,
+        "start": 0,
+        "end": 97,
+        "contentHash": "6f905cf60a3f95130a996bb314ee6ebd068b6d25f97260a608e0932ca4e6660e"
+      },
+      {
+        "parentRecordId": "net-001",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 65,
+        "contentHash": "33c191af7bb9092eb52fbb86a4ad1fb529d2627ab6bab1123d63e63ecbb871e7"
+      },
+      {
+        "parentRecordId": "net-001",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 55,
+        "contentHash": "49f9bcc968d6f732e82b06c9a09123999335ffc35837f143f87a8a6ffcc92443"
+      },
+      {
+        "parentRecordId": "net-001",
+        "field": "investigationSteps",
+        "index": 2,
+        "start": 0,
+        "end": 104,
+        "contentHash": "e3bb257ea823ea0c95fb2602dc00595dbe7cfa5d3355489c16439f37f406cb9c"
+      },
+      {
+        "parentRecordId": "net-001",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 107,
+        "contentHash": "9a4cc41dc8bd0954cd9684afafa5ffde26dbcf21abb8e9ab8e3190f024df317d"
+      },
+      {
+        "parentRecordId": "net-001",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 167,
+        "contentHash": "dc7001d734904d19e53f63064cb390d990fbf71d7ba37f4150ac54311e6dcd72"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1,
+        2
+      ],
+      "cause": [
+        3,
+        4,
+        5
+      ],
+      "investigation": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "remediation": [
+        10
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:docker-001",
+    "question": "Diagnose Container Exit Code 137 (OOMKilled) & Memory Limit Exceeded",
+    "variations": [
+      "What possible causes and checks apply to Container Exit Code 137 (OOMKilled) & Memory Limit Exceeded?",
+      "How can I investigate Container Exit Code 137 (OOMKilled) & Memory Limit Exceeded?",
+      "Explain the troubleshooting guidance for Container Exit Code 137 (OOMKilled) & Memory Limit Exceeded"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Container Exit Code 137 (OOMKilled) & Memory Limit Exceeded",
+      "Container exited with code 137",
+      "Kubernetes pod terminating with reason OOMKilled"
+    ],
+    "technologies": [
+      "Docker"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "docker-001",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 30,
+        "contentHash": "45bb6729d9efd5d8e3bcb9d5b21fa4f988b519fd376e800fe786ebfd2c241c50"
+      },
+      {
+        "parentRecordId": "docker-001",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 61,
+        "contentHash": "8d49e4b3e8483722a117d101f934ef9971ace1308dfa98b581cc734dab2170d9"
+      },
+      {
+        "parentRecordId": "docker-001",
+        "field": "symptoms",
+        "index": 2,
+        "start": 0,
+        "end": 48,
+        "contentHash": "7cda0513f7a1bd7ce74b409745b63d88d1786b920883e862e7d1f76ea57d63e6"
+      },
+      {
+        "parentRecordId": "docker-001",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 101,
+        "contentHash": "fbf28d14f4f1e095739196f697a667fb25828e569044f62ac3b59a9720080862"
+      },
+      {
+        "parentRecordId": "docker-001",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 120,
+        "contentHash": "254b277f08186c93a6064201427985294494803f385130e3e3dd79374e160f42"
+      },
+      {
+        "parentRecordId": "docker-001",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 92,
+        "contentHash": "f5663fec34140f072ddefe907006a086b613ce2c47e741e887a5c2f0cb7aa482"
+      },
+      {
+        "parentRecordId": "docker-001",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 44,
+        "contentHash": "725ec1dc38868b4b2f52b46705f1a303a6875ab72e0a824c858146f5c793376c"
+      },
+      {
+        "parentRecordId": "docker-001",
+        "field": "investigationSteps",
+        "index": 2,
+        "start": 0,
+        "end": 65,
+        "contentHash": "0517a86fbd4a4aba84a89682ae39c5379fbac1021245eaf012b3b8e940bbb9af"
+      },
+      {
+        "parentRecordId": "docker-001",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 112,
+        "contentHash": "9a1b701d1e0af41fc18391fb68d3731ca1189dfddeac76fb1f411c6b8c11967c"
+      },
+      {
+        "parentRecordId": "docker-001",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 200,
+        "contentHash": "81a41da05252dfae695327877b9093bc1652a7b1421061b6c38b9e2e2a56552d"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1,
+        2
+      ],
+      "cause": [
+        3,
+        4
+      ],
+      "investigation": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "remediation": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:docker-002",
+    "question": "Diagnose Docker Host Resolution Failure (Connecting to localhost inside Container)",
+    "variations": [
+      "What possible causes and checks apply to Docker Host Resolution Failure (Connecting to localhost inside Container)?",
+      "How can I investigate Docker Host Resolution Failure (Connecting to localhost inside Container)?",
+      "Explain the troubleshooting guidance for Docker Host Resolution Failure (Connecting to localhost inside Container)"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Docker Host Resolution Failure (Connecting to localhost inside Container)",
+      "connect ECONNREFUSED 127.0.0.1:5432 inside Docker container",
+      "getaddrinfo ENOTFOUND host.docker.internal",
+      "Database unreachable from containerized backend"
+    ],
+    "technologies": [
+      "Docker"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "docker-002",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 59,
+        "contentHash": "ea6653cec526baf0828362cb0e43e80a9fc6f1a2df02f80ea1dd960e29adc123"
+      },
+      {
+        "parentRecordId": "docker-002",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 42,
+        "contentHash": "adb68215780b9be0aa9e525656f8b3f956c29db0d69b2bc6a0feec9a2574db62"
+      },
+      {
+        "parentRecordId": "docker-002",
+        "field": "symptoms",
+        "index": 2,
+        "start": 0,
+        "end": 47,
+        "contentHash": "0fe20e36cfc0a85510184a3f95b22ba8ea9ac820d87b18550d0752f15c462df8"
+      },
+      {
+        "parentRecordId": "docker-002",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 138,
+        "contentHash": "712737ca265224f92cd04b0769fd56d4de21c543941f3c6c3098ea3b58538826"
+      },
+      {
+        "parentRecordId": "docker-002",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 66,
+        "contentHash": "e126c1b5dcd7019b62e3ff1ccd25f74821aae577150257ca9427fed148e3e63a"
+      },
+      {
+        "parentRecordId": "docker-002",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 61,
+        "contentHash": "464d2fd5247735ea1a7a8aef02915d7ea1d6d41cda56cc412170f6cf82238de3"
+      },
+      {
+        "parentRecordId": "docker-002",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 58,
+        "contentHash": "784e498c574d33d06bac4bbe29c88c2cd9b52d046d16b1b845a53389c8d5075c"
+      },
+      {
+        "parentRecordId": "docker-002",
+        "field": "investigationSteps",
+        "index": 2,
+        "start": 0,
+        "end": 68,
+        "contentHash": "a3785b97487370c3fc018bc9ce4760195c3050c62d13599f249854529bd8ca89"
+      },
+      {
+        "parentRecordId": "docker-002",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 126,
+        "contentHash": "1193dba628cd662b3fbaa3ccfd8731e443c774120e152d6204d05fffe4128347"
+      },
+      {
+        "parentRecordId": "docker-002",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 163,
+        "contentHash": "3b8918b62decf7763394f56377c2c3c41e7d1849032b292529c70ad684d875c6"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1,
+        2
+      ],
+      "cause": [
+        3,
+        4
+      ],
+      "investigation": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "remediation": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:ws-001",
+    "question": "Diagnose WebSocket Connection Drops & Heartbeat Timeout (Silent Disconnect)",
+    "variations": [
+      "What possible causes and checks apply to WebSocket Connection Drops & Heartbeat Timeout (Silent Disconnect)?",
+      "How can I investigate WebSocket Connection Drops & Heartbeat Timeout (Silent Disconnect)?",
+      "Explain the troubleshooting guidance for WebSocket Connection Drops & Heartbeat Timeout (Silent Disconnect)"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "WebSocket Connection Drops & Heartbeat Timeout (Silent Disconnect)",
+      "WebSocket is closed before the connection is established",
+      "WebSocket connection to 'ws://...' failed",
+      "Client stays connected in UI but receives no live events"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ws-001",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 56,
+        "contentHash": "3999348067d0520a7b330c57e9d8539d86a6538e100245e99ecbdc8a8b1e0eca"
+      },
+      {
+        "parentRecordId": "ws-001",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 41,
+        "contentHash": "e466eeb196ca0fbd44f14999707d3e0885a77391481d7bce83dba714fd5ccd4a"
+      },
+      {
+        "parentRecordId": "ws-001",
+        "field": "symptoms",
+        "index": 2,
+        "start": 0,
+        "end": 56,
+        "contentHash": "8b963500911f70d0ffb77219fd210856226a983b9fa6dadb9ddcd45e89c60f54"
+      },
+      {
+        "parentRecordId": "ws-001",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 146,
+        "contentHash": "7b9af97d8352623f9645fd8e447129f699155844bbe109ae6d4a7bbd7c1ff999"
+      },
+      {
+        "parentRecordId": "ws-001",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 85,
+        "contentHash": "c9b1e1595ac37a3fdd1caff8d653bdb0d70561b4fc5905373b600ee97ac9750b"
+      },
+      {
+        "parentRecordId": "ws-001",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 94,
+        "contentHash": "31fe5b72ce2362922483046c4fd38d237c213c5e336cf3a468a5d667e743af66"
+      },
+      {
+        "parentRecordId": "ws-001",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 55,
+        "contentHash": "be38c46bbac79313b5b71206992aff88354e6bdb05a94c86dc52083ca823f98e"
+      },
+      {
+        "parentRecordId": "ws-001",
+        "field": "investigationSteps",
+        "index": 2,
+        "start": 0,
+        "end": 68,
+        "contentHash": "c8c771ab4a7e60cfffca0fd037682d4f7f5b6cb2965a6121d16da9192fd0d6ed"
+      },
+      {
+        "parentRecordId": "ws-001",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 110,
+        "contentHash": "1e6816a2fe9f0acc8c8b4ad79a8e4de4457b3574d78d93b6ab9d31ce27538ef8"
+      },
+      {
+        "parentRecordId": "ws-001",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 189,
+        "contentHash": "8c356e1f958f9ce37af9db94c13e2d366535f2a3d76fb8c23722b32b61c1e42a"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1,
+        2
+      ],
+      "cause": [
+        3,
+        4
+      ],
+      "investigation": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "remediation": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:frontend:effect-race",
+    "question": "Diagnose React Effect request race and cleanup",
+    "variations": [
+      "What possible causes and checks apply to React Effect request race and cleanup?",
+      "How can I investigate React Effect request race and cleanup?",
+      "Explain the troubleshooting guidance for React Effect request race and cleanup"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "React Effect request race and cleanup",
+      "Stale response overwrites newer selection",
+      "Duplicate subscriptions during development"
+    ],
+    "technologies": [
+      "React"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "frontend:effect-race",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 41,
+        "contentHash": "fd919b254208e0ab5c6f62574682e9aa2e464130ea45d4761c399ffb6a2a05dc"
+      },
+      {
+        "parentRecordId": "frontend:effect-race",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 42,
+        "contentHash": "4d3509151a5625743096b343f4671c4770718e6cb8e22f3e849e580ecff7dd6a"
+      },
+      {
+        "parentRecordId": "frontend:effect-race",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 54,
+        "contentHash": "6b421e427bac85fdece9c0300a152f45e2179c3a320446112151321e7ef33c18"
+      },
+      {
+        "parentRecordId": "frontend:effect-race",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 35,
+        "contentHash": "6ee0aa7aeef06cb897d4f7758de8b4fe73c44a86b28af37fd49a91b2628980cd"
+      },
+      {
+        "parentRecordId": "frontend:effect-race",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 42,
+        "contentHash": "f6a1cbf141bc9dbcf6159dfd9713458954a22ae524ce5436b65543a549fdd677"
+      },
+      {
+        "parentRecordId": "frontend:effect-race",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 41,
+        "contentHash": "f418e7a9258724a387f6b8b84848596ca7d21326c05503bfcff9c916c9b805f6"
+      },
+      {
+        "parentRecordId": "frontend:effect-race",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 76,
+        "contentHash": "47635e72013352bd6e18392735d9584a001c2757073e7e1116e44163243ac2c8"
+      },
+      {
+        "parentRecordId": "frontend:effect-race",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 105,
+        "contentHash": "bcb77530e2971081fe798abb9a3dec9c555bac7913bff58c81c748ce960b310a"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1
+      ],
+      "cause": [
+        2,
+        3
+      ],
+      "investigation": [
+        4,
+        5,
+        6
+      ],
+      "remediation": [
+        7
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:frontend:asset-base",
+    "question": "Diagnose Vite deployed asset path failure",
+    "variations": [
+      "What possible causes and checks apply to Vite deployed asset path failure?",
+      "How can I investigate Vite deployed asset path failure?",
+      "Explain the troubleshooting guidance for Vite deployed asset path failure"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Vite deployed asset path failure",
+      "JavaScript asset returns 404 after deployment",
+      "Blank page with module load failure"
+    ],
+    "technologies": [
+      "Vite"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "frontend:asset-base",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 45,
+        "contentHash": "6c9990e47dcf2de4ec1038d00c2f333b0de1ba8351db4cc27d65c41acfa8c183"
+      },
+      {
+        "parentRecordId": "frontend:asset-base",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 35,
+        "contentHash": "8d7a27dda0bafe5bbef1583432e25f8ed0bbc7b4f2cb2b5c0c7faf9a2ae6ae90"
+      },
+      {
+        "parentRecordId": "frontend:asset-base",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 43,
+        "contentHash": "4063b400ebbc70cceb1146792853dd786556a1158641239e826b3b2877e77ddc"
+      },
+      {
+        "parentRecordId": "frontend:asset-base",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 49,
+        "contentHash": "a306cd0f1fe1c25ed38db568590cc56ca7eb8407e03ee81b3df4e3e17feee95e"
+      },
+      {
+        "parentRecordId": "frontend:asset-base",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 51,
+        "contentHash": "fdc9b2a4cfc74585c07e280b77790a21e2950177ac68990f7ea0a2022ac7c8e3"
+      },
+      {
+        "parentRecordId": "frontend:asset-base",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 61,
+        "contentHash": "79a15cc8c6c6f31c1938a88ed46616176275cefc28f73d2d7a58c7cb27a232c0"
+      },
+      {
+        "parentRecordId": "frontend:asset-base",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 56,
+        "contentHash": "479b0fa48c55e9fec6123f4981c81c11262cd8e3632a47e33a1e4b50267a9284"
+      },
+      {
+        "parentRecordId": "frontend:asset-base",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 82,
+        "contentHash": "15624b666e9c6f6b8f1602395f8c79eeda056b728de9325bbf261a371d905ab3"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1
+      ],
+      "cause": [
+        2,
+        3
+      ],
+      "investigation": [
+        4,
+        5,
+        6
+      ],
+      "remediation": [
+        7
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:infra:ci-cache-drift",
+    "question": "Diagnose Dependency cache and lockfile drift in CI",
+    "variations": [
+      "What possible causes and checks apply to Dependency cache and lockfile drift in CI?",
+      "How can I investigate Dependency cache and lockfile drift in CI?",
+      "Explain the troubleshooting guidance for Dependency cache and lockfile drift in CI"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Dependency cache and lockfile drift in CI",
+      "CI dependency resolution differs from local build"
+    ],
+    "technologies": [
+      "GitHub"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "infra:ci-cache-drift",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 49,
+        "contentHash": "3a14ca197240cc69f3ba3d54f0cecab0ff38d6f2ea5365849009ffa70d1cff0b"
+      },
+      {
+        "parentRecordId": "infra:ci-cache-drift",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 29,
+        "contentHash": "7b7a9d2324c0b2bdc10cdff6077c81f780b236bb53296ff261219e122134a245"
+      },
+      {
+        "parentRecordId": "infra:ci-cache-drift",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 55,
+        "contentHash": "8cb5d882ad1529c6a4b2a4a25d11e34d675db954c29fcda897e519a0884f12e4"
+      },
+      {
+        "parentRecordId": "infra:ci-cache-drift",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 37,
+        "contentHash": "4245d1377130167c75c4dede92477af65ac684818188eab34059d4edf0f40125"
+      },
+      {
+        "parentRecordId": "infra:ci-cache-drift",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 42,
+        "contentHash": "70ce0d5673d68a84237877bc9c475f0a344732f146d20fd02d914e271fe68757"
+      },
+      {
+        "parentRecordId": "infra:ci-cache-drift",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 71,
+        "contentHash": "546614d9aa5d74c1f2f6d7a1c3ff08385d58ea82e5312c44f9c6c05ee1d0131c"
+      },
+      {
+        "parentRecordId": "infra:ci-cache-drift",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 94,
+        "contentHash": "49fc754b7f86eeb749cc6ad97f986571695008a956d06e9646d2de5aaf058e88"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0
+      ],
+      "cause": [
+        1,
+        2
+      ],
+      "investigation": [
+        3,
+        4,
+        5
+      ],
+      "remediation": [
+        6
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:retrieval:empty-vector",
+    "question": "Diagnose Empty vector retrieval versus unavailable vector store",
+    "variations": [
+      "What possible causes and checks apply to Empty vector retrieval versus unavailable vector store?",
+      "How can I investigate Empty vector retrieval versus unavailable vector store?",
+      "Explain the troubleshooting guidance for Empty vector retrieval versus unavailable vector store"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Empty vector retrieval versus unavailable vector store",
+      "Vector candidates are empty while keyword results exist"
+    ],
+    "technologies": [
+      "pgvector maintainers"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "retrieval:empty-vector",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 55,
+        "contentHash": "a7495bde977a2d4f8333f967f1c0c0d3360af566b5736a33c1ad4a3896271b29"
+      },
+      {
+        "parentRecordId": "retrieval:empty-vector",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 38,
+        "contentHash": "bce050c451828bc42d5ee5dfec6edc396d61e2a9d96369c4a511db3f6a8fb080"
+      },
+      {
+        "parentRecordId": "retrieval:empty-vector",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 52,
+        "contentHash": "289af3d037b1a740c383530cd914684dcda5685e86f919defb702ba979b621b8"
+      },
+      {
+        "parentRecordId": "retrieval:empty-vector",
+        "field": "commonCauses",
+        "index": 2,
+        "start": 0,
+        "end": 66,
+        "contentHash": "dbb342eb3905f5493439e19fa999a46baea601b84179a9e81fd7abc48971573b"
+      },
+      {
+        "parentRecordId": "retrieval:empty-vector",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 48,
+        "contentHash": "d870656414f4911e4b85bbe7b55f85dd6ac2c446b8f973b0f0b8addd4e7dc7fc"
+      },
+      {
+        "parentRecordId": "retrieval:empty-vector",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 41,
+        "contentHash": "540af15c35890c05c181bf4cb8fc9bc9cafbab5fbee5e80ae9dd701a1f78f9ad"
+      },
+      {
+        "parentRecordId": "retrieval:empty-vector",
+        "field": "investigationSteps",
+        "index": 2,
+        "start": 0,
+        "end": 76,
+        "contentHash": "b8a8d6723e5bf8f5f5444fc4269f6a346fbcee8ddcb29f9893bae4a83e2b2a82"
+      },
+      {
+        "parentRecordId": "retrieval:empty-vector",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 96,
+        "contentHash": "d808a88092173b5de4b41df57eb8f1d8544f74f2f4e7c2ea5b32db6398f33a9f"
+      },
+      {
+        "parentRecordId": "retrieval:empty-vector",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 104,
+        "contentHash": "9945c5d29ec43a1f06404218d7942e0a578a3acdf0c857323eb742ca7b69bd4e"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0
+      ],
+      "cause": [
+        1,
+        2,
+        3
+      ],
+      "investigation": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "remediation": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:auth-003",
+    "question": "Diagnose Missing Authentication Token",
+    "variations": [
+      "What possible causes and checks apply to Missing Authentication Token?",
+      "How can I investigate Missing Authentication Token?",
+      "Explain the troubleshooting guidance for Missing Authentication Token"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Missing Authentication Token",
+      "missing authentication token",
+      "no token provided",
+      "authorization header missing",
+      "unauthorized token extraction failed"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "auth-003",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 28,
+        "contentHash": "d9fd363f1fff9eee3d244a00fa2fce7f17ae7f8cf1035bdd54fdf42f5a6b8730"
+      },
+      {
+        "parentRecordId": "auth-003",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 17,
+        "contentHash": "5431d8d149a02d322fcc5628910706acafbbef081cc7a4952c4263af6baa86e3"
+      },
+      {
+        "parentRecordId": "auth-003",
+        "field": "symptoms",
+        "index": 2,
+        "start": 0,
+        "end": 28,
+        "contentHash": "cb9ebd0cdde337dec8012e48574fabf2a5ccc146f7029ff033257dfc21e4951b"
+      },
+      {
+        "parentRecordId": "auth-003",
+        "field": "symptoms",
+        "index": 3,
+        "start": 0,
+        "end": 36,
+        "contentHash": "82452e81e15fa3956fb86f8504c5298ab2e70d72d53ccd038d1516d46e9fcdb5"
+      },
+      {
+        "parentRecordId": "auth-003",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 44,
+        "contentHash": "75eacd587caf21c7f60eab8e0d74b960ec798e72bfb69b4dfaeb6b1ecb74358e"
+      },
+      {
+        "parentRecordId": "auth-003",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 31,
+        "contentHash": "93e239cc94115dd3d9028ea5fcc21bfa6bbbf15c3996e773084de3e8400b001f"
+      },
+      {
+        "parentRecordId": "auth-003",
+        "field": "commonCauses",
+        "index": 2,
+        "start": 0,
+        "end": 51,
+        "contentHash": "c5844cec6a29200191fc2afaf92354fc54333dd98495cfa97b3b24e8dfed47c2"
+      },
+      {
+        "parentRecordId": "auth-003",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 36,
+        "contentHash": "b717d62ab2ec8aca8e280a557306c14e4711c179569e685b59cad5fc02e04ab4"
+      },
+      {
+        "parentRecordId": "auth-003",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 49,
+        "contentHash": "bdf7b672297b240e7f4b1e1ad869b84ca76634febf9514c5c878051ac59f43c4"
+      },
+      {
+        "parentRecordId": "auth-003",
+        "field": "investigationSteps",
+        "index": 2,
+        "start": 0,
+        "end": 39,
+        "contentHash": "e979201dd17441cb32057484f24641965953f60672083dd3918bdc3e365f93ba"
+      },
+      {
+        "parentRecordId": "auth-003",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 106,
+        "contentHash": "aea17632aea4559d7d3fcec6c3c08c21c44a0fa8fd19cff25f236d3f48df8071"
+      },
+      {
+        "parentRecordId": "auth-003",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 122,
+        "contentHash": "165104a30ae5f0083a8bf278c5b0ea124f5926d001a18ed709dc994ea262c139"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "cause": [
+        4,
+        5,
+        6
+      ],
+      "investigation": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "remediation": [
+        11
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:auth-004",
+    "question": "Diagnose Authorization Middleware Failure",
+    "variations": [
+      "What possible causes and checks apply to Authorization Middleware Failure?",
+      "How can I investigate Authorization Middleware Failure?",
+      "Explain the troubleshooting guidance for Authorization Middleware Failure"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Authorization Middleware Failure",
+      "authorization middleware failure",
+      "unauthorized access denied",
+      "roles check failed",
+      "forbidden route access"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "auth-004",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 32,
+        "contentHash": "28e78a43ff184abea623b8cf1e0b29a36d4cc9c9bea9abae16ff169a3cc390f3"
+      },
+      {
+        "parentRecordId": "auth-004",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 26,
+        "contentHash": "e7d028f9bbfda7f1ad455eac7c0b7849efea0d5ffeb187b2507ffbd447b927a1"
+      },
+      {
+        "parentRecordId": "auth-004",
+        "field": "symptoms",
+        "index": 2,
+        "start": 0,
+        "end": 18,
+        "contentHash": "be70478f686b32454d59a526ece1585140c263a463a65bd28c2855ad1bba0044"
+      },
+      {
+        "parentRecordId": "auth-004",
+        "field": "symptoms",
+        "index": 3,
+        "start": 0,
+        "end": 22,
+        "contentHash": "e4489c56a5e1c5159a8361a493d5054b346d84c46de450e9298524ed2867f4fb"
+      },
+      {
+        "parentRecordId": "auth-004",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 49,
+        "contentHash": "da3011411dd0eb5c58293b1ee45d4c5d06a92ef706584b95976360c97fbecc88"
+      },
+      {
+        "parentRecordId": "auth-004",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 37,
+        "contentHash": "100d6c363585348e8323f28fb49b63a00b649777cea9d7404e51391a06711616"
+      },
+      {
+        "parentRecordId": "auth-004",
+        "field": "commonCauses",
+        "index": 2,
+        "start": 0,
+        "end": 22,
+        "contentHash": "532dca397c64a39673f18ae6281020150b337a7e83b54e2d8e5c5c512233e96b"
+      },
+      {
+        "parentRecordId": "auth-004",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 51,
+        "contentHash": "989262f80d556152c805ab9b366a29edfe8121c61304ad65047d50c9186a192a"
+      },
+      {
+        "parentRecordId": "auth-004",
+        "field": "investigationSteps",
+        "index": 2,
+        "start": 0,
+        "end": 41,
+        "contentHash": "20ec017902241028589c06d650e5f24d862afabf17e228fe7d85c91d542f204e"
+      },
+      {
+        "parentRecordId": "auth-004",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 94,
+        "contentHash": "8112ca2f19fd155d6f33035459386f1cb99d75138510f7bb7faea05fcc9e7ef3"
+      },
+      {
+        "parentRecordId": "auth-004",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 96,
+        "contentHash": "56d148a222c8e8c795a7ed1e1eaa2d22fddc2c180b72cb4f84c806f70ec4dfc3"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "cause": [
+        4,
+        5,
+        6
+      ],
+      "investigation": [
+        7,
+        8,
+        9
+      ],
+      "remediation": [
+        10
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:db-001",
+    "question": "Diagnose Econnrefused Database Connection",
+    "variations": [
+      "What possible causes and checks apply to Econnrefused Database Connection?",
+      "How can I investigate Econnrefused Database Connection?",
+      "Explain the troubleshooting guidance for Econnrefused Database Connection"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Econnrefused Database Connection",
+      "econnrefused database connection",
+      "database connection failed",
+      "could not connect to database",
+      "mongo network error"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "db-001",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 32,
+        "contentHash": "49d665177e97a790aaeda6b2f715d68c3bf4fc15266218706c3e782346b13831"
+      },
+      {
+        "parentRecordId": "db-001",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 26,
+        "contentHash": "519da8564d3f5fd04dec86a4d8c0b28424d3c95df4b2d21ba156934701dff15d"
+      },
+      {
+        "parentRecordId": "db-001",
+        "field": "symptoms",
+        "index": 2,
+        "start": 0,
+        "end": 29,
+        "contentHash": "8a197d444e101a69da6c9b58c3425f67d422658638eec6e635bc7a5987f87085"
+      },
+      {
+        "parentRecordId": "db-001",
+        "field": "symptoms",
+        "index": 3,
+        "start": 0,
+        "end": 19,
+        "contentHash": "a1645b5fbdbc3442ca5d39a3097df1bd1f792195842c36530b7c4818dfb27011"
+      },
+      {
+        "parentRecordId": "db-001",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 46,
+        "contentHash": "09e52c88cedecc7eada17f916cc60e7ffbb6fd5449cefbacbd47257700155d74"
+      },
+      {
+        "parentRecordId": "db-001",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 30,
+        "contentHash": "9c737d42b59dae5b529f0c8d7faf164dfe6e5d68e09cfd980d0d6ee349debb26"
+      },
+      {
+        "parentRecordId": "db-001",
+        "field": "commonCauses",
+        "index": 2,
+        "start": 0,
+        "end": 38,
+        "contentHash": "f2c2a588463fcf376ce923461ec6c4917470601be462df33f817fc4c423d583d"
+      },
+      {
+        "parentRecordId": "db-001",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 48,
+        "contentHash": "73b18799c2c873e00f14f34dd2a5523b97544a81778ca1afab05dcca5acac227"
+      },
+      {
+        "parentRecordId": "db-001",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 42,
+        "contentHash": "0f7b8b4bd5371b38a42dc5982488ca2d7e5be06b2ecb54dce8ae1625ae64fe42"
+      },
+      {
+        "parentRecordId": "db-001",
+        "field": "investigationSteps",
+        "index": 2,
+        "start": 0,
+        "end": 41,
+        "contentHash": "7797129feed2fe803c75d49bb224ac5affe99d74ae2b09b34cb3b39157ee8be4"
+      },
+      {
+        "parentRecordId": "db-001",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 97,
+        "contentHash": "d21506de8adeb823d07f126b601b748c1c11d34681a6ab317b7fc9f7d89bf796"
+      },
+      {
+        "parentRecordId": "db-001",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 109,
+        "contentHash": "8ff807e0710293c8eb8e6be18463fd490f9d749149c8a652cf1ada5a00c45665"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "cause": [
+        4,
+        5,
+        6
+      ],
+      "investigation": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "remediation": [
+        11
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:db-002",
+    "question": "Diagnose Database Connection Timeout",
+    "variations": [
+      "What possible causes and checks apply to Database Connection Timeout?",
+      "How can I investigate Database Connection Timeout?",
+      "Explain the troubleshooting guidance for Database Connection Timeout"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Database Connection Timeout",
+      "database connection timeout",
+      "connection timeout exceeded",
+      "mongo timeout",
+      "postgres connection timeout"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "db-002",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 27,
+        "contentHash": "6a91a3748b58a2f33c079815582e82c4fdfe668342d71a92d38c2a98e5d40205"
+      },
+      {
+        "parentRecordId": "db-002",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 27,
+        "contentHash": "03d2a6f30e46b5fc6c287f040921365c518106292ff21d11da000056e3b7a4bc"
+      },
+      {
+        "parentRecordId": "db-002",
+        "field": "symptoms",
+        "index": 2,
+        "start": 0,
+        "end": 13,
+        "contentHash": "3b71bc83a0823444e6a150c2be71f4888284c2d3ed72c279869cafe2fde7a7d3"
+      },
+      {
+        "parentRecordId": "db-002",
+        "field": "symptoms",
+        "index": 3,
+        "start": 0,
+        "end": 27,
+        "contentHash": "666120693a2d6debdf329c2524a9b46fbb8905e517b3f503fe6abdc65e9b132d"
+      },
+      {
+        "parentRecordId": "db-002",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 34,
+        "contentHash": "68f919ff797565ef4126b79fb6a62e8fb5a1e33deaa11650e81cd54149b77341"
+      },
+      {
+        "parentRecordId": "db-002",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 38,
+        "contentHash": "9e76db2c1c30bdc90ef1e5fbe10401fbcd8257976f210c9f48c11f7f20a11b79"
+      },
+      {
+        "parentRecordId": "db-002",
+        "field": "commonCauses",
+        "index": 2,
+        "start": 0,
+        "end": 26,
+        "contentHash": "462b11f92528419caaa4cab519af59b86029029e69c4b634fa6f33ccff8f845b"
+      },
+      {
+        "parentRecordId": "db-002",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 29,
+        "contentHash": "f7e4a3b79e1a61789d578223afd5e78328adb7884e0e8490207c53b0375664e3"
+      },
+      {
+        "parentRecordId": "db-002",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 42,
+        "contentHash": "b700c2a8dc5dfabbdd689ad46bcf4564b634a6272fca23697047829c7370d1d7"
+      },
+      {
+        "parentRecordId": "db-002",
+        "field": "investigationSteps",
+        "index": 2,
+        "start": 0,
+        "end": 45,
+        "contentHash": "a5add952461bf702fce309a035281fd80ccaa863f80e804603402f05695e7908"
+      },
+      {
+        "parentRecordId": "db-002",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 109,
+        "contentHash": "9224d6152353c80e95a64bf60b06acf4618444d6463c7f85546127666906aa16"
+      },
+      {
+        "parentRecordId": "db-002",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 102,
+        "contentHash": "aae68b0d12bbd645c0bb3bc1bc09bd0bf331c95fa96960513f592aa093658d2c"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "cause": [
+        4,
+        5,
+        6
+      ],
+      "investigation": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "remediation": [
+        11
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:db-004",
+    "question": "Diagnose Client Used Before Initialization",
+    "variations": [
+      "What possible causes and checks apply to Client Used Before Initialization?",
+      "How can I investigate Client Used Before Initialization?",
+      "Explain the troubleshooting guidance for Client Used Before Initialization"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Client Used Before Initialization",
+      "client used before initialization",
+      "cannot read property query of undefined",
+      "connection not established"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "db-004",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 33,
+        "contentHash": "6ca1f31d6a766ede53ac23254f405f040b031b0923c9f1cd1d08b5b00c05aa48"
+      },
+      {
+        "parentRecordId": "db-004",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 39,
+        "contentHash": "f7f79d9a1eb082f222d6cf01710e4caeff559118239e470fe6555a95b862f922"
+      },
+      {
+        "parentRecordId": "db-004",
+        "field": "symptoms",
+        "index": 2,
+        "start": 0,
+        "end": 26,
+        "contentHash": "3db1501145f06667ab988f78e06a74a4eb3b79fef0b8e4b4f4329408702b8b60"
+      },
+      {
+        "parentRecordId": "db-004",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 50,
+        "contentHash": "81b8c715bd5442e9800095aea801c54d93971f81e16a71b62d1916d9ece84448"
+      },
+      {
+        "parentRecordId": "db-004",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 61,
+        "contentHash": "88f84da680a596016074a4ea4239744327c2fc50fca27eba7df2cc8bdd8e24d9"
+      },
+      {
+        "parentRecordId": "db-004",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 43,
+        "contentHash": "ce2480cbfa0367608ab029c7a3f04770da6affe170d97c39f6d135da0dd25642"
+      },
+      {
+        "parentRecordId": "db-004",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 68,
+        "contentHash": "05007de4a5b0b20bd8b95493371ec1a0bdcc7f7dfa50576291dd27f7bba1f7a2"
+      },
+      {
+        "parentRecordId": "db-004",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 78,
+        "contentHash": "d33f006698e7a6d34db218e733d41e88339adf144972f0801fe048ad2ce637a6"
+      },
+      {
+        "parentRecordId": "db-004",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 88,
+        "contentHash": "3c1a025bbab3dea922489f8d999ed734602e603daac56e3801f4186b778f8ab9"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1,
+        2
+      ],
+      "cause": [
+        3,
+        4
+      ],
+      "investigation": [
+        5,
+        6,
+        7
+      ],
+      "remediation": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:cors-001",
+    "question": "Diagnose Missing Allow-Origin Header",
+    "variations": [
+      "What possible causes and checks apply to Missing Allow-Origin Header?",
+      "How can I investigate Missing Allow-Origin Header?",
+      "Explain the troubleshooting guidance for Missing Allow-Origin Header"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Missing Allow-Origin Header",
+      "missing allow-origin header",
+      "blocked by cors policy",
+      "no access-control-allow-origin header"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "cors-001",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 27,
+        "contentHash": "1c2e13146a8bb89ac978f499194d941a513391cf4fe45fda1ea118268a9a95f7"
+      },
+      {
+        "parentRecordId": "cors-001",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 22,
+        "contentHash": "36e7ca70b9a78498bfed2bc69191e4643047f2ffa729bf2faf0835a976633d50"
+      },
+      {
+        "parentRecordId": "cors-001",
+        "field": "symptoms",
+        "index": 2,
+        "start": 0,
+        "end": 37,
+        "contentHash": "9dc3503279a8cd687b22de696759ebacac446d146f14e0a06c10320ad445a3d5"
+      },
+      {
+        "parentRecordId": "cors-001",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 37,
+        "contentHash": "63353fe055ada2994663fa794a4c601841f2f161729ccfe1524654a60cfd9ad3"
+      },
+      {
+        "parentRecordId": "cors-001",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 39,
+        "contentHash": "6486120bb023b783804f885449cae6fc746174be4bd5c2ee8a16788471ef9199"
+      },
+      {
+        "parentRecordId": "cors-001",
+        "field": "commonCauses",
+        "index": 2,
+        "start": 0,
+        "end": 31,
+        "contentHash": "40190289c8becbcb54e8c0459e6f586e3241867b6baca4c3791686a2afad535a"
+      },
+      {
+        "parentRecordId": "cors-001",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 51,
+        "contentHash": "c1254dbe8e13d24c33725a3014e3ed0d5e504fbeae62ef56a8d1f9caa3a183d8"
+      },
+      {
+        "parentRecordId": "cors-001",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 51,
+        "contentHash": "1275f833cf0f5485a7bc89b96fcd7ab40c3c1c3597904d329d17c588bd90875d"
+      },
+      {
+        "parentRecordId": "cors-001",
+        "field": "investigationSteps",
+        "index": 2,
+        "start": 0,
+        "end": 37,
+        "contentHash": "6f9c89df66cfb135128ab88db3210b5a594a47db461306193c59c29563331677"
+      },
+      {
+        "parentRecordId": "cors-001",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 76,
+        "contentHash": "18d86f1e250590a5b0b51d85ed939491ff7940f2c5d1402f123c90c41b74980d"
+      },
+      {
+        "parentRecordId": "cors-001",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 90,
+        "contentHash": "555a91475ea19a2f5f3ed2d97bbc538ed85dcca16aa31022f65f39ecf57b7ad1"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1,
+        2
+      ],
+      "cause": [
+        3,
+        4,
+        5
+      ],
+      "investigation": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "remediation": [
+        10
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:cors-002",
+    "question": "Diagnose Origin Mismatch Cors",
+    "variations": [
+      "What possible causes and checks apply to Origin Mismatch Cors?",
+      "How can I investigate Origin Mismatch Cors?",
+      "Explain the troubleshooting guidance for Origin Mismatch Cors"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Origin Mismatch Cors",
+      "origin mismatch cors",
+      "cors blocked origin",
+      "invalid cors origin"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "cors-002",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 20,
+        "contentHash": "1529ab2d069dec0f21332ab5da47ad581e28bf1883a640aa7da57b80eadd4899"
+      },
+      {
+        "parentRecordId": "cors-002",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 19,
+        "contentHash": "03f61aab3e20c51018baa8d949dc86f4db644cd9c1040a0f843b1cf4279ea973"
+      },
+      {
+        "parentRecordId": "cors-002",
+        "field": "symptoms",
+        "index": 2,
+        "start": 0,
+        "end": 19,
+        "contentHash": "4a8c53ba3c0ecef5f2d1f7aef7ec7c9bd442d315e5cb988bd0d8bdef97d82cab"
+      },
+      {
+        "parentRecordId": "cors-002",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 60,
+        "contentHash": "db1efbf9b51f6d2c840161df9e9eabba661c2aad9636c52c365e4a1e42b587d8"
+      },
+      {
+        "parentRecordId": "cors-002",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 39,
+        "contentHash": "2955f9a30136decef978a0dab84205274d05e08ba8b4f7fd53c4da637ca130e6"
+      },
+      {
+        "parentRecordId": "cors-002",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 24,
+        "contentHash": "3b6eec7362ba64abd8ed46b63dcb8b176fdf1197425983aad4ea6c670e5de93c"
+      },
+      {
+        "parentRecordId": "cors-002",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 48,
+        "contentHash": "756f75815f2ee8702443452451106a9f4537818bffa56c8652193bbfe9566052"
+      },
+      {
+        "parentRecordId": "cors-002",
+        "field": "investigationSteps",
+        "index": 2,
+        "start": 0,
+        "end": 41,
+        "contentHash": "35608650a1850beb2aecfe066b4360757770c119c1d455dfaca5b88c50933554"
+      },
+      {
+        "parentRecordId": "cors-002",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 83,
+        "contentHash": "c89bb10273dc11f0a7c2d4b5aa8f6de698e6b4af09dad3bde8d99702eaf12605"
+      },
+      {
+        "parentRecordId": "cors-002",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 110,
+        "contentHash": "d96e2229978ba7282c0836bdaa7e4aac3b73b6b9c5a65d0521174bd09e28073d"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1,
+        2
+      ],
+      "cause": [
+        3,
+        4
+      ],
+      "investigation": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "remediation": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:cors-003",
+    "question": "Diagnose Failed Options Preflight Cors",
+    "variations": [
+      "What possible causes and checks apply to Failed Options Preflight Cors?",
+      "How can I investigate Failed Options Preflight Cors?",
+      "Explain the troubleshooting guidance for Failed Options Preflight Cors"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Failed Options Preflight Cors",
+      "failed options preflight cors",
+      "preflight request failed",
+      "options preflight blocked"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "cors-003",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 29,
+        "contentHash": "9e59f90a32fe862f51d88e412f1a347eaed8705f3736b6b3237c606b4885ff6e"
+      },
+      {
+        "parentRecordId": "cors-003",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 24,
+        "contentHash": "7059c8ae59419566e8bb3de961d6dbf9f7b5e62bd771df28d4c147192aa569ff"
+      },
+      {
+        "parentRecordId": "cors-003",
+        "field": "symptoms",
+        "index": 2,
+        "start": 0,
+        "end": 25,
+        "contentHash": "18610c94ffcd319cecedc58da08c25873845a9c88320c83154f728526a2eae06"
+      },
+      {
+        "parentRecordId": "cors-003",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 43,
+        "contentHash": "ea7a6f0d32ed06e120e2b1dc8e9a28893ed58ef5279e56953c9cc709e16aab05"
+      },
+      {
+        "parentRecordId": "cors-003",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 40,
+        "contentHash": "a095de9bbbe7da07a621edb7e638af3b49e40d9b27913ccba7d4d871af4d70a5"
+      },
+      {
+        "parentRecordId": "cors-003",
+        "field": "commonCauses",
+        "index": 2,
+        "start": 0,
+        "end": 48,
+        "contentHash": "09fa0b0cb33f2447536c5acc11c587a7af5efa9eaf16f63468492fc4d98eceb3"
+      },
+      {
+        "parentRecordId": "cors-003",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 52,
+        "contentHash": "bed2885474f836bf57988b11046ce1d8775736eef60944cb908e4ad98b0512ec"
+      },
+      {
+        "parentRecordId": "cors-003",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 50,
+        "contentHash": "7b12f133b051515cea66e5e8de164595550acdfebe8c7998518c543a01e92eae"
+      },
+      {
+        "parentRecordId": "cors-003",
+        "field": "investigationSteps",
+        "index": 2,
+        "start": 0,
+        "end": 40,
+        "contentHash": "4247bc8de6bd105eaa3247e0941e160395def01b5409ef21fd7d3033d2af22ee"
+      },
+      {
+        "parentRecordId": "cors-003",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 111,
+        "contentHash": "772f328907ef67b0cd9608465ee62e1d295d182d65afb52852344e90be5abc3c"
+      },
+      {
+        "parentRecordId": "cors-003",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 99,
+        "contentHash": "b04d58362318098fc82353dd3dae0b74457366da55b3972c3d1ebe6fe333d9d1"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1,
+        2
+      ],
+      "cause": [
+        3,
+        4,
+        5
+      ],
+      "investigation": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "remediation": [
+        10
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:cors-004",
+    "question": "Diagnose Credentials Mismatch Cors",
+    "variations": [
+      "What possible causes and checks apply to Credentials Mismatch Cors?",
+      "How can I investigate Credentials Mismatch Cors?",
+      "Explain the troubleshooting guidance for Credentials Mismatch Cors"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Credentials Mismatch Cors",
+      "credentials mismatch cors",
+      "access-control-allow-credentials missing"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "cors-004",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 25,
+        "contentHash": "c906b18391d8e359c108ebb56bd7f118a6adddfb06a3df4716dd920546c5717b"
+      },
+      {
+        "parentRecordId": "cors-004",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 40,
+        "contentHash": "5e29c4a611c1d9491667f7f59b675fdf844d4698fc52456f8669e379ff6c1692"
+      },
+      {
+        "parentRecordId": "cors-004",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 69,
+        "contentHash": "a14665261862c2317d76ffb14f7b37b1011122324685b5b7a85136f95dba0872"
+      },
+      {
+        "parentRecordId": "cors-004",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 59,
+        "contentHash": "010e967d445c7b9201fdcfc9fda65d73550de5a99fe47ea8e668556f6d36ac65"
+      },
+      {
+        "parentRecordId": "cors-004",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 67,
+        "contentHash": "74a6fe8803d6b7283e6758aded2bf05128dca8833136fb8a302638ac98954cb6"
+      },
+      {
+        "parentRecordId": "cors-004",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 49,
+        "contentHash": "ea9ffba102e6095588af8b6503f969fd60b9c46fb1696ae18110fed91de48b9e"
+      },
+      {
+        "parentRecordId": "cors-004",
+        "field": "investigationSteps",
+        "index": 2,
+        "start": 0,
+        "end": 71,
+        "contentHash": "e1e28d1d44d5f13f3d38a63c1ce1cf447266fd5a92c3346977456f415153aaf5"
+      },
+      {
+        "parentRecordId": "cors-004",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 89,
+        "contentHash": "35974d77ce226604b95cb9d73d2dac2347df5da569e74d07dcf6c6d6edc45ab2"
+      },
+      {
+        "parentRecordId": "cors-004",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 116,
+        "contentHash": "e4a680726b1a2a063f32698ce1036b6cdfff74df9ef231bd5246438b012410a5"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1
+      ],
+      "cause": [
+        2,
+        3
+      ],
+      "investigation": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "remediation": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:env-001",
+    "question": "Diagnose Missing Env Variable",
+    "variations": [
+      "What possible causes and checks apply to Missing Env Variable?",
+      "How can I investigate Missing Env Variable?",
+      "Explain the troubleshooting guidance for Missing Env Variable"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Missing Env Variable",
+      "missing env variable",
+      "undefined env variable",
+      "process.env empty"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "env-001",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 20,
+        "contentHash": "a4e7a84cda257e827d64d3804c3c6505c31516ead7781ba437f3166a16f40c86"
+      },
+      {
+        "parentRecordId": "env-001",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 22,
+        "contentHash": "1f2f806a4713180ef34fbf2bd523643a2d6c3ce193fbe21649fda1b741cd0968"
+      },
+      {
+        "parentRecordId": "env-001",
+        "field": "symptoms",
+        "index": 2,
+        "start": 0,
+        "end": 17,
+        "contentHash": "ebf92f35c572d40d5c9c1eb6da40367a6575fa9be1a00999c0e3f2db9bc0c426"
+      },
+      {
+        "parentRecordId": "env-001",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 39,
+        "contentHash": "20a5de9579659e7427dacd6b89f0f2dad22fe570fee85acdaca3ea4ed7cfcedc"
+      },
+      {
+        "parentRecordId": "env-001",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 33,
+        "contentHash": "18b4b2535259ed5f8039a0439b46170af8215e5acecc08be270fd8d81d820119"
+      },
+      {
+        "parentRecordId": "env-001",
+        "field": "commonCauses",
+        "index": 2,
+        "start": 0,
+        "end": 51,
+        "contentHash": "e3542062063e233fdd2145b608df4590c9e8f0fe1744e8d5c126cf9de65125e7"
+      },
+      {
+        "parentRecordId": "env-001",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 50,
+        "contentHash": "a1fb3e520b28242a3a87c97dcdf61166a9d3e5e605b32999a93f4c4fdd7c0960"
+      },
+      {
+        "parentRecordId": "env-001",
+        "field": "investigationSteps",
+        "index": 2,
+        "start": 0,
+        "end": 57,
+        "contentHash": "957647b909766df096340c25c0b017e579e58b235c806029ec874983f88e8d17"
+      },
+      {
+        "parentRecordId": "env-001",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 69,
+        "contentHash": "f01947d86921a66d29738cb8b4ac94407a4548208860b4f0a8db71c812c3de1a"
+      },
+      {
+        "parentRecordId": "env-001",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 127,
+        "contentHash": "e55e557b6fe22cb30826ffa82ed9332145360ff20931ed583226f5e4a4437672"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1,
+        2
+      ],
+      "cause": [
+        3,
+        4,
+        5
+      ],
+      "investigation": [
+        6,
+        7,
+        8
+      ],
+      "remediation": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:env-002",
+    "question": "Diagnose Incorrect Env Path",
+    "variations": [
+      "What possible causes and checks apply to Incorrect Env Path?",
+      "How can I investigate Incorrect Env Path?",
+      "Explain the troubleshooting guidance for Incorrect Env Path"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Incorrect Env Path",
+      "incorrect env path",
+      "dotenv not loading",
+      "env file missing"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "env-002",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 18,
+        "contentHash": "394a7983896a7561d4cc852ec1d1a241c8bcfa97098153c43b82fec56328c3f0"
+      },
+      {
+        "parentRecordId": "env-002",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 18,
+        "contentHash": "c5bde7b7514286f9a09c8e58d7d81ce6abfec07d0b6971e110bc56bbc4a0666f"
+      },
+      {
+        "parentRecordId": "env-002",
+        "field": "symptoms",
+        "index": 2,
+        "start": 0,
+        "end": 16,
+        "contentHash": "a661650201258e85088a4c0c419c464a1fca1bfb40fe39576fac58987f82b2cb"
+      },
+      {
+        "parentRecordId": "env-002",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 42,
+        "contentHash": "581cdb40e58b7cf2aa03b2179833f3a9bcaa32ee0c2bd4eca4d1e662ef3f9248"
+      },
+      {
+        "parentRecordId": "env-002",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 66,
+        "contentHash": "2056408e0473ce48f54da5325214a91eb432c135d932c782fe53f7590f20cf76"
+      },
+      {
+        "parentRecordId": "env-002",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 44,
+        "contentHash": "4f73deaccfd134819d4b4f6f6eff59ba6bc38c79ff99831e1813cec04c9c40d0"
+      },
+      {
+        "parentRecordId": "env-002",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 59,
+        "contentHash": "14b8aa9871010168b864761254f5bfda8fc035ab2e21d26a5dba1e7659f804b6"
+      },
+      {
+        "parentRecordId": "env-002",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 98,
+        "contentHash": "1fddefdb0fe1cb9afd3ae4ef6f0882fef1f30bba4cc9d7e9e28684a59c3e6adc"
+      },
+      {
+        "parentRecordId": "env-002",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 103,
+        "contentHash": "2feedf6d658ef0a24278fccf46fa06a657b7c7c1b92715ba09c1abaf06a84be7"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1,
+        2
+      ],
+      "cause": [
+        3,
+        4
+      ],
+      "investigation": [
+        5,
+        6,
+        7
+      ],
+      "remediation": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:env-003",
+    "question": "Diagnose Dotenv Loaded Too Late",
+    "variations": [
+      "What possible causes and checks apply to Dotenv Loaded Too Late?",
+      "How can I investigate Dotenv Loaded Too Late?",
+      "Explain the troubleshooting guidance for Dotenv Loaded Too Late"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Dotenv Loaded Too Late",
+      "dotenv loaded too late",
+      "port undefined",
+      "server start crash"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "env-003",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 22,
+        "contentHash": "7a76be38ffb483104eaa1b9fa35e2bd6e09991b4e872100cc6d996d97f433d77"
+      },
+      {
+        "parentRecordId": "env-003",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 14,
+        "contentHash": "5bd808f5be4453044a66e2aee553f1607f46a9f1f3a125a3d5b6b754ed2db5e8"
+      },
+      {
+        "parentRecordId": "env-003",
+        "field": "symptoms",
+        "index": 2,
+        "start": 0,
+        "end": 18,
+        "contentHash": "51fbf61043223acb06cf4e516aa6864478184b48f75fe3c6314ce31efd1173a8"
+      },
+      {
+        "parentRecordId": "env-003",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 71,
+        "contentHash": "c529a5bbf0e13ad0c420c644cbd491b245d849fb4d8aef5692123accb1c7b8f6"
+      },
+      {
+        "parentRecordId": "env-003",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 46,
+        "contentHash": "b5949e69b98e02bb31f98d03853605ce40e8fd772a1ba04553dfb2bdb9902edc"
+      },
+      {
+        "parentRecordId": "env-003",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 73,
+        "contentHash": "12d56742c9a7883ed0ee5ee64af4fe7afe446389c5bae04dac5c7d8326cb66fe"
+      },
+      {
+        "parentRecordId": "env-003",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 83,
+        "contentHash": "5c913431bb7ff1e6f8b8279b629aabfdbe82f5c6369a341246cfcaf8c72a381f"
+      },
+      {
+        "parentRecordId": "env-003",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 127,
+        "contentHash": "17315d62d3d514b4886e358fcac995944e4d64094f642902972b593f16ebd901"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1,
+        2
+      ],
+      "cause": [
+        3
+      ],
+      "investigation": [
+        4,
+        5,
+        6
+      ],
+      "remediation": [
+        7
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:env-004",
+    "question": "Diagnose Variable-Name Mismatch Env",
+    "variations": [
+      "What possible causes and checks apply to Variable-Name Mismatch Env?",
+      "How can I investigate Variable-Name Mismatch Env?",
+      "Explain the troubleshooting guidance for Variable-Name Mismatch Env"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Variable-Name Mismatch Env",
+      "variable-name mismatch env",
+      "configuration typo",
+      "mismatched env prefix"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "env-004",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 26,
+        "contentHash": "ee5dc902646e5cdb417440f0bb1090ce1a7d78078e002e967dc0ddf513d6193d"
+      },
+      {
+        "parentRecordId": "env-004",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 18,
+        "contentHash": "b516c55e857968e94ba98439a4e34eea3478de65895a8b18557f0526b12ee4f2"
+      },
+      {
+        "parentRecordId": "env-004",
+        "field": "symptoms",
+        "index": 2,
+        "start": 0,
+        "end": 21,
+        "contentHash": "512b2ccb6e4ddaac57db630d0cf81921af08ed4791f1659c0a512594b8486199"
+      },
+      {
+        "parentRecordId": "env-004",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 46,
+        "contentHash": "f17263ec6d5f376fb1b80c02769bfd5aec0620a3e93f4310b9edaf1f8070466f"
+      },
+      {
+        "parentRecordId": "env-004",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 42,
+        "contentHash": "2b137e6f3296f57894c6808e095393589dc769686ecd29ed857edc242abc310d"
+      },
+      {
+        "parentRecordId": "env-004",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 26,
+        "contentHash": "2e666f78dd6e31a286fd21822ebc7078dc5dc9fdf2efe9cb124415d51677adb0"
+      },
+      {
+        "parentRecordId": "env-004",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 30,
+        "contentHash": "7453b3dcc23f5f42604753d6a801ea09fc0d94fc7b38e9e0d1946ae1e9debfc3"
+      },
+      {
+        "parentRecordId": "env-004",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 78,
+        "contentHash": "fdf76c9d4ab0f167d8d693e2f4fbc22feab637db28f9300297524fd7216c299a"
+      },
+      {
+        "parentRecordId": "env-004",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 111,
+        "contentHash": "3bcfe1c976726040667e9bd1f0abe52e0fe8a38d8e86b9fe147fa3e61b3d6a6f"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1,
+        2
+      ],
+      "cause": [
+        3,
+        4
+      ],
+      "investigation": [
+        5,
+        6,
+        7
+      ],
+      "remediation": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:debugging:async-002",
+    "question": "Diagnose Missing Await In Async Function",
+    "variations": [
+      "What possible causes and checks apply to Missing Await In Async Function?",
+      "How can I investigate Missing Await In Async Function?",
+      "Explain the troubleshooting guidance for Missing Await In Async Function"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Missing Await In Async Function",
+      "missing await in async function",
+      "promise pending",
+      "cannot read property then of pending promise"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "debugging:async-002",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 31,
+        "contentHash": "763ebb7cdf17799b7228b4019954039ff5f23fc6977c3d59482c777394ca4fbe"
+      },
+      {
+        "parentRecordId": "debugging:async-002",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 15,
+        "contentHash": "d2941aa878d4c789b083676bb921539f84960e3d2cabb0644988bc97c0dfa880"
+      },
+      {
+        "parentRecordId": "debugging:async-002",
+        "field": "symptoms",
+        "index": 2,
+        "start": 0,
+        "end": 44,
+        "contentHash": "55b230f52a920a832fe690fb28884235daf5276b5e159aafb6d517309983af7c"
+      },
+      {
+        "parentRecordId": "debugging:async-002",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 38,
+        "contentHash": "ffa8dd0591d11e3224ccf188b0926fd111dd35ac0fc719dedf9a00b632643b22"
+      },
+      {
+        "parentRecordId": "debugging:async-002",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 40,
+        "contentHash": "9b557976eeb3d8cf83b9d98cd9b89d5710e044c238ebb5169d0c0dd8ab8d1c6b"
+      },
+      {
+        "parentRecordId": "debugging:async-002",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 42,
+        "contentHash": "ca50078316cfaefded9d817b0390838ff99dfc082a24928d06cf1606842b7311"
+      },
+      {
+        "parentRecordId": "debugging:async-002",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 31,
+        "contentHash": "8b1123157d39e769ae4d57644cc510d36673adaaeb64f285127158a7df8e5908"
+      },
+      {
+        "parentRecordId": "debugging:async-002",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 86,
+        "contentHash": "353fc9ba47fd1ea79058cf641d1e67d6adf41920d3de9ce1ea32d25b53c56b95"
+      },
+      {
+        "parentRecordId": "debugging:async-002",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 77,
+        "contentHash": "92f013a5dc4fe8876c91a2db0b4b4aeb31494c6882cabdfde426efd40beab3aa"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1,
+        2
+      ],
+      "cause": [
+        3,
+        4
+      ],
+      "investigation": [
+        5,
+        6,
+        7
+      ],
+      "remediation": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:async-003",
+    "question": "Diagnose Rejected Promise Not Propagated",
+    "variations": [
+      "What possible causes and checks apply to Rejected Promise Not Propagated?",
+      "How can I investigate Rejected Promise Not Propagated?",
+      "Explain the troubleshooting guidance for Rejected Promise Not Propagated"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Rejected Promise Not Propagated",
+      "rejected promise not propagated",
+      "swallowed error"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "async-003",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 31,
+        "contentHash": "b89d3de4b29581890e24b7bad69c045e98b232235c8dbd6f4ecba664aadd5c28"
+      },
+      {
+        "parentRecordId": "async-003",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 15,
+        "contentHash": "fca97e7a08725538375e318d6342e76f02d8ced63fd9481e400f4729fa6b9e6a"
+      },
+      {
+        "parentRecordId": "async-003",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 71,
+        "contentHash": "5bae27074a0d0c66b62fa9ca1e4d384c5718452edc5369840d4be7ef6d06f783"
+      },
+      {
+        "parentRecordId": "async-003",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 17,
+        "contentHash": "a00845e479bdcc2f4cac47d9e72b5645f9c9e08389bd19f844f2428e8e340d3e"
+      },
+      {
+        "parentRecordId": "async-003",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 28,
+        "contentHash": "b177a25947f9811421518338149be627b9cb27d52f18a9e117f0672ba56efba1"
+      },
+      {
+        "parentRecordId": "async-003",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 44,
+        "contentHash": "d641b6daaf18a5757e11361236ae07bf06a6f6b4b399e4827c3b177e86a137fa"
+      },
+      {
+        "parentRecordId": "async-003",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 88,
+        "contentHash": "c8aa4a4bbf96753517c8e89684334f1ffabefc60d844ca1ba16c34a53abead23"
+      },
+      {
+        "parentRecordId": "async-003",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 119,
+        "contentHash": "b2b76b21bf82f8f99f7a79778ef8e037f2d8b258ea93e748564b74c4f0a7dfaa"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1
+      ],
+      "cause": [
+        2,
+        3
+      ],
+      "investigation": [
+        4,
+        5,
+        6
+      ],
+      "remediation": [
+        7
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:async-004",
+    "question": "Diagnose Async Express Handler Failure",
+    "variations": [
+      "What possible causes and checks apply to Async Express Handler Failure?",
+      "How can I investigate Async Express Handler Failure?",
+      "Explain the troubleshooting guidance for Async Express Handler Failure"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Async Express Handler Failure",
+      "async Express handler failure",
+      "express app hanging on error",
+      "unhandled route error"
+    ],
+    "technologies": [
+      "Node",
+      "Express"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "async-004",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 29,
+        "contentHash": "cf0806aa0457943a9d731f67495af154968e531eb2909c4018fcd75064f1bf56"
+      },
+      {
+        "parentRecordId": "async-004",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 28,
+        "contentHash": "ab61f42a2cb7087e44a8cf80c705e7cc7ab781ae0c58de3e72474a79d5fe9d1e"
+      },
+      {
+        "parentRecordId": "async-004",
+        "field": "symptoms",
+        "index": 2,
+        "start": 0,
+        "end": 21,
+        "contentHash": "9e5a3787aafad2ee0ecbd81e5edd8d302bb065438d0aa98f41c649a327bac856"
+      },
+      {
+        "parentRecordId": "async-004",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 53,
+        "contentHash": "392672462369910356b85739021d1b111caae5618084285a7f03e291e6daa2c0"
+      },
+      {
+        "parentRecordId": "async-004",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 53,
+        "contentHash": "0d7b7095bd9143e0fcbe9d3d1390879852f4d673c6627ee16902e8c467845381"
+      },
+      {
+        "parentRecordId": "async-004",
+        "field": "commonCauses",
+        "index": 2,
+        "start": 0,
+        "end": 50,
+        "contentHash": "bbc88ae84f4a2c8576d5e5b039fde6f1096f958dfca0c67b75e7eb8e82c865e8"
+      },
+      {
+        "parentRecordId": "async-004",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 41,
+        "contentHash": "d678b917ee27602bca8b253fb760cc66a5a278360fe1e8a267be1cb86d4a7468"
+      },
+      {
+        "parentRecordId": "async-004",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 65,
+        "contentHash": "45bea45e8b4a44e7eab7b54832f1e56b96ee9909f6b6514eeef29886dc7265f8"
+      },
+      {
+        "parentRecordId": "async-004",
+        "field": "investigationSteps",
+        "index": 2,
+        "start": 0,
+        "end": 66,
+        "contentHash": "c66a6edba78abeeeb1179ab483073590844fe2171339fd7172a18ff9428926ec"
+      },
+      {
+        "parentRecordId": "async-004",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 192,
+        "contentHash": "b7007b6ed3ac316b7e8b53b5efb9a6b37b0523f793fd149bbfc7a9c7a49c733a"
+      },
+      {
+        "parentRecordId": "async-004",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 150,
+        "contentHash": "98934126b02451dd349101d8bb0809e5cb86e460e9f0cf835a74baa964c9acd7"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1,
+        2
+      ],
+      "cause": [
+        3,
+        4,
+        5
+      ],
+      "investigation": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "remediation": [
+        10
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:mid-001",
+    "question": "Diagnose Incorrect Middleware Order",
+    "variations": [
+      "What possible causes and checks apply to Incorrect Middleware Order?",
+      "How can I investigate Incorrect Middleware Order?",
+      "Explain the troubleshooting guidance for Incorrect Middleware Order"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Incorrect Middleware Order",
+      "incorrect middleware order",
+      "body parser not working",
+      "req.body is undefined"
+    ],
+    "technologies": [
+      "Express"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "mid-001",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 26,
+        "contentHash": "0151c3c173f51d7c22e21266635799552ae3cfdeb9aaf3f31ea5a224540a5bc5"
+      },
+      {
+        "parentRecordId": "mid-001",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 23,
+        "contentHash": "305eb7be24fe413fdffa5ed304eab24ded0c9d06969b24ab4de884c029c13bc3"
+      },
+      {
+        "parentRecordId": "mid-001",
+        "field": "symptoms",
+        "index": 2,
+        "start": 0,
+        "end": 21,
+        "contentHash": "b5861cf95529f60f6f046338d5b5b1c7e25af82f06ed034073e1310f1febdb3e"
+      },
+      {
+        "parentRecordId": "mid-001",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 55,
+        "contentHash": "5759b8f1a018a37d21c11de68ed1286f8bc142404b59e0d9270df234be7ee85e"
+      },
+      {
+        "parentRecordId": "mid-001",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 40,
+        "contentHash": "d3fef08fbb3703636f196b8e83e4314598f89608b3a5bf6e11ef016d7205f972"
+      },
+      {
+        "parentRecordId": "mid-001",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 44,
+        "contentHash": "b76c76ac66ba5fac23009bc9e4d1ba564344bbf230d76aa098a779f45d1cde0b"
+      },
+      {
+        "parentRecordId": "mid-001",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 73,
+        "contentHash": "4a3abdc80bae8214dbf7c2990342c08109e195a604e8123f6a01533512d060a5"
+      },
+      {
+        "parentRecordId": "mid-001",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 88,
+        "contentHash": "c1d20dc4e1571cda416ba9a2bafa20c7abad24375c3e83ddb7e9f73356b6e114"
+      },
+      {
+        "parentRecordId": "mid-001",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 108,
+        "contentHash": "470f96b696416a39c8c29b87036943a2dc2b951f625af2861ef30dc76c4c5c12"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1,
+        2
+      ],
+      "cause": [
+        3,
+        4
+      ],
+      "investigation": [
+        5,
+        6,
+        7
+      ],
+      "remediation": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:mid-002",
+    "question": "Diagnose Invalid Error-Handler Signature",
+    "variations": [
+      "What possible causes and checks apply to Invalid Error-Handler Signature?",
+      "How can I investigate Invalid Error-Handler Signature?",
+      "Explain the troubleshooting guidance for Invalid Error-Handler Signature"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Invalid Error-Handler Signature",
+      "invalid error-handler signature",
+      "error middleware ignored",
+      "express error handler not called"
+    ],
+    "technologies": [
+      "Express"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "mid-002",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 31,
+        "contentHash": "23d4b92cb6864e87ec5d2fb26412e592f5083510e050d352688e6a464f8b9b87"
+      },
+      {
+        "parentRecordId": "mid-002",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 24,
+        "contentHash": "6e76ba6cf5890990711006ec1962f6e161f36abe4ba38ddcf177fc72dd23f2b3"
+      },
+      {
+        "parentRecordId": "mid-002",
+        "field": "symptoms",
+        "index": 2,
+        "start": 0,
+        "end": 32,
+        "contentHash": "deab0b15e28b04753c8ebc0c8e9830c37a974cc305e649cefaa336108b0cb50e"
+      },
+      {
+        "parentRecordId": "mid-002",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 47,
+        "contentHash": "ce2efc963087687ffe6c451675d539c5592b7ed066430625819f0ef8c475912c"
+      },
+      {
+        "parentRecordId": "mid-002",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 66,
+        "contentHash": "73fe7f6322a9e304f3064fc7f9281c091eefc9fe5a7ac50255e511b18503a84d"
+      },
+      {
+        "parentRecordId": "mid-002",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 49,
+        "contentHash": "f28f3ab7e5f188a391c37807a0b8c4b5d70f5d69a1173536b2c9626dfd55bbc7"
+      },
+      {
+        "parentRecordId": "mid-002",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 65,
+        "contentHash": "3dfa26642f3c6936ffde2fec58ffcc22ee8a83e36f1669067536c1e4c126b939"
+      },
+      {
+        "parentRecordId": "mid-002",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 90,
+        "contentHash": "9e55baa12d61db552d9345c27d738898244013891d6f810ad69de0d1d83675be"
+      },
+      {
+        "parentRecordId": "mid-002",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 84,
+        "contentHash": "067bd656bf08c62d06f9143604b6d0204268ef6b37babf8dce9d99feb055abe3"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1,
+        2
+      ],
+      "cause": [
+        3,
+        4
+      ],
+      "investigation": [
+        5,
+        6,
+        7
+      ],
+      "remediation": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:mid-003",
+    "question": "Diagnose Auth Middleware On Wrong Route",
+    "variations": [
+      "What possible causes and checks apply to Auth Middleware On Wrong Route?",
+      "How can I investigate Auth Middleware On Wrong Route?",
+      "Explain the troubleshooting guidance for Auth Middleware On Wrong Route"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Auth Middleware On Wrong Route",
+      "auth middleware on wrong route",
+      "unauthorized check blocked public routes"
+    ],
+    "technologies": [
+      "Express"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "mid-003",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 30,
+        "contentHash": "6764ceac8a1d7516c6fb9588030feff1b1dfb5445a1535a75f7923d3aa2b1462"
+      },
+      {
+        "parentRecordId": "mid-003",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 40,
+        "contentHash": "6dd014729d7fb6e4c899d54a2b26307fe62606f36cc7a47c0d97a75f4f2de75e"
+      },
+      {
+        "parentRecordId": "mid-003",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 103,
+        "contentHash": "b646d59ad38301a4645c227f0725a4d6bb3d422e3f161cb36499585de6cca9b1"
+      },
+      {
+        "parentRecordId": "mid-003",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 28,
+        "contentHash": "05434809d60da81c6508e09bbf0a58cb883921b29bd4a838ad79bd72479c0e03"
+      },
+      {
+        "parentRecordId": "mid-003",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 70,
+        "contentHash": "5b7fcfa7bd8cca691b9a7a3073ff3837fded6cf837a147a0792cfc24e74f4563"
+      },
+      {
+        "parentRecordId": "mid-003",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 99,
+        "contentHash": "3adb5108635092edb5cdbcb20546d41f20bbdcb6c9b7357abd675285b5ec00f2"
+      },
+      {
+        "parentRecordId": "mid-003",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 93,
+        "contentHash": "688b780cc182d14c491cf9e81b0dc10259006be920a8aab4a0f9cc178d2fa319"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1
+      ],
+      "cause": [
+        2
+      ],
+      "investigation": [
+        3,
+        4,
+        5
+      ],
+      "remediation": [
+        6
+      ]
+    }
+  },
+  {
+    "id": "qa:diagnostic:mid-004",
+    "question": "Diagnose Missing Late Body Parser",
+    "variations": [
+      "What possible causes and checks apply to Missing Late Body Parser?",
+      "How can I investigate Missing Late Body Parser?",
+      "Explain the troubleshooting guidance for Missing Late Body Parser"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "definition",
+      "concept",
+      "troubleshooting",
+      "implementation"
+    ],
+    "topicAnchors": [
+      "Missing Late Body Parser",
+      "missing late body parser",
+      "json body parse error",
+      "payload too large"
+    ],
+    "technologies": [
+      "Express"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "mid-004",
+        "field": "symptoms",
+        "index": 0,
+        "start": 0,
+        "end": 24,
+        "contentHash": "697fde9a3ba96be70cc3660c0deae1da5c109cc35b9e99de7f59265ab8233b00"
+      },
+      {
+        "parentRecordId": "mid-004",
+        "field": "symptoms",
+        "index": 1,
+        "start": 0,
+        "end": 21,
+        "contentHash": "cd9992a777fc83cf8b2504ba9c909c5d31f60aa647800fea0651591735456f41"
+      },
+      {
+        "parentRecordId": "mid-004",
+        "field": "symptoms",
+        "index": 2,
+        "start": 0,
+        "end": 17,
+        "contentHash": "f8036bc8763c37cb7e0982ea77c6ce5d157a13e2d173cbca0f3d342ecb83ca26"
+      },
+      {
+        "parentRecordId": "mid-004",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 42,
+        "contentHash": "93e5568e655b8481fc87e6122c93fca38eb883a106316da84f8ba13d1eabbf1f"
+      },
+      {
+        "parentRecordId": "mid-004",
+        "field": "commonCauses",
+        "index": 1,
+        "start": 0,
+        "end": 28,
+        "contentHash": "781cfeb8797cc076d5bf749ec2ca652fc85625b9d7eddeb5c14e40e287531900"
+      },
+      {
+        "parentRecordId": "mid-004",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 44,
+        "contentHash": "1c5a2b56c01388b14679b90c45176f8065ca712c274c434f65d45adfc65cc682"
+      },
+      {
+        "parentRecordId": "mid-004",
+        "field": "investigationSteps",
+        "index": 1,
+        "start": 0,
+        "end": 39,
+        "contentHash": "993428f8ff8d8d3fd239bde889c5a2033b335e9a8da8d3c8a3ab114565fa2e72"
+      },
+      {
+        "parentRecordId": "mid-004",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 88,
+        "contentHash": "3c97a772e01963fa8b3053874347b346a40767bb55869366ecc85e6d156abe12"
+      },
+      {
+        "parentRecordId": "mid-004",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 110,
+        "contentHash": "3f0b8773a3f71b0fff109447ef9097f9030aacd18a8627ea756e7985a424a721"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": [],
+    "facetRefs": {
+      "definition": [
+        0,
+        1,
+        2
+      ],
+      "cause": [
+        3,
+        4
+      ],
+      "investigation": [
+        5,
+        6,
+        7
+      ],
+      "remediation": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "qa:postgresql-sql:pool-lifecycle",
+    "question": "What is PostgreSQL connection pooling?",
+    "variations": [
+      "Why is a PostgreSQL connection pool useful?",
+      "How are PostgreSQL pooled clients reused?",
+      "What are the limitations of PostgreSQL connection pooling?"
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept",
+      "definition"
+    ],
+    "technologies": [
+      "PostgreSQL"
+    ],
+    "versions": [],
+    "topicAnchors": [
+      "connection pooling",
+      "connection pool",
+      "pooled clients"
+    ],
+    "refs": [
+      {
+        "parentRecordId": "ki:postgresql-sql:pool-lifecycle",
+        "field": "content",
+        "start": 0,
+        "end": 492,
+        "contentHash": "feffded1e085cbc8decfd0ed2944ece242b41073483e9e557ffe9c98683731bd"
+      }
+    ],
+    "detailedRefs": [
+      {
+        "parentRecordId": "ki:postgresql-sql:pool-lifecycle",
+        "field": "content",
+        "start": 0,
+        "end": 492,
+        "contentHash": "feffded1e085cbc8decfd0ed2944ece242b41073483e9e557ffe9c98683731bd"
+      }
+    ],
+    "relatedQuestions": [],
+    "answerVersion": 1,
+    "concepts": [
+      {
+        "id": "ki:postgresql-sql:pool-lifecycle",
+        "aliases": [
+          "connection pooling",
+          "connection pool",
+          "pooled clients"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ],
+      "mechanism": [
+        0
+      ],
+      "purpose": [
+        0
+      ],
+      "behavior": [
+        0
+      ],
+      "limitation": [
+        0
+      ]
+    }
+  },
+  {
+    "id": "qa:node-express:worker-message-example",
+    "question": "Give a code example for Node worker messages",
+    "variations": [
+      "Show sample code for Node worker message passing",
+      "How can I implement a Node worker message example?",
+      "Give a detailed explanation of the Node worker message example"
+    ],
+    "intent": "implementation",
+    "supportedIntents": [
+      "implementation",
+      "definition",
+      "concept",
+      "configuration"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [],
+    "topicAnchors": [
+      "worker messages",
+      "worker message",
+      "worker message passing"
+    ],
+    "refs": [
+      {
+        "parentRecordId": "ki:node-express:worker-message-example",
+        "field": "content",
+        "start": 0,
+        "end": 669,
+        "contentHash": "20af9283d4c0dd76fbc45431b10327bfe1ce401e3384ed542f0ed5b4bb731e0a"
+      }
+    ],
+    "detailedRefs": [
+      {
+        "parentRecordId": "ki:node-express:worker-message-example",
+        "field": "content",
+        "start": 0,
+        "end": 669,
+        "contentHash": "20af9283d4c0dd76fbc45431b10327bfe1ce401e3384ed542f0ed5b4bb731e0a"
+      }
+    ],
+    "relatedQuestions": [],
+    "answerVersion": 1,
+    "concepts": [
+      {
+        "id": "ki:node-express:worker-message-example",
+        "aliases": [
+          "worker messages",
+          "worker message",
+          "worker message passing"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "implementation": [
+        0
+      ],
+      "example": [
+        0
+      ],
+      "mechanism": [
+        0
+      ],
+      "limitation": [
+        0
+      ]
+    },
+    "codeRefs": [
+      {
+        "parentRecordId": "ki:node-express:worker-message-example",
+        "field": "content",
+        "start": 0,
+        "end": 669,
+        "contentHash": "20af9283d4c0dd76fbc45431b10327bfe1ce401e3384ed542f0ed5b4bb731e0a"
+      }
+    ]
+  },
+  {
+    "id": "qa:node-express:router-mount-example",
+    "question": "Give a code example for mounting an Express router",
+    "variations": [
+      "Show sample code that mounts an Express router",
+      "How can I implement an Express router mounting example?",
+      "Give a detailed explanation of the Express router mounting example"
+    ],
+    "intent": "implementation",
+    "supportedIntents": [
+      "implementation",
+      "definition",
+      "concept",
+      "configuration"
+    ],
+    "technologies": [
+      "Express"
+    ],
+    "versions": [
+      "express 5"
+    ],
+    "topicAnchors": [
+      "router mounting",
+      "mounting an Express router",
+      "mounts an Express router"
+    ],
+    "refs": [
+      {
+        "parentRecordId": "ki:node-express:router-mount-example",
+        "field": "content",
+        "start": 0,
+        "end": 665,
+        "contentHash": "16c96fbef8fcc0a68c406dc89b118d4e981c1c8ec3a2a6b0971d794083095b61"
+      }
+    ],
+    "detailedRefs": [
+      {
+        "parentRecordId": "ki:node-express:router-mount-example",
+        "field": "content",
+        "start": 0,
+        "end": 665,
+        "contentHash": "16c96fbef8fcc0a68c406dc89b118d4e981c1c8ec3a2a6b0971d794083095b61"
+      }
+    ],
+    "relatedQuestions": [],
+    "answerVersion": 1,
+    "concepts": [
+      {
+        "id": "ki:node-express:router-mount-example",
+        "aliases": [
+          "router mounting",
+          "mounting an Express router",
+          "mounts an Express router"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "implementation": [
+        0
+      ],
+      "example": [
+        0
+      ],
+      "mechanism": [
+        0
+      ],
+      "limitation": [
+        0
+      ]
+    },
+    "codeRefs": [
+      {
+        "parentRecordId": "ki:node-express:router-mount-example",
+        "field": "content",
+        "start": 0,
+        "end": 665,
+        "contentHash": "16c96fbef8fcc0a68c406dc89b118d4e981c1c8ec3a2a6b0971d794083095b61"
+      }
+    ]
+  },
+  {
+    "id": "qa:postgresql-sql:transaction-savepoint-recovery",
+    "question": "What happens when a statement fails inside a PostgreSQL transaction?",
+    "variations": [
+      "How can a PostgreSQL savepoint recover from a statement error?",
+      "Does rolling back to a savepoint cancel the whole PostgreSQL transaction?",
+      "Explain PostgreSQL transaction error recovery with savepoints"
+    ],
+    "intent": "concept",
+    "supportedIntents": [
+      "concept",
+      "definition"
+    ],
+    "technologies": [
+      "PostgreSQL"
+    ],
+    "versions": [
+      "postgresql 17"
+    ],
+    "topicAnchors": [
+      "statement fails",
+      "transaction error",
+      "savepoint recovery",
+      "rolling back to a savepoint"
+    ],
+    "refs": [
+      {
+        "parentRecordId": "ki:postgresql-sql:transaction-savepoint-recovery",
+        "field": "content",
+        "start": 0,
+        "end": 563,
+        "contentHash": "2754f0127b5be7d921d37bbf33f64a6e6db56fe0e89728cf7642b991b707e000"
+      }
+    ],
+    "detailedRefs": [
+      {
+        "parentRecordId": "ki:postgresql-sql:transaction-savepoint-recovery",
+        "field": "content",
+        "start": 0,
+        "end": 563,
+        "contentHash": "2754f0127b5be7d921d37bbf33f64a6e6db56fe0e89728cf7642b991b707e000"
+      }
+    ],
+    "relatedQuestions": [],
+    "answerVersion": 1,
+    "concepts": [
+      {
+        "id": "ki:postgresql-sql:transaction-savepoint-recovery",
+        "aliases": [
+          "statement fails",
+          "transaction error",
+          "savepoint recovery",
+          "rolling back to a savepoint"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ],
+      "mechanism": [
+        0
+      ],
+      "behavior": [
+        0
+      ],
+      "limitation": [
+        0
+      ],
+      "remediation": [
+        0
+      ]
+    }
   }
 ]

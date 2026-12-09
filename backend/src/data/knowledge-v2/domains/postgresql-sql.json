@@ -478,5 +478,68 @@
         "verifiedAt": "2026-12-09"
       }
     ]
+  },
+  {
+    "id": "ki:postgresql-sql:pool-lifecycle",
+    "title": "PostgreSQL connection pooling lifecycle",
+    "topic": "PostgreSQL connection pooling lifecycle",
+    "category": "Database",
+    "domain": "postgresql-sql",
+    "knowledgeType": "concept",
+    "content": "A PostgreSQL connection pool reuses a bounded set of connected clients, avoiding a new connection handshake for every operation. Checking out a client reserves it until release; failing to return it can leave later requests waiting. Use pool.query for a standalone query when no transaction needs one reserved client. For a checked-out client, release in finally after the work completes. Set an appropriate pool size and timeout; adding connections cannot fix slow queries or leaked clients.",
+    "keywords": [
+      "PostgreSQL connection pooling lifecycle",
+      "connection pooling",
+      "connection pool",
+      "pooled clients"
+    ],
+    "applicability": {
+      "technology": "PostgreSQL",
+      "versionScope": "node-postgres pooling documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "completion:pool-lifecycle",
+        "title": "PostgreSQL connection pooling lifecycle",
+        "publisher": "node-postgres",
+        "url": "https://node-postgres.com/features/pooling",
+        "section": "Why?; Checkout, use, and return; Single query",
+        "version": "node-postgres pooling documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:postgresql-sql:transaction-savepoint-recovery",
+    "title": "PostgreSQL transaction error and savepoint recovery",
+    "topic": "PostgreSQL transaction error and savepoint recovery",
+    "category": "Database",
+    "domain": "postgresql-sql",
+    "knowledgeType": "concept",
+    "content": "An error inside an explicit PostgreSQL transaction leaves it aborted: subsequent work cannot proceed normally until rollback. ROLLBACK cancels the transaction. If a savepoint was established before the failing operation, ROLLBACK TO that savepoint discards later work and permits the transaction to continue. Releasing a savepoint does not commit the surrounding transaction. This recovery mechanism lets an application handle an expected statement failure without discarding successful work before the savepoint; it is not a reason to ignore unexpected failures.",
+    "keywords": [
+      "PostgreSQL transaction error and savepoint recovery",
+      "statement fails",
+      "transaction error",
+      "savepoint recovery",
+      "rolling back to a savepoint"
+    ],
+    "applicability": {
+      "technology": "PostgreSQL",
+      "versionScope": "PostgreSQL 17"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "completion:transaction-savepoint-recovery",
+        "title": "PostgreSQL transaction error and savepoint recovery",
+        "publisher": "PostgreSQL",
+        "url": "https://www.postgresql.org/docs/17/tutorial-transactions.html",
+        "section": "3.4. Transactions; savepoints",
+        "version": "PostgreSQL 17",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
   }
 ]

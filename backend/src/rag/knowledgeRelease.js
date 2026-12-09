@@ -10,6 +10,7 @@ import {loadKnowledgeCorpus,knowledgeFiles,defaultDataDir} from './knowledgeCorp
 import {tokenizeTechnical} from './lexicalRetrieval.js';
 import {formatKnowledgeEntry} from '../services/retrievalContract.js';
 import {answerSourceText} from './answerSource.js';
+import {ANSWER_POLICY_VERSION,ANSWER_FACETS} from './answerConcepts.js';
 const releases=new WeakSet();
 export const releaseDirectory=fileURLToPath(new URL('../data/knowledge-v2/',import.meta.url));
 export const ANSWER_INTENTS=Object.freeze(['definition','concept','comparison','implementation','configuration','troubleshooting','architecture']);
@@ -59,6 +60,11 @@ export function validateQuestionAnswers(answers,records){
       (a.supportedIntents&&(!Array.isArray(a.supportedIntents)||!a.supportedIntents.length||!a.supportedIntents.every(i=>ANSWER_INTENTS.includes(i))))||
       [a.question,...a.variations].some(unsafe)||!Array.isArray(a.relatedQuestions)||a.relatedQuestions.some(id=>!answers.some(other=>other.id===id)))throw new Error('Invalid answer applicability or references');
     const unique=new Set([a.question,...a.variations].map(normalizeQuestion));if(unique.size!==a.variations.length+1)throw new Error('Trivial duplicate question variations');
+    if(a.concepts&&(!Array.isArray(a.concepts)||!a.concepts.length||a.concepts.some(c=>!nonempty(c.id)||!Array.isArray(c.aliases)||!c.aliases.length||!c.aliases.every(nonempty))))throw new Error('Invalid governed concepts');
+    if(a.facetRefs){
+      if(typeof a.facetRefs!=='object'||Array.isArray(a.facetRefs)||!Object.keys(a.facetRefs).length)throw new Error('Invalid answer facets');
+      for(const [facet,indices]of Object.entries(a.facetRefs))if(!ANSWER_FACETS.includes(facet)||!Array.isArray(indices)||!indices.length||indices.some(i=>!Number.isInteger(i)||i<0||i>=a.refs.length))throw new Error('Invalid facet source references');
+    }
     for(const ref of a.refs){let value;try{value=answerSourceText(byId.get(ref.parentRecordId),ref);}catch{throw new Error('Broken or stale answer source span');}
       if(sha256(value)!==ref.contentHash||!Number.isInteger(ref.start)||!Number.isInteger(ref.end)||ref.start<0||ref.end>value.length||ref.end<=ref.start)throw new Error('Broken or stale answer source span');
     }
@@ -85,7 +91,7 @@ export function prepareKnowledgeRelease({records,answers,sources,legacy,version=
   const identity=sha256({chunkingVersion:CHUNKING_VERSION,metadataSchemaVersion:METADATA_SCHEMA_VERSION,options:effectiveOptions,chunks:manifest.map(({id,contentHash,metadataHash})=>({id,contentHash,metadataHash}))});
   const snapshotStart=performance.now(),snapshot=buildRetrievalSnapshot({corpusIdentity:identity,chunkingVersion:CHUNKING_VERSION,metadataSchemaVersion:METADATA_SCHEMA_VERSION,options:effectiveOptions,manifest,chunks:chunks.map(c=>({...c,metadata:{...c.metadata,corpusIdentity:identity}}))});
   const snapshotMs=performance.now()-snapshotStart;
-  const releaseIdentity=sha256({version,corpusIdentity:identity,answers,sources,policyVersion:'local-sufficiency-v1'});
+  const releaseIdentity=sha256({version,corpusIdentity:identity,answers,sources,policyVersion:ANSWER_POLICY_VERSION});
   const owned=deepFreeze(structuredClone({records:all,answers,sources})),byId=new Map(owned.records.map(r=>[r.id,r]));
   const release=Object.freeze({version,releaseIdentity,corpusIdentity:identity,snapshot,...owned,getRecord:id=>byId.get(id),vectorGeneration:null,
     report:deepFreeze({parentCount:all.length,newParents:records.length,legacyParents:legacy.records.length,chunkCount:chunks.length,answers:answers.length,questionVariations:answers.reduce((n,a)=>n+1+a.variations.length,0),sourceReviews:sources.filter(s=>s.status==='reviewed').length,quarantinedSources:sources.filter(s=>s.status!=='reviewed').length,duplicates,conflicts:qa.conflicts,preparationMs:performance.now()-started,timings:{validationMs,duplicateMs,chunkingMs,metadataMs,snapshotAndLexicalIndexMs:snapshotMs}})});

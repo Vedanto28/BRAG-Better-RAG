@@ -18,7 +18,7 @@
     {
       "id": "node-express",
       "path": "domains/node-express.json",
-      "sha256": "6060a077c2767c7c2391aa313f3e124c08ea897f95e12ed4604860bbe4e71874"
+      "sha256": "375fed3ea8c750d3459a7f424db0b3bccc6e9eb09f178cc04785289a7e08e976"
     },
     {
       "id": "react-frontend",
@@ -33,7 +33,7 @@
     {
       "id": "postgresql-sql",
       "path": "domains/postgresql-sql.json",
-      "sha256": "cb0c8876908b461a539a4db82a5bf8a4d9f3d071684c2ef36ccc081c9be9ded1"
+      "sha256": "d3ae9ca8f3333f8b8379e4559e26adbba68567dd52cc7b04f022563fe98d695c"
     },
     {
       "id": "mongodb-redis",
@@ -118,10 +118,10 @@
   ],
   "sources": {
     "path": "sources.json",
-    "sha256": "8e57539c8248bdd6beb1d8f8d560e9ccbdf279d2bb858d7470f565d55e908d08"
+    "sha256": "8099e5fcd1785916a356daaf246a1918f63f2cd2d4efa2b63fd0ff36b7c0772d"
   },
   "answers": {
     "path": "question-answer.json",
-    "sha256": "dca24f62d3c551218ddfd9625d6af7c939209343bea2b0c9fe5501b51f69cf0f"
+    "sha256": "fc86f52dc0cb5036d984a645dcd5bfd73d6832585407dcc9203fab837bae06ba"
   }
 }

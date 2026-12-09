@@ -1314,5 +1314,61 @@
     "independentHumanReview": false,
     "reviewNotes": "Inspected referenced HTTP documentation; original factual summary, independent human review pending.",
     "reusePolicy": "Original factual paraphrase with attribution; no unrestricted republication assumed."
+  },
+  {
+    "id": "completion:pool-lifecycle",
+    "url": "https://node-postgres.com/features/pooling",
+    "publisher": "node-postgres",
+    "title": "PostgreSQL connection pooling lifecycle",
+    "section": "Why?; Checkout, use, and return; Single query",
+    "version": "node-postgres pooling documentation inspected 2026-12-09",
+    "status": "reviewed",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "agent",
+    "independentHumanReview": false,
+    "reviewNotes": "Agent inspected the linked official documentation sections; authored original explanation and examples. Independent human factual review pending.",
+    "reusePolicy": "Original paraphrase and original minimal example with attribution; no unrestricted republication assumed."
+  },
+  {
+    "id": "completion:worker-message-example",
+    "url": "https://nodejs.org/api/worker_threads.html",
+    "publisher": "Node",
+    "title": "Node worker message example",
+    "section": "worker_threads.parentPort",
+    "version": "Node worker_threads API; example executed on Node 24.4.1",
+    "status": "reviewed",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "agent",
+    "independentHumanReview": false,
+    "reviewNotes": "Agent inspected the linked official documentation sections; authored original explanation and examples. Independent human factual review pending.",
+    "reusePolicy": "Original paraphrase and original minimal example with attribution; no unrestricted republication assumed."
+  },
+  {
+    "id": "completion:router-mount-example",
+    "url": "https://expressjs.com/en/guide/routing/",
+    "publisher": "Express",
+    "title": "Express router mounting example",
+    "section": "express.Router",
+    "version": "Express 5",
+    "status": "reviewed",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "agent",
+    "independentHumanReview": false,
+    "reviewNotes": "Agent inspected the linked official documentation sections; authored original explanation and examples. Independent human factual review pending.",
+    "reusePolicy": "Original paraphrase and original minimal example with attribution; no unrestricted republication assumed."
+  },
+  {
+    "id": "completion:transaction-savepoint-recovery",
+    "url": "https://www.postgresql.org/docs/17/tutorial-transactions.html",
+    "publisher": "PostgreSQL",
+    "title": "PostgreSQL transaction error and savepoint recovery",
+    "section": "3.4. Transactions; savepoints",
+    "version": "PostgreSQL 17",
+    "status": "reviewed",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "agent",
+    "independentHumanReview": false,
+    "reviewNotes": "Agent inspected the linked official documentation sections; authored original explanation and examples. Independent human factual review pending.",
+    "reusePolicy": "Original paraphrase and original minimal example with attribution; no unrestricted republication assumed."
   }
 ]
