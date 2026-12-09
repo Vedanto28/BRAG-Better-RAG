@@ -178,5 +178,305 @@
         "verifiedAt": "2026-12-09"
       }
     ]
+  },
+  {
+    "id": "ki:postgresql-sql:inner-left-join",
+    "title": "PostgreSQL inner and left joins",
+    "topic": "PostgreSQL inner and left joins",
+    "category": "Database",
+    "domain": "postgresql-sql",
+    "knowledgeType": "concept",
+    "content": "An INNER JOIN returns matched row combinations from both inputs. A LEFT JOIN also preserves each unmatched left row, filling right-side columns with nulls. Filtering right-side columns in WHERE can remove those null-extended rows, so decide whether a condition belongs in ON or WHERE.",
+    "keywords": [
+      "PostgreSQL inner and left joins",
+      "PostgreSQL",
+      "inner left join"
+    ],
+    "applicability": {
+      "technology": "PostgreSQL",
+      "versionScope": "PostgreSQL 17"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "backend-pg-inner-left-join",
+        "title": "Joined Tables",
+        "publisher": "PostgreSQL",
+        "url": "https://www.postgresql.org/docs/17/queries-table-expressions.html",
+        "section": "Joined Tables",
+        "version": "PostgreSQL 17",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:postgresql-sql:primary-key",
+    "title": "PostgreSQL primary keys",
+    "topic": "PostgreSQL primary keys",
+    "category": "Database",
+    "domain": "postgresql-sql",
+    "knowledgeType": "concept",
+    "content": "A primary key identifies rows using one or more columns that must be unique and non-null. PostgreSQL automatically creates a unique B-tree index for the key. A table has at most one primary key, although it can have additional unique constraints.",
+    "keywords": [
+      "PostgreSQL primary keys",
+      "PostgreSQL",
+      "primary key"
+    ],
+    "applicability": {
+      "technology": "PostgreSQL",
+      "versionScope": "PostgreSQL 17"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "backend-pg-primary-key",
+        "title": "Primary Keys",
+        "publisher": "PostgreSQL",
+        "url": "https://www.postgresql.org/docs/17/ddl-constraints.html",
+        "section": "Primary Keys",
+        "version": "PostgreSQL 17",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:postgresql-sql:foreign-key",
+    "title": "PostgreSQL foreign keys",
+    "topic": "PostgreSQL foreign keys",
+    "category": "Database",
+    "domain": "postgresql-sql",
+    "knowledgeType": "concept",
+    "content": "A foreign key constrains referencing columns to match an existing referenced key, subject to its null and match rules. It helps preserve referential integrity between tables. PostgreSQL does not automatically index the referencing columns, which may matter when referenced rows are updated or deleted.",
+    "keywords": [
+      "PostgreSQL foreign keys",
+      "PostgreSQL",
+      "foreign key"
+    ],
+    "applicability": {
+      "technology": "PostgreSQL",
+      "versionScope": "PostgreSQL 17"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "backend-pg-foreign-key",
+        "title": "Foreign Keys",
+        "publisher": "PostgreSQL",
+        "url": "https://www.postgresql.org/docs/17/ddl-constraints.html",
+        "section": "Foreign Keys",
+        "version": "PostgreSQL 17",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:postgresql-sql:unique-null",
+    "title": "PostgreSQL unique constraints and nulls",
+    "topic": "PostgreSQL unique constraints and nulls",
+    "category": "Database",
+    "domain": "postgresql-sql",
+    "knowledgeType": "concept",
+    "content": "A unique constraint prevents duplicate combinations of its constrained columns. By default PostgreSQL treats nulls as distinct for this purpose, so multiple rows with null can be allowed. NULLS NOT DISTINCT changes that behavior when nulls should conflict.",
+    "keywords": [
+      "PostgreSQL unique constraints and nulls",
+      "PostgreSQL",
+      "unique null"
+    ],
+    "applicability": {
+      "technology": "PostgreSQL",
+      "versionScope": "PostgreSQL 17"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "backend-pg-unique-null",
+        "title": "Unique Constraints",
+        "publisher": "PostgreSQL",
+        "url": "https://www.postgresql.org/docs/17/ddl-constraints.html",
+        "section": "Unique Constraints",
+        "version": "PostgreSQL 17",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:postgresql-sql:transaction-rollback",
+    "title": "PostgreSQL transaction rollback",
+    "topic": "PostgreSQL transaction rollback",
+    "category": "Database",
+    "domain": "postgresql-sql",
+    "knowledgeType": "concept",
+    "content": "A transaction groups statements into an all-or-nothing operation. BEGIN starts an explicit transaction; COMMIT makes its updates permanent, while ROLLBACK cancels its updates. Savepoints permit rolling back part of the transaction without discarding all earlier work.",
+    "keywords": [
+      "PostgreSQL transaction rollback",
+      "PostgreSQL",
+      "transaction rollback"
+    ],
+    "applicability": {
+      "technology": "PostgreSQL",
+      "versionScope": "PostgreSQL 17"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "backend-pg-transaction-rollback",
+        "title": "Transactions",
+        "publisher": "PostgreSQL",
+        "url": "https://www.postgresql.org/docs/17/tutorial-transactions.html",
+        "section": "Transactions",
+        "version": "PostgreSQL 17",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:postgresql-sql:btree-range",
+    "title": "PostgreSQL B-tree indexes",
+    "topic": "PostgreSQL B-tree indexes",
+    "category": "Database",
+    "domain": "postgresql-sql",
+    "knowledgeType": "concept",
+    "content": "PostgreSQL B-tree indexes support equality and ordered range comparisons on sortable data, and can help retrieve rows in index order. The planner may still choose a sequential scan when that is cheaper for the estimated workload. Indexes occupy space and impose maintenance work on writes.",
+    "keywords": [
+      "PostgreSQL B-tree indexes",
+      "PostgreSQL",
+      "btree range"
+    ],
+    "applicability": {
+      "technology": "PostgreSQL",
+      "versionScope": "PostgreSQL 17"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "backend-pg-btree-range",
+        "title": "B-Tree",
+        "publisher": "PostgreSQL",
+        "url": "https://www.postgresql.org/docs/17/indexes-types.html",
+        "section": "B-Tree",
+        "version": "PostgreSQL 17",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:postgresql-sql:explain-analyze",
+    "title": "PostgreSQL EXPLAIN ANALYZE",
+    "topic": "PostgreSQL EXPLAIN ANALYZE",
+    "category": "Database",
+    "domain": "postgresql-sql",
+    "knowledgeType": "concept",
+    "content": "EXPLAIN shows a planned execution strategy, while EXPLAIN ANALYZE executes the statement and reports actual timing and row counts alongside estimates. Compare estimates with actual values to investigate planner misestimates. Because ANALYZE executes the statement, data-changing statements have their normal side effects unless safely rolled back.",
+    "keywords": [
+      "PostgreSQL EXPLAIN ANALYZE",
+      "PostgreSQL",
+      "explain analyze"
+    ],
+    "applicability": {
+      "technology": "PostgreSQL",
+      "versionScope": "PostgreSQL 17"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "backend-pg-explain-analyze",
+        "title": "EXPLAIN ANALYZE",
+        "publisher": "PostgreSQL",
+        "url": "https://www.postgresql.org/docs/17/using-explain.html",
+        "section": "EXPLAIN ANALYZE",
+        "version": "PostgreSQL 17",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:postgresql-sql:offset-pagination",
+    "title": "PostgreSQL LIMIT and OFFSET",
+    "topic": "PostgreSQL LIMIT and OFFSET",
+    "category": "Database",
+    "domain": "postgresql-sql",
+    "knowledgeType": "concept",
+    "content": "LIMIT restricts the number of returned rows and OFFSET skips rows before returning the page. Use an ORDER BY that establishes a predictable order, otherwise pages are not reliably defined. Large offsets can be inefficient because skipped rows still have to be computed.",
+    "keywords": [
+      "PostgreSQL LIMIT and OFFSET",
+      "PostgreSQL",
+      "offset pagination"
+    ],
+    "applicability": {
+      "technology": "PostgreSQL",
+      "versionScope": "PostgreSQL 17"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "backend-pg-offset-pagination",
+        "title": "LIMIT and OFFSET",
+        "publisher": "PostgreSQL",
+        "url": "https://www.postgresql.org/docs/17/queries-limit.html",
+        "section": "LIMIT and OFFSET",
+        "version": "PostgreSQL 17",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:postgresql-sql:keyset-pagination",
+    "title": "PostgreSQL keyset pagination",
+    "topic": "PostgreSQL keyset pagination",
+    "category": "Database",
+    "domain": "postgresql-sql",
+    "knowledgeType": "concept",
+    "content": "Keyset pagination selects rows after the last seen sort key rather than discarding a fixed count of earlier rows. For a stable ascending order on timestamp and unique id, a row comparison can select keys greater than the last pair. Index and null-ordering choices must match the query, and changing data still affects what later pages can see.",
+    "keywords": [
+      "PostgreSQL keyset pagination",
+      "PostgreSQL",
+      "keyset pagination"
+    ],
+    "applicability": {
+      "technology": "PostgreSQL",
+      "versionScope": "PostgreSQL 17"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "backend-pg-keyset-pagination",
+        "title": "Row Constructor Comparison",
+        "publisher": "PostgreSQL",
+        "url": "https://www.postgresql.org/docs/17/functions-comparisons.html",
+        "section": "Row Constructor Comparison",
+        "version": "PostgreSQL 17",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:postgresql-sql:check-constraint",
+    "title": "PostgreSQL check constraints",
+    "topic": "PostgreSQL check constraints",
+    "category": "Database",
+    "domain": "postgresql-sql",
+    "knowledgeType": "concept",
+    "content": "A CHECK constraint requires its expression to evaluate to true or null for each row; false rejects the row. Use NOT NULL separately when a missing value must be rejected, because a null result does not fail a check. Checks are intended for conditions on the row being inserted or updated.",
+    "keywords": [
+      "PostgreSQL check constraints",
+      "PostgreSQL",
+      "check constraint"
+    ],
+    "applicability": {
+      "technology": "PostgreSQL",
+      "versionScope": "PostgreSQL 17"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "backend-pg-check-constraint",
+        "title": "Check Constraints",
+        "publisher": "PostgreSQL",
+        "url": "https://www.postgresql.org/docs/17/ddl-constraints.html",
+        "section": "Check Constraints",
+        "version": "PostgreSQL 17",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
   }
 ]

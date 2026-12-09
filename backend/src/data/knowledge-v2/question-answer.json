@@ -5718,5 +5718,995 @@
     ],
     "comparisonTargets": [],
     "relatedQuestions": []
+  },
+  {
+    "id": "qa:node-express:event-loop-phases",
+    "question": "What are Node event loop phases?",
+    "variations": [
+      "Which event loop phase handles setImmediate callbacks?",
+      "Why can a Node timer run later than its delay?",
+      "What does the Node event loop poll phase process?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "Node event loop phases"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:node-express:event-loop-phases",
+        "field": "content",
+        "start": 0,
+        "end": 256,
+        "contentHash": "e2245f3376b6459e592c2d4537208f77579c2dc5197494084ddd545fb59129d9"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:node-express:nexttick-microtasks",
+    "question": "How does Node schedule nextTick and promise callbacks?",
+    "variations": [
+      "Why can recursive process.nextTick calls starve I/O?",
+      "Are promise callbacks and process.nextTick in the same queue?",
+      "Is top-level nextTick ordering identical in every module context?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "Node nextTick and microtasks"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:node-express:nexttick-microtasks",
+        "field": "content",
+        "start": 0,
+        "end": 332,
+        "contentHash": "6dc481746db00c608a5c2b8e077f6b710b974c62361bbf29caf02c05fb5c5c05"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:node-express:worker-purpose",
+    "question": "When should Node worker threads be used?",
+    "variations": [
+      "Are Node workers useful for CPU-intensive JavaScript?",
+      "Should every asynchronous I/O operation get its own worker?",
+      "How do Node worker threads exchange data?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "Node worker threads for CPU work"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:node-express:worker-purpose",
+        "field": "content",
+        "start": 0,
+        "end": 297,
+        "contentHash": "6666b85d2663a6b35caf1cf1a9df2056f2cef40a6e150edfeaa4a585bf05aee6"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:node-express:shutdown-drain",
+    "question": "What is graceful shutdown for an Express service?",
+    "variations": [
+      "What should an Express app do when it receives SIGTERM?",
+      "Why drain active requests before stopping an Express server?",
+      "Which resources should a service release during shutdown?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "Express graceful shutdown"
+    ],
+    "technologies": [
+      "Express"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:node-express:shutdown-drain",
+        "field": "content",
+        "start": 0,
+        "end": 341,
+        "contentHash": "da4c5ed128dd7b29a9d1a35ea4e6041504de4be9cada4c4d81ca5fac632a6d79"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:node-express:express-router",
+    "question": "What is an Express Router?",
+    "variations": [
+      "How can Express group related routes under a prefix?",
+      "Can an Express router contain middleware and routes?",
+      "What must an Express route handler do after matching a request?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "Express Router"
+    ],
+    "technologies": [
+      "Express"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:node-express:express-router",
+        "field": "content",
+        "start": 0,
+        "end": 266,
+        "contentHash": "c5c09ed70c8da5f2feb287f5832514f285d8116ed3abdfc266224609c83ea8ca"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:node-express:express-route-params",
+    "question": "How do Express route parameters work?",
+    "variations": [
+      "Where does Express expose a named URL parameter?",
+      "What does a users route with :userId capture?",
+      "Why should an Express route parameter be validated?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "Express route parameters"
+    ],
+    "technologies": [
+      "Express"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:node-express:express-route-params",
+        "field": "content",
+        "start": 0,
+        "end": 281,
+        "contentHash": "f2e70cc13d9227b568a65273dcb1f73667bf719b019cd91d3fdc7829b77a885b"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:node-express:express-middleware-chain",
+    "question": "How does Express middleware control flow work?",
+    "variations": [
+      "What does next() do in Express middleware?",
+      "Why can a request hang when middleware neither responds nor calls next?",
+      "Does Express middleware registration order matter?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "Express middleware control flow"
+    ],
+    "technologies": [
+      "Express"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:node-express:express-middleware-chain",
+        "field": "content",
+        "start": 0,
+        "end": 315,
+        "contentHash": "00347bf19011c09b6e0c9097e6c19b2f33122d04fb06daae5e30896153abdc36"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:node-express:response-headers-sent",
+    "question": "What does Node response.headersSent indicate?",
+    "variations": [
+      "Why can a handler not replace headers after sending them?",
+      "How can duplicate response sends be avoided?",
+      "What should an Express handler consider when an error happens after headers are sent?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "Node HTTP response header state"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:node-express:response-headers-sent",
+        "field": "content",
+        "start": 0,
+        "end": 312,
+        "contentHash": "733f863e3298b22de56f9cec4434839de0fd7076fd5c93e571c7428fbd6f4f13"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:node-express:eventemitter-sync",
+    "question": "How are Node EventEmitter listeners executed?",
+    "variations": [
+      "Are EventEmitter listeners called synchronously?",
+      "In what order does EventEmitter invoke registered listeners?",
+      "Why can a slow event listener delay the emitter?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "EventEmitter listener execution"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:node-express:eventemitter-sync",
+        "field": "content",
+        "start": 0,
+        "end": 308,
+        "contentHash": "c72af3044c2c583656ba64864973f7a79f701c9269d86e9892561d9d643cca4e"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:node-express:async-io-worker-pool",
+    "question": "How does Node handle asynchronous I/O?",
+    "variations": [
+      "Does async I/O mean a JavaScript callback cannot block the event loop?",
+      "What kinds of Node operations can use the worker pool?",
+      "Does Node handle all network I/O by creating a JavaScript worker thread?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "Node asynchronous I/O and worker pool"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:node-express:async-io-worker-pool",
+        "field": "content",
+        "start": 0,
+        "end": 320,
+        "contentHash": "0cb59474168abd74008796798d6fb049a2fc2cfe8527959103f59226de10c503"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:postgresql-sql:inner-left-join",
+    "question": "How do inner and left joins differ?",
+    "variations": [
+      "Which rows does a LEFT JOIN preserve without a match?",
+      "What does an INNER JOIN return?",
+      "Why can a WHERE condition remove unmatched left join rows?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "PostgreSQL inner and left joins"
+    ],
+    "technologies": [
+      "PostgreSQL"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:postgresql-sql:inner-left-join",
+        "field": "content",
+        "start": 0,
+        "end": 284,
+        "contentHash": "9c00e7c0b1ff1b2b409b92c3086ecd3fdbf26f9fb284bd6b2fe862cf475ca263"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:postgresql-sql:primary-key",
+    "question": "What does a PostgreSQL primary key enforce?",
+    "variations": [
+      "Can a primary key contain null values?",
+      "Does PostgreSQL create an index for a primary key?",
+      "Can a primary key consist of multiple columns?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "PostgreSQL primary keys"
+    ],
+    "technologies": [
+      "PostgreSQL"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:postgresql-sql:primary-key",
+        "field": "content",
+        "start": 0,
+        "end": 246,
+        "contentHash": "c4e77b92c1580c4e500292b053f35e46fa5dbc6f7ab344b68d8fa97cb76b4499"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:postgresql-sql:foreign-key",
+    "question": "What does a PostgreSQL foreign key enforce?",
+    "variations": [
+      "How does a foreign key protect references between tables?",
+      "Does PostgreSQL automatically index referencing foreign key columns?",
+      "Why can an index on referencing columns matter during deletion?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "PostgreSQL foreign keys"
+    ],
+    "technologies": [
+      "PostgreSQL"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:postgresql-sql:foreign-key",
+        "field": "content",
+        "start": 0,
+        "end": 301,
+        "contentHash": "ca72e372bc67e443eb0005d7b1cd003b4ad3dec69de4bcd476967ec268f32754"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:postgresql-sql:unique-null",
+    "question": "How does a PostgreSQL unique constraint handle nulls?",
+    "variations": [
+      "Can a unique constraint allow more than one null by default?",
+      "What does NULLS NOT DISTINCT change for uniqueness?",
+      "Can a unique constraint cover multiple columns?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "PostgreSQL unique constraints and nulls"
+    ],
+    "technologies": [
+      "PostgreSQL"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:postgresql-sql:unique-null",
+        "field": "content",
+        "start": 0,
+        "end": 256,
+        "contentHash": "385f4099187a869f938297862cd045b89157baec1a1fc32f446da466abf4ec43"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:postgresql-sql:transaction-rollback",
+    "question": "What does rollback do in PostgreSQL?",
+    "variations": [
+      "How can a transaction cancel its changes?",
+      "What is the difference between COMMIT and ROLLBACK?",
+      "How can a savepoint undo part of a transaction?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "PostgreSQL transaction rollback"
+    ],
+    "technologies": [
+      "PostgreSQL"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:postgresql-sql:transaction-rollback",
+        "field": "content",
+        "start": 0,
+        "end": 267,
+        "contentHash": "7ecdf72c718d9f3bcf9e270c4eb0662441ec6007596e3f19ed18c917cc5bbc4e"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:postgresql-sql:btree-range",
+    "question": "When is a PostgreSQL B-tree index useful?",
+    "variations": [
+      "Can a B-tree index support range comparisons?",
+      "Does PostgreSQL always choose a B-tree index when one exists?",
+      "What write cost can an index add?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "PostgreSQL B-tree indexes"
+    ],
+    "technologies": [
+      "PostgreSQL"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:postgresql-sql:btree-range",
+        "field": "content",
+        "start": 0,
+        "end": 289,
+        "contentHash": "513cada8d1d6a0d2f9e24c6d4de8213ebfabf50fef0b3947f3f82d6536b78630"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:postgresql-sql:explain-analyze",
+    "question": "What does PostgreSQL EXPLAIN ANALYZE do?",
+    "variations": [
+      "Does EXPLAIN ANALYZE actually execute the statement?",
+      "How can actual rows be compared with planner estimates?",
+      "Can EXPLAIN ANALYZE on an update change data?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "PostgreSQL EXPLAIN ANALYZE"
+    ],
+    "technologies": [
+      "PostgreSQL"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:postgresql-sql:explain-analyze",
+        "field": "content",
+        "start": 0,
+        "end": 347,
+        "contentHash": "772ee5ebac71bf49f7419dd7a973a5f57189417e738f9d6b66198591e14fb6f7"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:postgresql-sql:offset-pagination",
+    "question": "How does PostgreSQL OFFSET pagination work?",
+    "variations": [
+      "Why is ORDER BY needed for predictable LIMIT pages?",
+      "Why can a large OFFSET be inefficient?",
+      "What does LIMIT do after an OFFSET?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "PostgreSQL LIMIT and OFFSET"
+    ],
+    "technologies": [
+      "PostgreSQL"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:postgresql-sql:offset-pagination",
+        "field": "content",
+        "start": 0,
+        "end": 269,
+        "contentHash": "7b31f7beb9bab1b992c329a5a287d4c56ebb3430f89b99a33ab32f7d657b8bfd"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:postgresql-sql:keyset-pagination",
+    "question": "How does PostgreSQL keyset pagination work?",
+    "variations": [
+      "How can a last-seen timestamp and id select the next page?",
+      "Why use a unique tie-breaker in keyset pagination?",
+      "Does keyset pagination guarantee an unchanged dataset between requests?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "PostgreSQL keyset pagination"
+    ],
+    "technologies": [
+      "PostgreSQL"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:postgresql-sql:keyset-pagination",
+        "field": "content",
+        "start": 0,
+        "end": 343,
+        "contentHash": "52bfc929f0802de43954eb8faf67ee5afd4169cef283eef7826525080532644c"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:postgresql-sql:check-constraint",
+    "question": "How does a PostgreSQL CHECK constraint handle null?",
+    "variations": [
+      "Does a null check expression reject a row?",
+      "Why might CHECK need a separate NOT NULL constraint?",
+      "When is a PostgreSQL check constraint evaluated?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "PostgreSQL check constraints"
+    ],
+    "technologies": [
+      "PostgreSQL"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:postgresql-sql:check-constraint",
+        "field": "content",
+        "start": 0,
+        "end": 288,
+        "contentHash": "598bb94b81fea04e8438b8ddabfa7073ace4725683cef8751b81bf14d1bf4fbc"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:http-rest:401-challenge",
+    "question": "What does HTTP 401 mean?",
+    "variations": [
+      "When does a server return HTTP 401?",
+      "What authentication header accompanies a 401 response?",
+      "Can a client retry a 401 request with suitable credentials?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "HTTP 401 authentication challenge"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:http-rest:401-challenge",
+        "field": "content",
+        "start": 0,
+        "end": 276,
+        "contentHash": "4b3725983e2cc8c0ac33a4fb07a6e71e6791d2c08f00ce17a3d5cde2a5f5f6e4"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:http-rest:403-forbidden",
+    "question": "What does HTTP 403 mean?",
+    "variations": [
+      "Why might a server refuse an understood request with 403?",
+      "Does reauthentication generally resolve a 403 permission denial?",
+      "What should be checked when a resource returns 403?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "HTTP 403 forbidden"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:http-rest:403-forbidden",
+        "field": "content",
+        "start": 0,
+        "end": 280,
+        "contentHash": "194072fa019bdf6c12d2d2e6d7424aed169d395397b9a2b1a40b0781f72b511c"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:http-rest:502-gateway",
+    "question": "What does HTTP 502 indicate?",
+    "variations": [
+      "Who returns a 502 bad gateway response?",
+      "What should be inspected when a gateway receives an invalid upstream response?",
+      "Does a 502 status identify the exact underlying defect?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "HTTP 502 bad gateway"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:http-rest:502-gateway",
+        "field": "content",
+        "start": 0,
+        "end": 310,
+        "contentHash": "21c40129e64ec1e210c205729f2a89d989c7960302d12a7cc4a008843d5c1f95"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:http-rest:503-unavailable",
+    "question": "What does HTTP 503 mean?",
+    "variations": [
+      "When might a service return 503?",
+      "How can Retry-After help a client handle 503?",
+      "Does HTTP 503 establish the exact cause of an outage?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "HTTP 503 service unavailable"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:http-rest:503-unavailable",
+        "field": "content",
+        "start": 0,
+        "end": 264,
+        "contentHash": "a9f5a1ed97a68bda61624c2e5f6859901a90628075f91c5a2b68ae8dafff2b1d"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:http-rest:504-timeout",
+    "question": "What does HTTP 504 mean?",
+    "variations": [
+      "Why does a gateway return 504?",
+      "What should be inspected after an upstream gateway timeout?",
+      "Does a 504 prove an upstream side effect did not occur?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "HTTP 504 gateway timeout"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:http-rest:504-timeout",
+        "field": "content",
+        "start": 0,
+        "end": 298,
+        "contentHash": "829e25c4176f7edb24f561b1e3a27c295129f6d2381f84b3c7f23757b5b512ff"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:http-rest:content-type",
+    "question": "What does the HTTP Content-Type header describe?",
+    "variations": [
+      "How does a server identify a JSON request body media type?",
+      "Does application/json prove a request body is valid?",
+      "Can Content-Type appear on a response as well as a request?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "HTTP Content-Type header"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:http-rest:content-type",
+        "field": "content",
+        "start": 0,
+        "end": 286,
+        "contentHash": "9784fdac18aeb875830de64832923cb3b810af006d4d23b706f01b2952a76139"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:http-rest:accept-header",
+    "question": "What does the HTTP Accept header do?",
+    "variations": [
+      "How can a client express preferred response media types?",
+      "How is Accept different from Content-Type?",
+      "Does an Accept header itself describe the request body media type?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "HTTP Accept header"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:http-rest:accept-header",
+        "field": "content",
+        "start": 0,
+        "end": 311,
+        "contentHash": "3f1a9bcf6f66733762bd6fb2b1b649a020d8f81a7d9980661bd39bc99f2f89bf"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:http-rest:bearer-token",
+    "question": "How does bearer token authentication work?",
+    "variations": [
+      "How is a bearer token sent in an Authorization header?",
+      "Why must bearer tokens be protected from disclosure?",
+      "Does possessing a bearer token grant access to every resource?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "Bearer token authentication"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:http-rest:bearer-token",
+        "field": "content",
+        "start": 0,
+        "end": 326,
+        "contentHash": "35b0d786bdb042a065689f966cd58b8d61ee64265f6750d82b4393c22282b509"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:http-rest:cookie-security",
+    "question": "What do Secure HttpOnly and SameSite cookies do?",
+    "variations": [
+      "Can JavaScript read an HttpOnly cookie through document.cookie?",
+      "What does the Secure cookie attribute restrict?",
+      "How does SameSite relate to cross-site cookie requests?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "HTTP cookie security attributes"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:http-rest:cookie-security",
+        "field": "content",
+        "start": 0,
+        "end": 326,
+        "contentHash": "bb6832a8f1f5c78f4875e723412b0756260433220349abb09600daf6685989d2"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:http-rest:rate-limit-429",
+    "question": "What does HTTP 429 mean?",
+    "variations": [
+      "How can a client respond to a 429 rate limit?",
+      "What may Retry-After say on a 429 response?",
+      "Why should retries consider the safety of the original operation?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "HTTP 429 rate limiting"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:http-rest:rate-limit-429",
+        "field": "content",
+        "start": 0,
+        "end": 265,
+        "contentHash": "b71de6a76159214b9dab017bea00c66cca2388c687ebe181a86df9b42e11b4ed"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
   }
 ]

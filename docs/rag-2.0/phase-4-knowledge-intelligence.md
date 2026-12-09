@@ -1,5 +1,7 @@
 # Phase 4: knowledge intelligence and local answering
 
+The subsequent backend expansion supersedes the historical counts in this report: see [backend expansion results](phase-4-backend-expansion.md) for 264 parents, 296 chunks, 200 answers and 776 question phrasings, and for current evaluation limitations.
+
 ## Knowledge expansion checkpoint
 
 Two agent-reviewed authoring batches add 10 React and 10 JavaScript parents, each with a governed answer and three alternative questions. The current validated release contains 234 parents (44 inherited diagnostic and 190 general), 266 chunks, 170 answers and 656 question phrasings. The additions use 20 separately recorded official React and MDN source reviews; independent human factual and licensing review remains pending. Existing three legacy data files are unchanged. Source-span and manifest validation passes, and the configured duplicate check reports no exact or near pairs. The requested current-pass target of 50 added parents and 200 added phrasings remains unmet by 30 parents and 120 phrasings. The earlier measurements below are historical and must not be presented as results for this new release identity.
