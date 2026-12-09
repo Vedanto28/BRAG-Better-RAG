@@ -13,6 +13,7 @@
     "test:chunking": "node --test test/testStructureAwareChunking.js",
     "test:metadata": "node --test test/testChunkMetadata.js",
     "test:offline": "node test/runOfflineTests.js",
+    "test:sql": "node --import ./test/isolatedSqlGuard.js --test test/testPgvectorIntegration.js",
     "test:retrieval": "node --import ./test/offlineGuard.js --test test/testRetrievalCorpus.js test/testLexicalRetrieval.js test/testExperimentalHybrid.js test/testExperimentalOrchestrator.js test/testRetrievalEvaluation.js",
     "eval:retrieval": "node --import ./test/offlineGuard.js src/rag/evaluateExperimentalRetrieval.js --write",
     "test:context": "node --import ./test/offlineGuard.js --test test/testContextSelection.js test/testContextCompressionAndBudget.js test/testContextAssembly.js test/testContextIntegration.js test/testContextEvaluation.js",
