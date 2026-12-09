@@ -6,7 +6,8 @@ import context7McpProvider from './context7McpProvider.js';
 import { planCapabilities } from './capabilityPlanner.js';
 
 export class McpCapabilityRegistry {
-  constructor(providers) {
+  constructor(providers,{privacy=false}={}) {
+    this.privacy=privacy;
     this.providers = [];
     this.toolToProvider = new Map();
     if(providers){this.providers=[...providers];return;}
@@ -19,7 +20,7 @@ export class McpCapabilityRegistry {
     this.registerProvider(context7McpProvider);
   }
 
-  forkForRequest(){return new McpCapabilityRegistry(this.providers);}
+  forkForRequest(){return new McpCapabilityRegistry(this.providers,{privacy:this.privacy});}
 
   registerProvider(provider) {
     if (!provider || !provider.name) {
@@ -34,7 +35,7 @@ export class McpCapabilityRegistry {
     const exposedProviders = [];
 
     const plan = planCapabilities(query);
-    console.log(`[CapabilityPlanner] Query: "${query}" -> Plan:`, JSON.stringify(plan));
+    console.log(`[CapabilityPlanner] Query: "${this.privacy?'[request-scoped question]':query}" -> Plan:`, JSON.stringify(plan));
 
     for (const p of this.providers) {
       let available = false;

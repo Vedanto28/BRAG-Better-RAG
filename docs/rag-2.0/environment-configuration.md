@@ -129,3 +129,30 @@ VITE_AUTH_URL=http://localhost:5000
 ```
 
 Production frontend code uses same-origin `/api` and `window.location.origin`; the committed Vercel rewrite forwards `/api/*` to the Render backend. The current deployment does not need provider secrets or a browser-visible database URL on Vercel. Keep the public auth origin, OAuth application settings and proxy host consistent. No Vercel settings were changed.
+# Phase 4 configuration additions (disabled by default)
+
+Append separate lines in `backend/.env`; on Render enter one variable name/value per environment row without quotes, commas or the `NAME=` prefix in the value. Never commit the actual file. These are configuration examples, not authorization to activate this draft:
+
+```dotenv
+BRAG_RETRIEVAL_MODE=legacy
+BRAG_LOCAL_ANSWERS_ENABLED=false
+BRAG_LOCAL_RELEASE_AUTHORIZED=false
+BRAG_LOCAL_ESCALATION_ENABLED=false
+# Optional pin: copy the validated release identity from npm run validate:release
+# BRAG_LOCAL_RELEASE_IDENTITY=<validated SHA-256 identity>
+```
+
+Accepted local answers require no provider key, embedding key, database URL or MCP token. Optional escalation uses the existing provider/MCP settings below; repository investigation additionally requires `BRAG_REPOSITORY_ID=owner/repository` configured by the server operator.
+
+For separately authorized **local non-production** embedding preparation only, use dedicated values. The Gemini key is currently missing/not yet created. Do not reuse production credentials or set these execution flags on Render for this PR:
+
+```dotenv
+BRAG_EXPERIMENTAL_LIVE_AUTHORIZED=false
+BRAG_EXPERIMENTAL_GEMINI_API_KEY=<dedicated non-production key>
+BRAG_EXPERIMENTAL_DATABASE_URL=<explicit loopback isolated PostgreSQL URL>
+BRAG_EXPERIMENTAL_MAX_EMBEDDING_REQUESTS=<positive integer approved per run>
+BRAG_EXPERIMENTAL_MAX_COST_USD=<positive decimal approved per run>
+BRAG_EXPERIMENTAL_INPUT_PRICE_PER_MILLION=<positive independently verified unit price>
+```
+
+Place each real generation model on its own line, for example `GEMINI_MODEL=gemini-3.8-flash` and `GROQ_MODEL=qwen/qwen3.8-27b`; model identifiers do not replace API keys or prove provider availability. No model/key values in your existing `.env` were changed by this implementation. `npm run check:env` reports existing required-variable presence without exposing values; `npm run plan:knowledge-embeddings` performs an offline dry run. Native 768-dimensional `gemini-embedding-001` remains the experimental embedding specification.

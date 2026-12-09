@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ki:performance-concurrency:worker-shared-memory",
+    "title": "Node worker copy versus transfer",
+    "topic": "Node worker copy versus transfer",
+    "category": "Performance",
+    "domain": "performance-concurrency",
+    "knowledgeType": "comparison",
+    "content": "Node worker messages can copy data through structured cloning, transfer eligible ArrayBuffers, or share SharedArrayBuffers. These mechanisms have different ownership and synchronization semantics; shared memory requires an explicit concurrency design.",
+    "keywords": [
+      "Node worker copy versus transfer",
+      "Node",
+      "worker shared memory"
+    ],
+    "applicability": {
+      "technology": "Node",
+      "versionScope": "Node.js 24.4.1"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "node-workers",
+        "title": "Structured clone, transfer lists and worker pool overhead",
+        "publisher": "Node.js",
+        "url": "https://nodejs.org/download/release/v24.4.1/docs/api/worker_threads.html",
+        "section": "Structured clone, transfer lists and worker pool overhead",
+        "version": "Node.js 24.4.1",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:performance-concurrency:transfer-detachment",
+    "title": "Node ArrayBuffer transfer detachment",
+    "topic": "Node ArrayBuffer transfer detachment",
+    "category": "Performance",
+    "domain": "performance-concurrency",
+    "knowledgeType": "troubleshooting",
+    "content": "Transferring an ArrayBuffer to a Node worker can detach it from the sender and invalidate other views over that buffer. Verify buffer ownership before using a transfer list, especially for buffers backed by a shared allocation pool.",
+    "keywords": [
+      "Node ArrayBuffer transfer detachment",
+      "Node",
+      "transfer detachment"
+    ],
+    "applicability": {
+      "technology": "Node",
+      "versionScope": "Node.js 24.4.1"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "node-workers",
+        "title": "Structured clone, transfer lists and worker pool overhead",
+        "publisher": "Node.js",
+        "url": "https://nodejs.org/download/release/v24.4.1/docs/api/worker_threads.html",
+        "section": "Structured clone, transfer lists and worker pool overhead",
+        "version": "Node.js 24.4.1",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:performance-concurrency:worker-pool-overhead",
+    "title": "Node worker pool reuse",
+    "topic": "Node worker pool reuse",
+    "category": "Performance",
+    "domain": "performance-concurrency",
+    "knowledgeType": "implementation",
+    "content": "Reuse a pool of Node workers for repeated CPU-intensive jobs when appropriate instead of creating a worker for every small job. Worker startup and communication have overhead, so measure the workload before assuming parallel dispatch improves throughput.",
+    "keywords": [
+      "Node worker pool reuse",
+      "Node",
+      "worker pool overhead"
+    ],
+    "applicability": {
+      "technology": "Node",
+      "versionScope": "Node.js 24.4.1"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "node-workers",
+        "title": "Structured clone, transfer lists and worker pool overhead",
+        "publisher": "Node.js",
+        "url": "https://nodejs.org/download/release/v24.4.1/docs/api/worker_threads.html",
+        "section": "Structured clone, transfer lists and worker pool overhead",
+        "version": "Node.js 24.4.1",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:performance-concurrency:regex-blocking",
+    "title": "Node regular expression blocking",
+    "topic": "Node regular expression blocking",
+    "category": "Performance",
+    "domain": "performance-concurrency",
+    "knowledgeType": "troubleshooting",
+    "content": "A JavaScript regular expression with pathological backtracking can monopolize Node's event loop on particular inputs. Review expression structure and bound untrusted input length; merely checking that ordinary matching examples are fast is not enough.",
+    "keywords": [
+      "Node regular expression blocking",
+      "Node",
+      "regex blocking"
+    ],
+    "applicability": {
+      "technology": "Node",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "node-loop",
+        "title": "Regular expressions, task partitioning and worker-pool fairness",
+        "publisher": "Node.js",
+        "url": "https://nodejs.org/learn/asynchronous-work/dont-block-the-event-loop",
+        "section": "Regular expressions, task partitioning and worker-pool fairness",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:performance-concurrency:task-partition",
+    "title": "Node task partitioning",
+    "topic": "Node task partitioning",
+    "category": "Performance",
+    "domain": "performance-concurrency",
+    "knowledgeType": "implementation",
+    "content": "Partition long-running Node work into bounded units and yield between units when appropriate. This can improve scheduling fairness but does not remove the total work. Measure the cost of yielding and keep each unit's processing time bounded.",
+    "keywords": [
+      "Node task partitioning",
+      "Node",
+      "task partition"
+    ],
+    "applicability": {
+      "technology": "Node",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "node-loop",
+        "title": "Regular expressions, task partitioning and worker-pool fairness",
+        "publisher": "Node.js",
+        "url": "https://nodejs.org/learn/asynchronous-work/dont-block-the-event-loop",
+        "section": "Regular expressions, task partitioning and worker-pool fairness",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:performance-concurrency:worker-pool-fairness",
+    "title": "Node worker pool fairness",
+    "topic": "Node worker pool fairness",
+    "category": "Performance",
+    "domain": "performance-concurrency",
+    "knowledgeType": "concept",
+    "content": "Node's worker pool has finite capacity, and long tasks can delay other queued work. Reduce task-time variability or partition appropriate tasks to improve fairness. An asynchronous API still depends on the capacity of the resources doing its work.",
+    "keywords": [
+      "Node worker pool fairness",
+      "Node",
+      "worker pool fairness"
+    ],
+    "applicability": {
+      "technology": "Node",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "node-loop",
+        "title": "Regular expressions, task partitioning and worker-pool fairness",
+        "publisher": "Node.js",
+        "url": "https://nodejs.org/learn/asynchronous-work/dont-block-the-event-loop",
+        "section": "Regular expressions, task partitioning and worker-pool fairness",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  }
+]

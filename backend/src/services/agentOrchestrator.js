@@ -271,7 +271,7 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
     throw err;
   }
 
-  console.log(`[Orchestrator] Retrieving static RAG context for query: "${trimmedMessage}"`);
+  console.log(`[Orchestrator] Retrieving static RAG context for query: "${experimentalIntegration?.privacyMode?'[request-scoped question]':trimmedMessage}"`);
   if (experimentalIntegration && (typeof experimentalIntegration.retrieve !== 'function' || typeof experimentalIntegration.generate !== 'function')) {
     throw new Error('Explicit experimental retrieval and generation functions are required.');
   }
@@ -310,7 +310,7 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
   const sessionMessages = [...historyToUse, { role: 'user', content: trimmedMessage }];
   // Route determines which evidence mode to use. normal_chat and knowledge_debugging bypass MCP
   // entirely (no tool init, no connection cost).
-  const mode = routeRequest(trimmedMessage, debuggingMatches);
+  const mode = experimentalIntegration?.knowledgeOnly===true?'knowledge_debugging':experimentalIntegration?.documentationOnly===true?'documentation_lookup':routeRequest(trimmedMessage, debuggingMatches);
   const needsTool = mode !== "normal_chat" && mode !== "knowledge_debugging";
   if (experimentalIntegration && needsTool && !experimentalIntegration.allowTools) {
     throw new Error('Experimental knowledge harness does not run repository or MCP investigations.');
@@ -403,7 +403,7 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
       registryAvailableTools = mcpTools.length;
       tRegistryMs = Date.now() - tRegistryStart;
     } catch (registryError) {
-      console.warn("[Orchestrator] MCP Registry tool discovery failed or unavailable. Resetting capability providers.", registryError.message || registryError);
+      console.warn("[Orchestrator] MCP Registry tool discovery failed or unavailable. Resetting capability providers.", experimentalIntegration?.privacyMode?'tool_discovery_unavailable':(registryError.message || registryError));
       await registryForRequest.resetAll();
     }
 

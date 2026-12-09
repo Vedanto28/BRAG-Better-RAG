@@ -1,0 +1,482 @@
+[
+  {
+    "id": "ki:react-frontend:effect-purpose",
+    "title": "React Effect synchronization",
+    "topic": "React Effect synchronization",
+    "category": "Frontend",
+    "domain": "react-frontend",
+    "knowledgeType": "definition",
+    "content": "A React Effect synchronizes a component with an external system after rendering. Computing a value entirely from existing props or state usually belongs in rendering rather than an Effect that sets more state.",
+    "keywords": [
+      "React Effect synchronization",
+      "React",
+      "effect purpose"
+    ],
+    "applicability": {
+      "technology": "React",
+      "versionScope": "React documentation 19.3"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "react-effects",
+        "title": "Effects, dependency comparisons and development remounts",
+        "publisher": "React",
+        "url": "https://react.dev/learn/synchronizing-with-effects",
+        "section": "Effects, dependency comparisons and development remounts",
+        "version": "React documentation 19.3",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:react-frontend:effect-dependencies",
+    "title": "React Effect dependencies",
+    "topic": "React Effect dependencies",
+    "category": "Frontend",
+    "domain": "react-frontend",
+    "knowledgeType": "concept",
+    "content": "React compares Effect dependencies with Object.is. An object or function recreated during rendering can therefore make a dependency change on every render. Fix the actual dependency relationship rather than suppressing the dependency checker.",
+    "keywords": [
+      "React Effect dependencies",
+      "React",
+      "effect dependencies"
+    ],
+    "applicability": {
+      "technology": "React",
+      "versionScope": "React documentation 19.3"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "react-effects",
+        "title": "Effects, dependency comparisons and development remounts",
+        "publisher": "React",
+        "url": "https://react.dev/learn/synchronizing-with-effects",
+        "section": "Effects, dependency comparisons and development remounts",
+        "version": "React documentation 19.3",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:react-frontend:strict-effect-probe",
+    "title": "React Strict Mode Effect probe",
+    "topic": "React Strict Mode Effect probe",
+    "category": "Frontend",
+    "domain": "react-frontend",
+    "knowledgeType": "concept",
+    "content": "In development Strict Mode, React performs an extra Effect setup and cleanup cycle to expose missing cleanup. An Effect should remain correct after remounting; hiding repeated setup with a ref does not repair a leaked connection.",
+    "keywords": [
+      "React Strict Mode Effect probe",
+      "React",
+      "strict effect probe"
+    ],
+    "applicability": {
+      "technology": "React",
+      "versionScope": "React documentation 19.3"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "react-effects",
+        "title": "Effects, dependency comparisons and development remounts",
+        "publisher": "React",
+        "url": "https://react.dev/learn/synchronizing-with-effects",
+        "section": "Effects, dependency comparisons and development remounts",
+        "version": "React documentation 19.3",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:react-frontend:stable-list-key",
+    "title": "React list key identity",
+    "topic": "React list key identity",
+    "category": "Frontend",
+    "domain": "react-frontend",
+    "knowledgeType": "definition",
+    "content": "A React list key gives a sibling item stable identity across renders. Keys must be unique within that sibling list and stable over time; generating a random key during rendering defeats that identity.",
+    "keywords": [
+      "React list key identity",
+      "React",
+      "stable list key"
+    ],
+    "applicability": {
+      "technology": "React",
+      "versionScope": "React documentation 19.3"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "react-keys",
+        "title": "Rules of keys and stable list identity",
+        "publisher": "React",
+        "url": "https://react.dev/learn/rendering-lists",
+        "section": "Rules of keys and stable list identity",
+        "version": "React documentation 19.3",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:react-frontend:list-index-key",
+    "title": "React index key reordering",
+    "topic": "React index key reordering",
+    "category": "Frontend",
+    "domain": "react-frontend",
+    "knowledgeType": "troubleshooting",
+    "content": "Using an array index as a React key can attach state to the wrong item after insertions, deletion or reordering. Prefer a stable identifier from the data when list identity must survive those operations.",
+    "keywords": [
+      "React index key reordering",
+      "React",
+      "list index key"
+    ],
+    "applicability": {
+      "technology": "React",
+      "versionScope": "React documentation 19.3"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "react-keys",
+        "title": "Rules of keys and stable list identity",
+        "publisher": "React",
+        "url": "https://react.dev/learn/rendering-lists",
+        "section": "Rules of keys and stable list identity",
+        "version": "React documentation 19.3",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:react-frontend:key-not-prop",
+    "title": "React key prop visibility",
+    "topic": "React key prop visibility",
+    "category": "Frontend",
+    "domain": "react-frontend",
+    "knowledgeType": "concept",
+    "content": "React uses key to identify an element but does not pass key as an ordinary component prop. If the child needs an identifier, provide a separate prop as well as the key.",
+    "keywords": [
+      "React key prop visibility",
+      "React",
+      "key not prop"
+    ],
+    "applicability": {
+      "technology": "React",
+      "versionScope": "React documentation 19.3"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "react-keys",
+        "title": "Rules of keys and stable list identity",
+        "publisher": "React",
+        "url": "https://react.dev/learn/rendering-lists",
+        "section": "Rules of keys and stable list identity",
+        "version": "React documentation 19.3",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:react-frontend:state-snapshot",
+    "title": "State snapshot",
+    "topic": "State snapshot",
+    "category": "Frontend",
+    "domain": "react-frontend",
+    "knowledgeType": "concept",
+    "content": "A React render receives a snapshot of state. Calling its setter requests another render but does not change the value captured by the currently running event handler. For example, logging the variable immediately after setting it still reads that render’s value.",
+    "keywords": [
+      "State snapshot",
+      "React",
+      "state snapshot"
+    ],
+    "applicability": {
+      "technology": "React",
+      "versionScope": "React documentation 19.3"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "react-phase4-state-snapshot",
+        "title": "State as a Snapshot",
+        "publisher": "React",
+        "url": "https://react.dev/learn/state-as-a-snapshot",
+        "section": "State as a Snapshot",
+        "version": "React documentation 19.3",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:react-frontend:state-updater",
+    "title": "Queued state updaters",
+    "topic": "Queued state updaters",
+    "category": "Frontend",
+    "domain": "react-frontend",
+    "knowledgeType": "concept",
+    "content": "React batches state updates during an event. When several updates depend on the previous value, pass updater functions such as setCount(n => n + 1); React applies them in queue order. Repeating setCount(count + 1) uses the same captured count within that render.",
+    "keywords": [
+      "Queued state updaters",
+      "React",
+      "state updater"
+    ],
+    "applicability": {
+      "technology": "React",
+      "versionScope": "React documentation 19.3"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "react-phase4-state-updater",
+        "title": "Queueing a Series of State Updates",
+        "publisher": "React",
+        "url": "https://react.dev/learn/queueing-a-series-of-state-updates",
+        "section": "Queueing a Series of State Updates",
+        "version": "React documentation 19.3",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:react-frontend:ref-storage",
+    "title": "React ref storage",
+    "topic": "React ref storage",
+    "category": "Frontend",
+    "domain": "react-frontend",
+    "knowledgeType": "concept",
+    "content": "useRef returns the same ref object on later renders, and its current property can hold a value such as a timer ID. Changing current does not request a render, so values that determine displayed output belong in state. Avoid reading or writing current during rendering except initialization.",
+    "keywords": [
+      "React ref storage",
+      "React",
+      "ref storage"
+    ],
+    "applicability": {
+      "technology": "React",
+      "versionScope": "React documentation 19.3"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "react-phase4-ref-storage",
+        "title": "useRef",
+        "publisher": "React",
+        "url": "https://react.dev/reference/react/useRef",
+        "section": "useRef",
+        "version": "React documentation 19.3",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:react-frontend:memo-calculation",
+    "title": "React calculation memoization",
+    "topic": "React calculation memoization",
+    "category": "Frontend",
+    "domain": "react-frontend",
+    "knowledgeType": "concept",
+    "content": "useMemo caches the result of a calculation across renders while its dependencies remain equal under Object.is. It is a performance optimization, not a guarantee that an application can rely on the cache for correctness. Include every reactive value used by the calculation in its dependencies.",
+    "keywords": [
+      "React calculation memoization",
+      "React",
+      "memo calculation"
+    ],
+    "applicability": {
+      "technology": "React",
+      "versionScope": "React documentation 19.3"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "react-phase4-memo-calculation",
+        "title": "useMemo",
+        "publisher": "React",
+        "url": "https://react.dev/reference/react/useMemo",
+        "section": "useMemo",
+        "version": "React documentation 19.3",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:react-frontend:callback-identity",
+    "title": "React callback memoization",
+    "topic": "React callback memoization",
+    "category": "Frontend",
+    "domain": "react-frontend",
+    "knowledgeType": "concept",
+    "content": "useCallback caches a function definition between renders while its dependencies remain equal under Object.is. This can help when passing a callback to a memoized child; it does not call the function or remove the need to list reactive dependencies. Use it as a performance optimization.",
+    "keywords": [
+      "React callback memoization",
+      "React",
+      "callback identity"
+    ],
+    "applicability": {
+      "technology": "React",
+      "versionScope": "React documentation 19.3"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "react-phase4-callback-identity",
+        "title": "useCallback",
+        "publisher": "React",
+        "url": "https://react.dev/reference/react/useCallback",
+        "section": "useCallback",
+        "version": "React documentation 19.3",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:react-frontend:controlled-input",
+    "title": "React controlled input",
+    "topic": "React controlled input",
+    "category": "Frontend",
+    "domain": "react-frontend",
+    "knowledgeType": "concept",
+    "content": "A controlled text input receives its value from React state and updates that state through onChange. Its displayed value follows the supplied value prop, so omitting a synchronous update makes typing appear ineffective. Use checked rather than value to control a checkbox.",
+    "keywords": [
+      "React controlled input",
+      "React",
+      "controlled input"
+    ],
+    "applicability": {
+      "technology": "React",
+      "versionScope": "React documentation 19.3"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "react-phase4-controlled-input",
+        "title": "input",
+        "publisher": "React",
+        "url": "https://react.dev/reference/react-dom/components/input",
+        "section": "input",
+        "version": "React documentation 19.3",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:react-frontend:context-provider",
+    "title": "React context provider",
+    "topic": "React context provider",
+    "category": "Frontend",
+    "domain": "react-frontend",
+    "knowledgeType": "concept",
+    "content": "Context allows a provider to supply a value to components beneath it without passing a prop through every intermediate component. A consumer reads the nearest matching provider above it. Context is useful for shared information such as a theme, although ordinary props can remain clearer for local data.",
+    "keywords": [
+      "React context provider",
+      "React",
+      "context provider"
+    ],
+    "applicability": {
+      "technology": "React",
+      "versionScope": "React documentation 19.3"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "react-phase4-context-provider",
+        "title": "Passing Data Deeply with Context",
+        "publisher": "React",
+        "url": "https://react.dev/learn/passing-data-deeply-with-context",
+        "section": "Passing Data Deeply with Context",
+        "version": "React documentation 19.3",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:react-frontend:conditional-zero",
+    "title": "React conditional rendering and zero",
+    "topic": "React conditional rendering and zero",
+    "category": "Frontend",
+    "domain": "react-frontend",
+    "knowledgeType": "concept",
+    "content": "React components can choose JSX with if statements, ternaries or logical AND. Be careful with a numeric value on the left of &&: when it is zero, JavaScript returns 0 and React can render that number. Compare the count explicitly, such as count > 0, to produce a boolean condition.",
+    "keywords": [
+      "React conditional rendering and zero",
+      "React",
+      "conditional zero"
+    ],
+    "applicability": {
+      "technology": "React",
+      "versionScope": "React documentation 19.3"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "react-phase4-conditional-zero",
+        "title": "Conditional Rendering",
+        "publisher": "React",
+        "url": "https://react.dev/learn/conditional-rendering",
+        "section": "Conditional Rendering",
+        "version": "React documentation 19.3",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:react-frontend:lift-state",
+    "title": "Lifting React state",
+    "topic": "Lifting React state",
+    "category": "Frontend",
+    "domain": "react-frontend",
+    "knowledgeType": "concept",
+    "content": "When sibling components must coordinate the same information, move its state to their nearest common parent and pass values and event handlers down as props. This gives the shared state a single owner; each child can request changes through the handler instead of maintaining conflicting copies.",
+    "keywords": [
+      "Lifting React state",
+      "React",
+      "lift state"
+    ],
+    "applicability": {
+      "technology": "React",
+      "versionScope": "React documentation 19.3"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "react-phase4-lift-state",
+        "title": "Sharing State Between Components",
+        "publisher": "React",
+        "url": "https://react.dev/learn/sharing-state-between-components",
+        "section": "Sharing State Between Components",
+        "version": "React documentation 19.3",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:react-frontend:state-initializer",
+    "title": "React state initializer",
+    "topic": "React state initializer",
+    "category": "Frontend",
+    "domain": "react-frontend",
+    "knowledgeType": "concept",
+    "content": "The initialState argument establishes a state variable’s initial value and is ignored after the initial render. Passing a pure initializer function lets React call it for initialization instead of evaluating an expensive calculation on every render. In development Strict Mode React may call the initializer twice to detect impurities.",
+    "keywords": [
+      "React state initializer",
+      "React",
+      "state initializer"
+    ],
+    "applicability": {
+      "technology": "React",
+      "versionScope": "React documentation 19.3"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "react-phase4-state-initializer",
+        "title": "useState",
+        "publisher": "React",
+        "url": "https://react.dev/reference/react/useState",
+        "section": "useState",
+        "version": "React documentation 19.3",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  }
+]

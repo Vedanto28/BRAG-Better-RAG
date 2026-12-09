@@ -2,7 +2,7 @@ name: Isolated PostgreSQL RAG integration
 on:
   pull_request:
   push:
-    branches: [main, feat/rag-v2-final-integration]
+    branches: [main, feat/rag-v2-final-integration, feat/rag-knowledge-intelligence]
   workflow_dispatch:
 permissions:
   contents: read

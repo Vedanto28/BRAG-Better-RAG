@@ -9,14 +9,15 @@ import {queryIntent} from './contextSelector.js';
 import {boundedCall} from './experimentalEvidenceHarness.js';
 import {AI_CONFIG} from '../utils/config.js';
 const readOnly=new Set('getCurrentDateTime calculator searchKnowledgeBase listRepositoryFiles readFile searchCode getRecentCommits inspectCommit parseErrorLog list_pull_requests get_pull_request list_issues get_issue search_issues list_commits get_pull_request_status get_file_contents list_pages new_page close_page navigate_page list_console_messages list_network_requests take_screenshot resolve-library-id query-docs'.split(' '));
-export function createRagV2Integration(bundle,{registry,generate=generateResponse,signal,userCredentials={},requestId=randomUUID(),contextOptions={}}={}){
+export function createRagV2Integration(bundle,{registry,generate=generateResponse,signal,userCredentials={},requestId=randomUUID(),contextOptions={},toolAllowlist}={}){
   const ledger=createCitationLedger(),evidence=[],additionalRetrievals=[],failures=[];
+  const allowed=name=>readOnly.has(name)&&(!toolAllowlist||toolAllowlist.includes(name));
   const expectedRepo=bundle.repositoryIdentity.toLowerCase();
   const scopedRegistry={
-    async getToolsForMode(mode,query){const result=await boundedCall(()=>registry.getToolsForMode(mode,query),signal,20000);return {...result,tools:result.tools.filter(t=>readOnly.has(t.name))};},
+    async getToolsForMode(mode,query){const result=await boundedCall(()=>registry.getToolsForMode(mode,query),signal,20000);return {...result,tools:result.tools.filter(t=>allowed(t.name))};},
     getProviderForTool:name=>registry.getProviderForTool?.(name),resetAll:async()=>{},
     async callTool(call){
-      if(!readOnly.has(call.name))throw new Error('read_only_tool_required');
+      if(!allowed(call.name))throw new Error('read_only_tool_required');
       if(call.name==='searchKnowledgeBase'){
         const query=call.arguments?.query;if(typeof query!=='string')throw new Error('invalid_rag_tool_query');
         const retrieval=await bundle.retriever.retrieve(query,{filters:contextOptions.filters||{},filterOptions:contextOptions.filterOptions||{},signal});
@@ -29,7 +30,7 @@ export function createRagV2Integration(bundle,{registry,generate=generateRespons
   };
   return {
     allowTools:true,registry:scopedRegistry,intent:queryIntent,requestId,repositoryIdentity:bundle.repositoryIdentity,
-    corpusIdentity:bundle.snapshot.corpusIdentity,embeddingIdentity:bundle.vectorStore.embeddingIdentity,
+    corpusIdentity:bundle.snapshot.corpusIdentity,embeddingIdentity:bundle.vectorStore?.embeddingIdentity||null,
     retrieve:q=>bundle.retriever.retrieve(q,{filters:contextOptions.filters||{},filterOptions:contextOptions.filterOptions||{},signal}),
     generate:args=>boundedCall(s=>generate({...args,signal:s}),signal,AI_CONFIG.REQUEST_TIMEOUT_MS),contextFallback,contextDiagnostics,validateContextAnswer,
     providerBudget:candidate=>resolveProviderBudget(candidate,{policies:bundle.budgetPolicies||{},counter:bundle.tokenCounter}),
@@ -54,6 +55,7 @@ export function createRagV2Integration(bundle,{registry,generate=generateRespons
       if(!evidence.some(e=>e.id===id))evidence.push({id,source:`${provider.name||'injected'}:${name}`,title:name,text,evidenceType:type,repositoryIdentity:declared||bundle.repositoryIdentity});
     },
     recordFailure(name){failures.push({toolName:name,reason:'tool_evidence_unavailable'});},
-    diagnostics:()=>({requestId,corpusIdentity:bundle.snapshot.corpusIdentity,embeddingIdentity:bundle.vectorStore.embeddingIdentity,repositoryIdentity:bundle.repositoryIdentity,failures})
+    diagnostics:()=>({requestId,corpusIdentity:bundle.snapshot.corpusIdentity,embeddingIdentity:bundle.vectorStore?.embeddingIdentity||null,repositoryIdentity:bundle.repositoryIdentity,
+      ...(bundle.knowledgeReleaseIdentity?{knowledgeReleaseIdentity:bundle.knowledgeReleaseIdentity,responseMode:'local_lexical_escalation'}:{}),failures})
   };
 }

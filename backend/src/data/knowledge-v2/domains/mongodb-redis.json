@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ki:mongodb-redis:document-atomicity",
+    "title": "MongoDB single document atomicity",
+    "topic": "MongoDB single document atomicity",
+    "category": "Databases",
+    "domain": "mongodb-redis",
+    "knowledgeType": "definition",
+    "content": "MongoDB guarantees atomicity for a single-document write, including changes to multiple fields in that document. This does not imply that an operation modifying several documents is atomic as a group.",
+    "keywords": [
+      "MongoDB single document atomicity",
+      "MongoDB",
+      "document atomicity"
+    ],
+    "applicability": {
+      "technology": "MongoDB",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "mongo-atomic",
+        "title": "Single-document atomicity, conditional updates and transactions",
+        "publisher": "MongoDB",
+        "url": "https://www.mongodb.com/docs/manual/core/write-operations-atomicity/",
+        "section": "Single-document atomicity, conditional updates and transactions",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:mongodb-redis:conditional-update",
+    "title": "MongoDB conditional update",
+    "topic": "MongoDB conditional update",
+    "category": "Databases",
+    "domain": "mongodb-redis",
+    "knowledgeType": "concept",
+    "content": "MongoDB rechecks an update's query condition before applying it. Including an expected current value in the filter can detect competing changes. Updating by identifier alone can allow a later write to replace an earlier value.",
+    "keywords": [
+      "MongoDB conditional update",
+      "MongoDB",
+      "conditional update"
+    ],
+    "applicability": {
+      "technology": "MongoDB",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "mongo-atomic",
+        "title": "Single-document atomicity, conditional updates and transactions",
+        "publisher": "MongoDB",
+        "url": "https://www.mongodb.com/docs/manual/core/write-operations-atomicity/",
+        "section": "Single-document atomicity, conditional updates and transactions",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:mongodb-redis:transaction-boundary",
+    "title": "MongoDB transaction modeling",
+    "topic": "MongoDB transaction modeling",
+    "category": "Databases",
+    "domain": "mongodb-redis",
+    "knowledgeType": "concept",
+    "content": "MongoDB transactions can coordinate changes across documents, but they have additional cost and restrictions. Prefer an appropriate document model for related data rather than treating transactions as a replacement for schema design.",
+    "keywords": [
+      "MongoDB transaction modeling",
+      "MongoDB",
+      "transaction boundary"
+    ],
+    "applicability": {
+      "technology": "MongoDB",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "mongo-atomic",
+        "title": "Single-document atomicity, conditional updates and transactions",
+        "publisher": "MongoDB",
+        "url": "https://www.mongodb.com/docs/manual/core/write-operations-atomicity/",
+        "section": "Single-document atomicity, conditional updates and transactions",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:mongodb-redis:key-expiration",
+    "title": "Redis EXPIRE timeout",
+    "topic": "Redis EXPIRE timeout",
+    "category": "Databases",
+    "domain": "mongodb-redis",
+    "knowledgeType": "concept",
+    "content": "Redis EXPIRE assigns a timeout in seconds to an existing key. Once its timeout expires the key is deleted. Check the command's return value rather than assuming an absent key received a timeout.",
+    "keywords": [
+      "Redis EXPIRE timeout",
+      "Redis",
+      "key expiration"
+    ],
+    "applicability": {
+      "technology": "Redis",
+      "versionScope": "Redis EXPIRE; options have separate version requirements"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "redis-expire",
+        "title": "EXPIRE, timeout preservation and conditional expiry",
+        "publisher": "Redis",
+        "url": "https://redis.io/docs/latest/commands/expire/",
+        "section": "EXPIRE, timeout preservation and conditional expiry",
+        "version": "Redis EXPIRE; options have separate version requirements",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:mongodb-redis:expiry-update",
+    "title": "Redis timeout preservation",
+    "topic": "Redis timeout preservation",
+    "category": "Databases",
+    "domain": "mongodb-redis",
+    "knowledgeType": "concept",
+    "content": "Redis operations that modify a value in place, such as INCR, preserve its existing timeout. Replacing a value with SET normally clears the previous timeout unless an appropriate expiry-preserving option is used.",
+    "keywords": [
+      "Redis timeout preservation",
+      "Redis",
+      "expiry update"
+    ],
+    "applicability": {
+      "technology": "Redis",
+      "versionScope": "Redis EXPIRE; options have separate version requirements"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "redis-expire",
+        "title": "EXPIRE, timeout preservation and conditional expiry",
+        "publisher": "Redis",
+        "url": "https://redis.io/docs/latest/commands/expire/",
+        "section": "EXPIRE, timeout preservation and conditional expiry",
+        "version": "Redis EXPIRE; options have separate version requirements",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:mongodb-redis:expire-conditions",
+    "title": "Redis conditional EXPIRE",
+    "topic": "Redis conditional EXPIRE",
+    "category": "Databases",
+    "domain": "mongodb-redis",
+    "knowledgeType": "configuration",
+    "content": "Redis EXPIRE supports conditional application with NX, XX, GT and LT in versions that provide those options. Select a condition for missing expiry, existing expiry or comparison with the current timeout; verify deployed-version support.",
+    "keywords": [
+      "Redis conditional EXPIRE",
+      "Redis",
+      "expire conditions"
+    ],
+    "applicability": {
+      "technology": "Redis",
+      "versionScope": "Redis EXPIRE; options have separate version requirements"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "redis-expire",
+        "title": "EXPIRE, timeout preservation and conditional expiry",
+        "publisher": "Redis",
+        "url": "https://redis.io/docs/latest/commands/expire/",
+        "section": "EXPIRE, timeout preservation and conditional expiry",
+        "version": "Redis EXPIRE; options have separate version requirements",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  }
+]

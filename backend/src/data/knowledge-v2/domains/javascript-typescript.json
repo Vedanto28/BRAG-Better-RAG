@@ -1,0 +1,482 @@
+[
+  {
+    "id": "ki:javascript-typescript:const-binding",
+    "title": "const binding",
+    "topic": "const binding",
+    "category": "Programming",
+    "domain": "javascript-typescript",
+    "knowledgeType": "definition",
+    "content": "JavaScript const prevents reassignment of a binding. It does not freeze the referenced object, so object properties can still change. Use a separate immutability strategy when mutation itself must be prevented.",
+    "keywords": [
+      "const binding",
+      "JavaScript",
+      "const binding"
+    ],
+    "applicability": {
+      "technology": "JavaScript",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "mdn-const",
+        "title": "const description, scope and initialization",
+        "publisher": "MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const",
+        "section": "const description, scope and initialization",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:javascript-typescript:const-scope",
+    "title": "const block scope",
+    "topic": "const block scope",
+    "category": "Programming",
+    "domain": "javascript-typescript",
+    "knowledgeType": "concept",
+    "content": "A const declaration is block-scoped. Code outside the enclosing block cannot access that binding. Referencing it before initialization in its scope raises a ReferenceError rather than returning an initialized value.",
+    "keywords": [
+      "const block scope",
+      "JavaScript",
+      "const scope"
+    ],
+    "applicability": {
+      "technology": "JavaScript",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "mdn-const",
+        "title": "const description, scope and initialization",
+        "publisher": "MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const",
+        "section": "const description, scope and initialization",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:javascript-typescript:const-initializer",
+    "title": "const initializer",
+    "topic": "const initializer",
+    "category": "Programming",
+    "domain": "javascript-typescript",
+    "knowledgeType": "troubleshooting",
+    "content": "An ordinary const declaration needs an initializer. A missing initializer is a syntax error, not a runtime reassignment failure. Loop bindings in for...of and for...in use their iteration syntax instead.",
+    "keywords": [
+      "const initializer",
+      "JavaScript",
+      "const initializer"
+    ],
+    "applicability": {
+      "technology": "JavaScript",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "mdn-const",
+        "title": "const description, scope and initialization",
+        "publisher": "MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const",
+        "section": "const description, scope and initialization",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:javascript-typescript:type-guard",
+    "title": "TypeScript type guard",
+    "topic": "TypeScript type guard",
+    "category": "Programming",
+    "domain": "javascript-typescript",
+    "knowledgeType": "concept",
+    "content": "TypeScript narrows a union using runtime checks such as typeof and control flow. A type predicate expresses a user-defined guard; its implementation must actually justify the claimed type, since the annotation is not runtime validation.",
+    "keywords": [
+      "TypeScript type guard",
+      "TypeScript",
+      "type guard"
+    ],
+    "applicability": {
+      "technology": "TypeScript",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "ts-narrowing",
+        "title": "Type guards, discriminated unions and never",
+        "publisher": "TypeScript",
+        "url": "https://www.typescriptlang.org/docs/handbook/2/narrowing.html",
+        "section": "Type guards, discriminated unions and never",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:javascript-typescript:discriminated-union",
+    "title": "TypeScript discriminated union",
+    "topic": "TypeScript discriminated union",
+    "category": "Programming",
+    "domain": "javascript-typescript",
+    "knowledgeType": "definition",
+    "content": "A TypeScript discriminated union gives each member a shared property with a distinct literal value. Checking that property narrows the member, making associated fields accessible without pretending every member has every field.",
+    "keywords": [
+      "TypeScript discriminated union",
+      "TypeScript",
+      "discriminated union"
+    ],
+    "applicability": {
+      "technology": "TypeScript",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "ts-narrowing",
+        "title": "Type guards, discriminated unions and never",
+        "publisher": "TypeScript",
+        "url": "https://www.typescriptlang.org/docs/handbook/2/narrowing.html",
+        "section": "Type guards, discriminated unions and never",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:javascript-typescript:never-exhaustiveness",
+    "title": "TypeScript never exhaustiveness",
+    "topic": "TypeScript never exhaustiveness",
+    "category": "Programming",
+    "domain": "javascript-typescript",
+    "knowledgeType": "concept",
+    "content": "After every member of a TypeScript union has been handled, the remaining value can narrow to never. Assigning an unhandled member to never exposes a missing case during type checking; it does not replace runtime input validation.",
+    "keywords": [
+      "TypeScript never exhaustiveness",
+      "TypeScript",
+      "never exhaustiveness"
+    ],
+    "applicability": {
+      "technology": "TypeScript",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "ts-narrowing",
+        "title": "Type guards, discriminated unions and never",
+        "publisher": "TypeScript",
+        "url": "https://www.typescriptlang.org/docs/handbook/2/narrowing.html",
+        "section": "Type guards, discriminated unions and never",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:javascript-typescript:closures",
+    "title": "JavaScript closures",
+    "topic": "JavaScript closures",
+    "category": "JavaScript",
+    "domain": "javascript-typescript",
+    "knowledgeType": "concept",
+    "content": "A closure lets a function access bindings from its lexical environment even after the outer function has returned. A factory can keep a private counter in that environment and return a function that updates it. Closures retain access to bindings, rather than copying a fixed value at creation.",
+    "keywords": [
+      "JavaScript closures",
+      "JavaScript",
+      "closures"
+    ],
+    "applicability": {
+      "technology": "JavaScript",
+      "versionScope": "MDN JavaScript documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "mdn-phase4-closures",
+        "title": "Closures",
+        "publisher": "MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Closures",
+        "section": "Closures",
+        "version": "MDN JavaScript documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:javascript-typescript:promise-chaining",
+    "title": "Promise chaining",
+    "topic": "Promise chaining",
+    "category": "JavaScript",
+    "domain": "javascript-typescript",
+    "knowledgeType": "concept",
+    "content": "A then callback returns a new promise. Its returned value becomes the next fulfillment value, while a thrown error rejects the next promise; returning another promise makes the chain wait for it. Return asynchronous work from a callback so later steps do not run before that work settles.",
+    "keywords": [
+      "Promise chaining",
+      "JavaScript",
+      "promise chaining"
+    ],
+    "applicability": {
+      "technology": "JavaScript",
+      "versionScope": "MDN JavaScript documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "mdn-phase4-promise-chaining",
+        "title": "Using promises",
+        "publisher": "MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises",
+        "section": "Using promises",
+        "version": "MDN JavaScript documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:javascript-typescript:strict-equality",
+    "title": "JavaScript strict equality",
+    "topic": "JavaScript strict equality",
+    "category": "JavaScript",
+    "domain": "javascript-typescript",
+    "knowledgeType": "concept",
+    "content": "The strict equality operator === compares operands without converting different types to a common type. Different types are unequal, and objects compare equal only when they are the same object reference. NaN is not strictly equal to itself, so use Number.isNaN when testing for NaN.",
+    "keywords": [
+      "JavaScript strict equality",
+      "JavaScript",
+      "strict equality"
+    ],
+    "applicability": {
+      "technology": "JavaScript",
+      "versionScope": "MDN JavaScript documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "mdn-phase4-strict-equality",
+        "title": "Strict equality",
+        "publisher": "MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Strict_equality",
+        "section": "Strict equality",
+        "version": "MDN JavaScript documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:javascript-typescript:nullish-default",
+    "title": "Nullish coalescing",
+    "topic": "Nullish coalescing",
+    "category": "JavaScript",
+    "domain": "javascript-typescript",
+    "knowledgeType": "concept",
+    "content": "The ?? operator uses its right operand when the left operand is null or undefined. Unlike ||, it preserves other falsy values such as 0, false and an empty string. This is useful when a configured zero is meaningful and should not be replaced by a default.",
+    "keywords": [
+      "Nullish coalescing",
+      "JavaScript",
+      "nullish default"
+    ],
+    "applicability": {
+      "technology": "JavaScript",
+      "versionScope": "MDN JavaScript documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "mdn-phase4-nullish-default",
+        "title": "Nullish coalescing operator",
+        "publisher": "MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing",
+        "section": "Nullish coalescing operator",
+        "version": "MDN JavaScript documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:javascript-typescript:optional-chain",
+    "title": "Optional chaining",
+    "topic": "Optional chaining",
+    "category": "JavaScript",
+    "domain": "javascript-typescript",
+    "knowledgeType": "concept",
+    "content": "Optional chaining with ?. stops a continuous access chain and returns undefined when the value immediately before it is null or undefined. It does not catch arbitrary exceptions or make an undeclared root variable safe. It is useful for optional properties when a missing value is expected.",
+    "keywords": [
+      "Optional chaining",
+      "JavaScript",
+      "optional chain"
+    ],
+    "applicability": {
+      "technology": "JavaScript",
+      "versionScope": "MDN JavaScript documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "mdn-phase4-optional-chain",
+        "title": "Optional chaining",
+        "publisher": "MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Optional_chaining",
+        "section": "Optional chaining",
+        "version": "MDN JavaScript documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:javascript-typescript:spread-shallow",
+    "title": "Spread shallow copying",
+    "topic": "Spread shallow copying",
+    "category": "JavaScript",
+    "domain": "javascript-typescript",
+    "knowledgeType": "concept",
+    "content": "Array and object spread can create a shallow copy of the top-level container. Nested objects remain shared references, so changing a nested object through the copy also affects the original reference. For a deep copy, select an approach appropriate for the supported data types rather than assuming spread is recursive.",
+    "keywords": [
+      "Spread shallow copying",
+      "JavaScript",
+      "spread shallow"
+    ],
+    "applicability": {
+      "technology": "JavaScript",
+      "versionScope": "MDN JavaScript documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "mdn-phase4-spread-shallow",
+        "title": "Spread syntax",
+        "publisher": "MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax",
+        "section": "Spread syntax",
+        "version": "MDN JavaScript documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:javascript-typescript:async-return",
+    "title": "Async function results",
+    "topic": "Async function results",
+    "category": "JavaScript",
+    "domain": "javascript-typescript",
+    "knowledgeType": "concept",
+    "content": "Calling an async function returns a promise. A returned value fulfills that promise, while an uncaught thrown error rejects it. Await pauses the surrounding async function until the awaited value settles; handle rejection with try/catch when the function needs a local recovery path.",
+    "keywords": [
+      "Async function results",
+      "JavaScript",
+      "async return"
+    ],
+    "applicability": {
+      "technology": "JavaScript",
+      "versionScope": "MDN JavaScript documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "mdn-phase4-async-return",
+        "title": "async function",
+        "publisher": "MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function",
+        "section": "async function",
+        "version": "MDN JavaScript documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:javascript-typescript:promise-all",
+    "title": "Promise.all behavior",
+    "topic": "Promise.all behavior",
+    "category": "JavaScript",
+    "domain": "javascript-typescript",
+    "knowledgeType": "concept",
+    "content": "Promise.all accepts an iterable and returns a promise that fulfills with results in input order after all inputs fulfill. If any input rejects, the returned promise rejects with that reason without waiting for other inputs to finish. Rejection does not automatically cancel the remaining work.",
+    "keywords": [
+      "Promise.all behavior",
+      "JavaScript",
+      "promise all"
+    ],
+    "applicability": {
+      "technology": "JavaScript",
+      "versionScope": "MDN JavaScript documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "mdn-phase4-promise-all",
+        "title": "Promise.all",
+        "publisher": "MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/all",
+        "section": "Promise.all",
+        "version": "MDN JavaScript documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:javascript-typescript:module-bindings",
+    "title": "JavaScript module imports",
+    "topic": "JavaScript module imports",
+    "category": "JavaScript",
+    "domain": "javascript-typescript",
+    "knowledgeType": "concept",
+    "content": "An ES module exports bindings that other modules can import. Imported bindings are live views of exported values, but the importing module cannot assign directly to an import binding. Module code has its own scope, which helps prevent unrelated files from sharing accidental global declarations.",
+    "keywords": [
+      "JavaScript module imports",
+      "JavaScript",
+      "module bindings"
+    ],
+    "applicability": {
+      "technology": "JavaScript",
+      "versionScope": "MDN JavaScript documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "mdn-phase4-module-bindings",
+        "title": "JavaScript modules",
+        "publisher": "MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules",
+        "section": "JavaScript modules",
+        "version": "MDN JavaScript documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:javascript-typescript:let-tdz",
+    "title": "JavaScript let temporal dead zone",
+    "topic": "JavaScript let temporal dead zone",
+    "category": "JavaScript",
+    "domain": "javascript-typescript",
+    "knowledgeType": "concept",
+    "content": "A let declaration creates a block-scoped binding. Accessing it before its declaration has initialized it in that scope throws a ReferenceError; this period is called the temporal dead zone. A same-named binding in an outer scope is shadowed throughout the inner block, including that zone.",
+    "keywords": [
+      "JavaScript let temporal dead zone",
+      "JavaScript",
+      "let tdz"
+    ],
+    "applicability": {
+      "technology": "JavaScript",
+      "versionScope": "MDN JavaScript documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "mdn-phase4-let-tdz",
+        "title": "let",
+        "publisher": "MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let",
+        "section": "let",
+        "version": "MDN JavaScript documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  }
+]

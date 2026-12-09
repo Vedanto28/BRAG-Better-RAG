@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ki:langchain-langgraph:agent-harness",
+    "title": "LangChain agent harness",
+    "topic": "LangChain agent harness",
+    "category": "AI Engineering",
+    "domain": "langchain-langgraph",
+    "knowledgeType": "definition",
+    "content": "A LangChain agent combines a model with a harness of tools, context and middleware around its execution loop. The harness shapes behavior and constraints; merely providing a model does not provide an application's complete execution policy.",
+    "keywords": [
+      "LangChain agent harness",
+      "LangChain",
+      "agent harness"
+    ],
+    "applicability": {
+      "technology": "LangChain",
+      "versionScope": "JavaScript documentation snapshot 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "langchain-agents",
+        "title": "Agent harness, createAgent and middleware",
+        "publisher": "LangChain",
+        "url": "https://docs.langchain.com/oss/javascript/langchain/agents",
+        "section": "Agent harness, createAgent and middleware",
+        "version": "JavaScript documentation snapshot 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:langchain-langgraph:create-agent",
+    "title": "LangChain createAgent",
+    "topic": "LangChain createAgent",
+    "category": "AI Engineering",
+    "domain": "langchain-langgraph",
+    "knowledgeType": "implementation",
+    "content": "Use LangChain's JavaScript createAgent interface to construct an agent with an explicitly selected model and tools. Review the installed library's API and tool permissions; examples using an arbitrary provider model are not proof of account access.",
+    "keywords": [
+      "LangChain createAgent",
+      "LangChain",
+      "create agent"
+    ],
+    "applicability": {
+      "technology": "LangChain",
+      "versionScope": "JavaScript documentation snapshot 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "langchain-agents",
+        "title": "Agent harness, createAgent and middleware",
+        "publisher": "LangChain",
+        "url": "https://docs.langchain.com/oss/javascript/langchain/agents",
+        "section": "Agent harness, createAgent and middleware",
+        "version": "JavaScript documentation snapshot 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:langchain-langgraph:agent-middleware",
+    "title": "LangChain agent middleware",
+    "topic": "LangChain agent middleware",
+    "category": "AI Engineering",
+    "domain": "langchain-langgraph",
+    "knowledgeType": "concept",
+    "content": "LangChain middleware customizes concerns around the agent loop, such as context and execution controls. Compose middleware for a defined purpose rather than assuming an agent's prompt alone enforces permissions or resource budgets.",
+    "keywords": [
+      "LangChain agent middleware",
+      "LangChain",
+      "agent middleware"
+    ],
+    "applicability": {
+      "technology": "LangChain",
+      "versionScope": "JavaScript documentation snapshot 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "langchain-agents",
+        "title": "Agent harness, createAgent and middleware",
+        "publisher": "LangChain",
+        "url": "https://docs.langchain.com/oss/javascript/langchain/agents",
+        "section": "Agent harness, createAgent and middleware",
+        "version": "JavaScript documentation snapshot 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:langchain-langgraph:checkpoint-store",
+    "title": "LangGraph checkpointer versus store",
+    "topic": "LangGraph checkpointer versus store",
+    "category": "AI Engineering",
+    "domain": "langchain-langgraph",
+    "knowledgeType": "comparison",
+    "content": "LangGraph checkpointers persist a thread's graph state for continuity and recovery. Stores hold application-defined information outside that graph state for longer-lived use across threads. Neither mechanism automatically makes stored model claims verified knowledge.",
+    "keywords": [
+      "LangGraph checkpointer versus store",
+      "LangGraph",
+      "checkpoint store"
+    ],
+    "applicability": {
+      "technology": "LangGraph",
+      "versionScope": "JavaScript documentation snapshot 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "langgraph-persistence",
+        "title": "Checkpointers, stores and thread identity",
+        "publisher": "LangChain",
+        "url": "https://docs.langchain.com/oss/javascript/langgraph/persistence",
+        "section": "Checkpointers, stores and thread identity",
+        "version": "JavaScript documentation snapshot 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:langchain-langgraph:thread-identity",
+    "title": "LangGraph thread identity",
+    "topic": "LangGraph thread identity",
+    "category": "AI Engineering",
+    "domain": "langchain-langgraph",
+    "knowledgeType": "configuration",
+    "content": "Configure a LangGraph thread identifier when invoking a graph with thread-scoped checkpointing. The identifier selects the persistence thread; the application must still enforce which user can access that thread's state.",
+    "keywords": [
+      "LangGraph thread identity",
+      "LangGraph",
+      "thread identity"
+    ],
+    "applicability": {
+      "technology": "LangGraph",
+      "versionScope": "JavaScript documentation snapshot 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "langgraph-persistence",
+        "title": "Checkpointers, stores and thread identity",
+        "publisher": "LangChain",
+        "url": "https://docs.langchain.com/oss/javascript/langgraph/persistence",
+        "section": "Checkpointers, stores and thread identity",
+        "version": "JavaScript documentation snapshot 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:langchain-langgraph:memory-lifetime",
+    "title": "LangGraph memory lifetime",
+    "topic": "LangGraph memory lifetime",
+    "category": "AI Engineering",
+    "domain": "langchain-langgraph",
+    "knowledgeType": "concept",
+    "content": "LangGraph persistence separates keeping a current execution thread's state from storing durable information across interactions. Choose the relevant persistence system for the required lifetime, and apply data-retention and trust policies explicitly.",
+    "keywords": [
+      "LangGraph memory lifetime",
+      "LangGraph",
+      "memory lifetime"
+    ],
+    "applicability": {
+      "technology": "LangGraph",
+      "versionScope": "JavaScript documentation snapshot 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "langgraph-persistence",
+        "title": "Checkpointers, stores and thread identity",
+        "publisher": "LangChain",
+        "url": "https://docs.langchain.com/oss/javascript/langgraph/persistence",
+        "section": "Checkpointers, stores and thread identity",
+        "version": "JavaScript documentation snapshot 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  }
+]

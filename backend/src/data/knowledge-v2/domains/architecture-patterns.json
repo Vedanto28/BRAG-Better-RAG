@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ki:architecture-patterns:circuit-states",
+    "title": "circuit breaker states",
+    "topic": "circuit breaker states",
+    "category": "Software Engineering",
+    "domain": "architecture-patterns",
+    "knowledgeType": "definition",
+    "content": "A circuit breaker tracks service failures and can move from closed to open, temporarily refusing calls. A half-open state permits limited recovery probes. The state machine limits repeated pressure on a failing dependency.",
+    "keywords": [
+      "circuit breaker states",
+      "Architecture",
+      "circuit states"
+    ],
+    "applicability": {
+      "technology": "Architecture",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "circuit-pattern",
+        "title": "Circuit states, failure thresholds and retry distinction",
+        "publisher": "Microsoft",
+        "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker",
+        "section": "Circuit states, failure thresholds and retry distinction",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:architecture-patterns:retry-breaker",
+    "title": "retry versus circuit breaker",
+    "topic": "retry versus circuit breaker",
+    "category": "Software Engineering",
+    "domain": "architecture-patterns",
+    "knowledgeType": "comparison",
+    "content": "Retries attempt an operation again after a failure, while a circuit breaker can temporarily prevent attempts after a failure threshold. They solve different problems and need bounded timing; combining them carelessly can amplify downstream load.",
+    "keywords": [
+      "retry versus circuit breaker",
+      "Architecture",
+      "retry breaker"
+    ],
+    "applicability": {
+      "technology": "Architecture",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "circuit-pattern",
+        "title": "Circuit states, failure thresholds and retry distinction",
+        "publisher": "Microsoft",
+        "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker",
+        "section": "Circuit states, failure thresholds and retry distinction",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:architecture-patterns:breaker-scope",
+    "title": "circuit breaker scope",
+    "topic": "circuit breaker scope",
+    "category": "Software Engineering",
+    "domain": "architecture-patterns",
+    "knowledgeType": "configuration",
+    "content": "Configure a circuit breaker around a dependency or operation with a meaningful failure boundary. Specify thresholds, recovery timing and fallback behavior explicitly. Do not use one undifferentiated failure counter to disable unrelated services.",
+    "keywords": [
+      "circuit breaker scope",
+      "Architecture",
+      "breaker scope"
+    ],
+    "applicability": {
+      "technology": "Architecture",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "circuit-pattern",
+        "title": "Circuit states, failure thresholds and retry distinction",
+        "publisher": "Microsoft",
+        "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker",
+        "section": "Circuit states, failure thresholds and retry distinction",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:architecture-patterns:cache-aside-flow",
+    "title": "cache-aside lookup",
+    "topic": "cache-aside lookup",
+    "category": "Software Engineering",
+    "domain": "architecture-patterns",
+    "knowledgeType": "concept",
+    "content": "In cache-aside, the application checks its cache first, reads the backing store on a miss, and populates the cache with the result. Cache failure should be handled without confusing missing cache data with missing authoritative data.",
+    "keywords": [
+      "cache-aside lookup",
+      "Architecture",
+      "cache aside flow"
+    ],
+    "applicability": {
+      "technology": "Architecture",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "cache-aside-pattern",
+        "title": "Read-through application flow, invalidation and consistency",
+        "publisher": "Microsoft",
+        "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside",
+        "section": "Read-through application flow, invalidation and consistency",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:architecture-patterns:cache-invalidation",
+    "title": "cache-aside invalidation",
+    "topic": "cache-aside invalidation",
+    "category": "Software Engineering",
+    "domain": "architecture-patterns",
+    "knowledgeType": "implementation",
+    "content": "For a cache-aside update, persist the authoritative change and invalidate the relevant cached item according to the consistency design. Concurrent readers can still race with invalidation, so correctness requires more than adding a cache around writes.",
+    "keywords": [
+      "cache-aside invalidation",
+      "Architecture",
+      "cache invalidation"
+    ],
+    "applicability": {
+      "technology": "Architecture",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "cache-aside-pattern",
+        "title": "Read-through application flow, invalidation and consistency",
+        "publisher": "Microsoft",
+        "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside",
+        "section": "Read-through application flow, invalidation and consistency",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:architecture-patterns:local-cache-consistency",
+    "title": "local cache consistency",
+    "topic": "local cache consistency",
+    "category": "Software Engineering",
+    "domain": "architecture-patterns",
+    "knowledgeType": "troubleshooting",
+    "content": "A local cache belongs to one application instance. Other instances can retain different values after an update. Use explicit freshness and invalidation policies, and do not assume an in-process cache is automatically consistent across a deployment.",
+    "keywords": [
+      "local cache consistency",
+      "Architecture",
+      "local cache consistency"
+    ],
+    "applicability": {
+      "technology": "Architecture",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "cache-aside-pattern",
+        "title": "Read-through application flow, invalidation and consistency",
+        "publisher": "Microsoft",
+        "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside",
+        "section": "Read-through application flow, invalidation and consistency",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  }
+]

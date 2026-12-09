@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ki:brag-project:snapshot-brand",
+    "title": "BRAG snapshot branding",
+    "topic": "BRAG snapshot branding",
+    "category": "BRAG Project",
+    "domain": "brag-project",
+    "knowledgeType": "concept",
+    "content": "BRAG registers validated retrieval snapshots in a private WeakSet. A plain object claiming the same corpus identity is not accepted as an authoritative snapshot. This separates loader-owned authority from labels received on external candidates.",
+    "keywords": [
+      "BRAG snapshot branding",
+      "BRAG",
+      "snapshot brand"
+    ],
+    "applicability": {
+      "technology": "BRAG",
+      "versionScope": "Repository commit c8217b2ffe90e8bae4908ea1c9301d337d34f00d"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "brag-snapshot",
+        "title": "Private snapshot branding and candidate identity checks",
+        "publisher": "BRAG repository",
+        "url": "https://github.com/Vedanto28/BRAG-Better-RAG/blob/c8217b2ffe90e8bae4908ea1c9301d337d34f00d/backend/src/rag/retrievalSnapshot.js",
+        "section": "Private snapshot branding and candidate identity checks",
+        "version": "Repository commit c8217b2ffe90e8bae4908ea1c9301d337d34f00d",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:brag-project:candidate-hashes",
+    "title": "BRAG candidate integrity",
+    "topic": "BRAG candidate integrity",
+    "category": "BRAG Project",
+    "domain": "brag-project",
+    "knowledgeType": "concept",
+    "content": "BRAG checks candidate text, source, category and content and metadata hashes against the pinned snapshot. A row's corpus-identity string alone is insufficient. Persisted or externally constructed candidates undergo full validation before use.",
+    "keywords": [
+      "BRAG candidate integrity",
+      "BRAG",
+      "candidate hashes"
+    ],
+    "applicability": {
+      "technology": "BRAG",
+      "versionScope": "Repository commit c8217b2ffe90e8bae4908ea1c9301d337d34f00d"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "brag-snapshot",
+        "title": "Private snapshot branding and candidate identity checks",
+        "publisher": "BRAG repository",
+        "url": "https://github.com/Vedanto28/BRAG-Better-RAG/blob/c8217b2ffe90e8bae4908ea1c9301d337d34f00d/backend/src/rag/retrievalSnapshot.js",
+        "section": "Private snapshot branding and candidate identity checks",
+        "version": "Repository commit c8217b2ffe90e8bae4908ea1c9301d337d34f00d",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:brag-project:owned-fast-path",
+    "title": "BRAG immutable candidate fast path",
+    "topic": "BRAG immutable candidate fast path",
+    "category": "BRAG Project",
+    "domain": "brag-project",
+    "knowledgeType": "concept",
+    "content": "BRAG's candidate validation fast path applies only to a privately validated snapshot's owned immutable metadata with matching text, source and category. Externally reconstructed JSON does not receive that shortcut merely by copying identifiers.",
+    "keywords": [
+      "BRAG immutable candidate fast path",
+      "BRAG",
+      "owned fast path"
+    ],
+    "applicability": {
+      "technology": "BRAG",
+      "versionScope": "Repository commit c8217b2ffe90e8bae4908ea1c9301d337d34f00d"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "brag-snapshot",
+        "title": "Private snapshot branding and candidate identity checks",
+        "publisher": "BRAG repository",
+        "url": "https://github.com/Vedanto28/BRAG-Better-RAG/blob/c8217b2ffe90e8bae4908ea1c9301d337d34f00d/backend/src/rag/retrievalSnapshot.js",
+        "section": "Private snapshot branding and candidate identity checks",
+        "version": "Repository commit c8217b2ffe90e8bae4908ea1c9301d337d34f00d",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:brag-project:owned-turn-transaction",
+    "title": "BRAG owned turn transaction",
+    "topic": "BRAG owned turn transaction",
+    "category": "BRAG Project",
+    "domain": "brag-project",
+    "knowledgeType": "concept",
+    "content": "BRAG's V2 interaction writer locks an existing investigation and checks its owner inside the persistence transaction. Messages, evidence and usage metadata are committed together. A failed transaction rolls back its partial writes.",
+    "keywords": [
+      "BRAG owned turn transaction",
+      "BRAG",
+      "owned turn transaction"
+    ],
+    "applicability": {
+      "technology": "BRAG",
+      "versionScope": "Repository commit c8217b2ffe90e8bae4908ea1c9301d337d34f00d"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "brag-evidence-store",
+        "title": "Owned transactions, citation hydration and redaction markers",
+        "publisher": "BRAG repository",
+        "url": "https://github.com/Vedanto28/BRAG-Better-RAG/blob/c8217b2ffe90e8bae4908ea1c9301d337d34f00d/backend/src/db/ragEvidencePersistence.js",
+        "section": "Owned transactions, citation hydration and redaction markers",
+        "version": "Repository commit c8217b2ffe90e8bae4908ea1c9301d337d34f00d",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:brag-project:history-citation-link",
+    "title": "BRAG citation history association",
+    "topic": "BRAG citation history association",
+    "category": "BRAG Project",
+    "domain": "brag-project",
+    "knowledgeType": "concept",
+    "content": "BRAG links persisted citation evidence to its assistant message and request identifier. History hydration reconstructs the matching turn's citation map and selected units, while historical messages lacking the new metadata keep their previous shape.",
+    "keywords": [
+      "BRAG citation history association",
+      "BRAG",
+      "history citation link"
+    ],
+    "applicability": {
+      "technology": "BRAG",
+      "versionScope": "Repository commit c8217b2ffe90e8bae4908ea1c9301d337d34f00d"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "brag-evidence-store",
+        "title": "Owned transactions, citation hydration and redaction markers",
+        "publisher": "BRAG repository",
+        "url": "https://github.com/Vedanto28/BRAG-Better-RAG/blob/c8217b2ffe90e8bae4908ea1c9301d337d34f00d/backend/src/db/ragEvidencePersistence.js",
+        "section": "Owned transactions, citation hydration and redaction markers",
+        "version": "Repository commit c8217b2ffe90e8bae4908ea1c9301d337d34f00d",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:brag-project:redacted-span",
+    "title": "BRAG redacted source spans",
+    "topic": "BRAG redacted source spans",
+    "category": "BRAG Project",
+    "domain": "brag-project",
+    "knowledgeType": "concept",
+    "content": "BRAG marks persisted content when redaction changed it. Source hashes and retained spans still describe the original selected source, not a claim that redacted stored text reconstructs identical original bytes. Redaction and source attribution remain distinct.",
+    "keywords": [
+      "BRAG redacted source spans",
+      "BRAG",
+      "redacted span"
+    ],
+    "applicability": {
+      "technology": "BRAG",
+      "versionScope": "Repository commit c8217b2ffe90e8bae4908ea1c9301d337d34f00d"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "brag-evidence-store",
+        "title": "Owned transactions, citation hydration and redaction markers",
+        "publisher": "BRAG repository",
+        "url": "https://github.com/Vedanto28/BRAG-Better-RAG/blob/c8217b2ffe90e8bae4908ea1c9301d337d34f00d/backend/src/db/ragEvidencePersistence.js",
+        "section": "Owned transactions, citation hydration and redaction markers",
+        "version": "Repository commit c8217b2ffe90e8bae4908ea1c9301d337d34f00d",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  }
+]

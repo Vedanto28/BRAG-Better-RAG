@@ -8,6 +8,7 @@ const guard = new URL('./offlineGuard.js', import.meta.url).href;
 const env = Object.fromEntries(Object.entries(process.env).filter(([key]) => ['PATH', 'SYSTEMROOT', 'WINDIR', 'TEMP', 'TMP', 'COMSPEC', 'PATHEXT'].includes(key.toUpperCase())));
 env.NODE_ENV = 'test';
 const jobs = [
+  { name: 'knowledge release and zero-external-call answering', args: ['--test', 'test/testKnowledgeIntelligence.js'] },
   { name: 'final integration, runtime, provider budgets, evidence boundaries and model configuration', args: ['--test', 'test/testFinalIntegration.js'] },
   { name: 'governance, contract, chunking and metadata', args: ['--test', 'test/testKnowledgeGovernance.js', 'test/testRagContextContract.js', 'test/testStructureAwareChunking.js', 'test/testChunkMetadata.js'] },
   { name: 'experimental retrieval isolation, lexical, hybrid, integration and evaluation', args: ['--test', 'test/testRetrievalCorpus.js', 'test/testLexicalRetrieval.js', 'test/testExperimentalHybrid.js', 'test/testExperimentalOrchestrator.js', 'test/testRetrievalEvaluation.js'] },

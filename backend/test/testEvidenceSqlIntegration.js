@@ -9,6 +9,8 @@ import {embeddingIdentity} from '../src/rag/experimentalEmbeddings.js';
 import {createExperimentalRetriever} from '../src/rag/experimentalRetrieval.js';
 import {assembleExperimentalContext,contextDiagnostics} from '../src/rag/contextAssembler.js';
 import {recordChatInteraction,getInvestigationMessages} from '../src/db/investigationRepository.js';
+import {loadKnowledgeRelease} from '../src/rag/knowledgeRelease.js';
+import {createLocalAnswerEngine} from '../src/rag/localAnswerEngine.js';
 if(process.env.BRAG_ISOLATED_SQL_AUTHORIZED!=='true'||!process.env.BRAG_TEST_PG_PASSWORD)throw new Error('Isolated test configuration required');
 const config=validateExperimentalDatabaseConfig({authorizedNonProduction:true,connectionString:`postgresql://brag_ci:${encodeURIComponent(process.env.BRAG_TEST_PG_PASSWORD)}@127.0.0.1:55432/brag_experimental_ci`});
 const pool=new pg.Pool({...config,max:4});pool.on('error',()=>{});
@@ -61,6 +63,14 @@ test('real isolated transactional investigation persistence and ownership',async
       const turns=history.filter(m=>m.metadata?.ragV2);assert.equal(new Set(turns.map(m=>m.metadata.ragV2.requestId)).size,3);
       assert.ok(!JSON.stringify(history).includes('fixture-credential'));
       assert.equal((await pool.query('SELECT COUNT(*)::int AS n FROM usage_metadata WHERE investigation_id=$1',[saved.investigationId])).rows[0].n,3);
+    });
+    await t.test('local zero-provider answer persists release identity and never claims a vector generation',async()=>{
+      const local=createLocalAnswerEngine(await loadKnowledgeRelease()).answer('What is RAG?');
+      const turn=await recordChatInteraction({userId:'fixture-alice',userMessage:'Local fixture',assistantResult:local},database);
+      const history=await getInvestigationMessages(turn.investigationId,'fixture-alice',pool.query.bind(pool));const restored=history.find(m=>m.id===turn.messageId).metadata;
+      assert.equal(restored.responseSource,'local_knowledge');assert.equal(restored.localAnswer.releaseIdentity,local.metadata.localAnswer.releaseIdentity);
+      assert.equal(restored.ragV2.embeddingIdentity,null);assert.deepEqual(restored.contextAssembly.citationMap,local.metadata.contextAssembly.citationMap);
+      await assert.rejects(getInvestigationMessages(turn.investigationId,'fixture-bob',pool.query.bind(pool)),e=>e.status===403);
     });
   }finally{await pool.end();assert.equal(pool.totalCount,0);}
 });

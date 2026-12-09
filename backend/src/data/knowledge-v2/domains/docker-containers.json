@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ki:docker-containers:multi-stage-build",
+    "title": "Docker multi-stage build",
+    "topic": "Docker multi-stage build",
+    "category": "Infrastructure",
+    "domain": "docker-containers",
+    "knowledgeType": "definition",
+    "content": "A Docker multi-stage build uses multiple FROM stages in one Dockerfile. Build tools can remain in an earlier stage while only required artifacts are copied into the final image, reducing what the runtime image contains.",
+    "keywords": [
+      "Docker multi-stage build",
+      "Docker",
+      "multi stage build"
+    ],
+    "applicability": {
+      "technology": "Docker",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "docker-stages",
+        "title": "Multiple FROM stages, named stages and build targets",
+        "publisher": "Docker",
+        "url": "https://docs.docker.com/build/building/multi-stage/",
+        "section": "Multiple FROM stages, named stages and build targets",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:docker-containers:copy-from-stage",
+    "title": "Docker COPY --from",
+    "topic": "Docker COPY --from",
+    "category": "Infrastructure",
+    "domain": "docker-containers",
+    "knowledgeType": "implementation",
+    "content": "In a Docker multi-stage build, name a stage and use COPY --from with that stage name to transfer its required artifacts. The copied paths refer to the source stage's filesystem, not the host working directory.",
+    "keywords": [
+      "Docker COPY --from",
+      "Docker",
+      "copy from stage"
+    ],
+    "applicability": {
+      "technology": "Docker",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "docker-stages",
+        "title": "Multiple FROM stages, named stages and build targets",
+        "publisher": "Docker",
+        "url": "https://docs.docker.com/build/building/multi-stage/",
+        "section": "Multiple FROM stages, named stages and build targets",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:docker-containers:build-target",
+    "title": "Docker build target",
+    "topic": "Docker build target",
+    "category": "Infrastructure",
+    "domain": "docker-containers",
+    "knowledgeType": "configuration",
+    "content": "Configure a Docker build target to stop at a named stage when that intermediate image is needed for testing or debugging. A target selects a build stage; it is not a command that runs inside the resulting container.",
+    "keywords": [
+      "Docker build target",
+      "Docker",
+      "build target"
+    ],
+    "applicability": {
+      "technology": "Docker",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "docker-stages",
+        "title": "Multiple FROM stages, named stages and build targets",
+        "publisher": "Docker",
+        "url": "https://docs.docker.com/build/building/multi-stage/",
+        "section": "Multiple FROM stages, named stages and build targets",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:docker-containers:volume-lifecycle",
+    "title": "Docker volume lifecycle",
+    "topic": "Docker volume lifecycle",
+    "category": "Infrastructure",
+    "domain": "docker-containers",
+    "knowledgeType": "concept",
+    "content": "A Docker volume stores data outside an individual container's writable layer. Removing a container does not inherently remove its named volume. Data retention still depends on explicit volume removal and operational backup policies.",
+    "keywords": [
+      "Docker volume lifecycle",
+      "Docker",
+      "volume lifecycle"
+    ],
+    "applicability": {
+      "technology": "Docker",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "docker-volumes",
+        "title": "Volume lifecycle and mounting over existing data",
+        "publisher": "Docker",
+        "url": "https://docs.docker.com/engine/storage/volumes/",
+        "section": "Volume lifecycle and mounting over existing data",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:docker-containers:volume-bind",
+    "title": "Docker volume versus bind mount",
+    "topic": "Docker volume versus bind mount",
+    "category": "Infrastructure",
+    "domain": "docker-containers",
+    "knowledgeType": "comparison",
+    "content": "A Docker volume is managed by Docker, whereas a bind mount exposes a specified host filesystem path. Choose based on lifecycle and host coupling; a mount alone does not establish safe file permissions or a backup policy.",
+    "keywords": [
+      "Docker volume versus bind mount",
+      "Docker",
+      "volume bind"
+    ],
+    "applicability": {
+      "technology": "Docker",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "docker-volumes",
+        "title": "Volume lifecycle and mounting over existing data",
+        "publisher": "Docker",
+        "url": "https://docs.docker.com/engine/storage/volumes/",
+        "section": "Volume lifecycle and mounting over existing data",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:docker-containers:mount-obscures",
+    "title": "Docker mount obscured files",
+    "topic": "Docker mount obscured files",
+    "category": "Infrastructure",
+    "domain": "docker-containers",
+    "knowledgeType": "troubleshooting",
+    "content": "Mounting a Docker volume over a non-empty directory can obscure the image's existing files at that path. Diagnose the mount configuration before concluding the image build omitted those files; the underlying image content has not necessarily been deleted.",
+    "keywords": [
+      "Docker mount obscured files",
+      "Docker",
+      "mount obscures"
+    ],
+    "applicability": {
+      "technology": "Docker",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "docker-volumes",
+        "title": "Volume lifecycle and mounting over existing data",
+        "publisher": "Docker",
+        "url": "https://docs.docker.com/engine/storage/volumes/",
+        "section": "Volume lifecycle and mounting over existing data",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  }
+]

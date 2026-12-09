@@ -47,7 +47,7 @@ export function createStrictEmbedder({ corpusIdentity, apiKey, requestEmbedding,
         if (cacheSize) { if (cache.size >= cacheSize) cache.delete(cache.keys().next().value); cache.set(key, [...values]); }
         return [...values];
       } catch (error) {
-        throw retrievalError(['invalid_embedding','embedding_unavailable','query_cancelled','embedding_timeout','embedding_rate_limited'].includes(error.code)?error.code:'embedding_failure');
+        throw retrievalError(['invalid_embedding','embedding_unavailable','query_cancelled','embedding_timeout','embedding_rate_limited','embedding_budget_exhausted'].includes(error.code)?error.code:'embedding_failure');
       }finally{clearTimeout(timer);signal?.removeEventListener('abort',parentAbort);}
     }
   });

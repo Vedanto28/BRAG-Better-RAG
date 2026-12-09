@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ki:agents-mcp:tool-schema",
+    "title": "MCP tool schema",
+    "topic": "MCP tool schema",
+    "category": "AI Engineering",
+    "domain": "agents-mcp",
+    "knowledgeType": "definition",
+    "content": "An MCP tool has a name and an input schema describing the arguments it accepts. Discovery exposes the declared interface; it does not authorize every possible invocation or guarantee the tool's description is trustworthy.",
+    "keywords": [
+      "MCP tool schema",
+      "MCP",
+      "tool schema"
+    ],
+    "applicability": {
+      "technology": "MCP",
+      "versionScope": "MCP 2025-11-25"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "mcp-tools",
+        "title": "Tool declaration, input schemas and execution errors",
+        "publisher": "Model Context Protocol",
+        "url": "https://modelcontextprotocol.io/specification/2025-11-25/server/tools",
+        "section": "Tool declaration, input schemas and execution errors",
+        "version": "MCP 2025-11-25",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:agents-mcp:tool-execution-error",
+    "title": "MCP isError result",
+    "topic": "MCP isError result",
+    "category": "AI Engineering",
+    "domain": "agents-mcp",
+    "knowledgeType": "concept",
+    "content": "An MCP tool execution failure can be returned as a tool result with isError set to true. Protocol-level request errors are a different failure class. Consumers must inspect result status instead of treating every transport success as successful evidence.",
+    "keywords": [
+      "MCP isError result",
+      "MCP",
+      "tool execution error"
+    ],
+    "applicability": {
+      "technology": "MCP",
+      "versionScope": "MCP 2025-11-25"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "mcp-tools",
+        "title": "Tool declaration, input schemas and execution errors",
+        "publisher": "Model Context Protocol",
+        "url": "https://modelcontextprotocol.io/specification/2025-11-25/server/tools",
+        "section": "Tool declaration, input schemas and execution errors",
+        "version": "MCP 2025-11-25",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:agents-mcp:tool-human-control",
+    "title": "MCP tool control",
+    "topic": "MCP tool control",
+    "category": "AI Engineering",
+    "domain": "agents-mcp",
+    "knowledgeType": "concept",
+    "content": "MCP tool exposure should preserve user visibility and control over invocation. A model-controlled tool interface is not permission to perform unrestricted actions. Applications still need authorization, bounded execution and an appropriate confirmation policy for consequential operations.",
+    "keywords": [
+      "MCP tool control",
+      "MCP",
+      "tool human control"
+    ],
+    "applicability": {
+      "technology": "MCP",
+      "versionScope": "MCP 2025-11-25"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "mcp-tools",
+        "title": "Tool declaration, input schemas and execution errors",
+        "publisher": "Model Context Protocol",
+        "url": "https://modelcontextprotocol.io/specification/2025-11-25/server/tools",
+        "section": "Tool declaration, input schemas and execution errors",
+        "version": "MCP 2025-11-25",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:agents-mcp:resource-uri",
+    "title": "MCP resource URI",
+    "topic": "MCP resource URI",
+    "category": "AI Engineering",
+    "domain": "agents-mcp",
+    "knowledgeType": "definition",
+    "content": "An MCP resource exposes contextual data identified by a URI. A resource is not necessarily a filesystem path accessible directly to the client; the client uses the server's declared resource interface to obtain its contents.",
+    "keywords": [
+      "MCP resource URI",
+      "MCP",
+      "resource uri"
+    ],
+    "applicability": {
+      "technology": "MCP",
+      "versionScope": "MCP 2025-11-25"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "mcp-resources",
+        "title": "Resource URIs, application control and optional subscriptions",
+        "publisher": "Model Context Protocol",
+        "url": "https://modelcontextprotocol.io/specification/2025-11-25/server/resources",
+        "section": "Resource URIs, application control and optional subscriptions",
+        "version": "MCP 2025-11-25",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:agents-mcp:resource-tool",
+    "title": "MCP resources versus tools",
+    "topic": "MCP resources versus tools",
+    "category": "AI Engineering",
+    "domain": "agents-mcp",
+    "knowledgeType": "comparison",
+    "content": "MCP resources are application-driven contextual data, whereas tools expose operations that may be selected by a model. Hosts decide how context is included and which actions are authorized; a resource description cannot replace that policy.",
+    "keywords": [
+      "MCP resources versus tools",
+      "MCP",
+      "resource tool"
+    ],
+    "applicability": {
+      "technology": "MCP",
+      "versionScope": "MCP 2025-11-25"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "mcp-resources",
+        "title": "Resource URIs, application control and optional subscriptions",
+        "publisher": "Model Context Protocol",
+        "url": "https://modelcontextprotocol.io/specification/2025-11-25/server/resources",
+        "section": "Resource URIs, application control and optional subscriptions",
+        "version": "MCP 2025-11-25",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:agents-mcp:resource-subscription",
+    "title": "MCP resource subscriptions",
+    "topic": "MCP resource subscriptions",
+    "category": "AI Engineering",
+    "domain": "agents-mcp",
+    "knowledgeType": "configuration",
+    "content": "Configure MCP resource subscriptions only when the server advertises support. Resource list-change notifications and subscriptions are separate optional capabilities. A client should not assume that listing resources implies every update-notification mechanism is available.",
+    "keywords": [
+      "MCP resource subscriptions",
+      "MCP",
+      "resource subscription"
+    ],
+    "applicability": {
+      "technology": "MCP",
+      "versionScope": "MCP 2025-11-25"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "mcp-resources",
+        "title": "Resource URIs, application control and optional subscriptions",
+        "publisher": "Model Context Protocol",
+        "url": "https://modelcontextprotocol.io/specification/2025-11-25/server/resources",
+        "section": "Resource URIs, application control and optional subscriptions",
+        "version": "MCP 2025-11-25",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  }
+]

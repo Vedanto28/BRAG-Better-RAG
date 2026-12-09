@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ki:cloud-deployment:tcp-http-health",
+    "title": "Render TCP versus HTTP health check",
+    "topic": "Render TCP versus HTTP health check",
+    "category": "Infrastructure",
+    "domain": "cloud-deployment",
+    "knowledgeType": "comparison",
+    "content": "A Render TCP health probe checks whether a service accepts a connection. An HTTP health endpoint can test application-level readiness through its response. A listening port alone does not prove that database-dependent functionality is ready.",
+    "keywords": [
+      "Render TCP versus HTTP health check",
+      "Render",
+      "tcp http health"
+    ],
+    "applicability": {
+      "technology": "Render",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "render-health",
+        "title": "TCP probes, HTTP readiness and status codes",
+        "publisher": "Render",
+        "url": "https://render.com/docs/health-checks",
+        "section": "TCP probes, HTTP readiness and status codes",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:cloud-deployment:http-health-status",
+    "title": "Render HTTP health status",
+    "topic": "Render HTTP health status",
+    "category": "Infrastructure",
+    "domain": "cloud-deployment",
+    "knowledgeType": "configuration",
+    "content": "Configure a Render web-service HTTP health-check path to return a 2xx or 3xx status when healthy. A 4xx or 5xx response indicates failure. Keep that endpoint's readiness criteria deliberate and inexpensive.",
+    "keywords": [
+      "Render HTTP health status",
+      "Render",
+      "http health status"
+    ],
+    "applicability": {
+      "technology": "Render",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "render-health",
+        "title": "TCP probes, HTTP readiness and status codes",
+        "publisher": "Render",
+        "url": "https://render.com/docs/health-checks",
+        "section": "TCP probes, HTTP readiness and status codes",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:cloud-deployment:service-probe-types",
+    "title": "Render service health probe types",
+    "topic": "Render service health probe types",
+    "category": "Infrastructure",
+    "domain": "cloud-deployment",
+    "knowledgeType": "definition",
+    "content": "Render HTTP health checks apply to web services. Private services use TCP health checks. Choose a supported probe for the service type instead of assuming every service can expose an HTTP health-check path.",
+    "keywords": [
+      "Render service health probe types",
+      "Render",
+      "service probe types"
+    ],
+    "applicability": {
+      "technology": "Render",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "render-health",
+        "title": "TCP probes, HTTP readiness and status codes",
+        "publisher": "Render",
+        "url": "https://render.com/docs/health-checks",
+        "section": "TCP probes, HTTP readiness and status codes",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:cloud-deployment:preview-production",
+    "title": "Vercel Preview versus Production",
+    "topic": "Vercel Preview versus Production",
+    "category": "Infrastructure",
+    "domain": "cloud-deployment",
+    "knowledgeType": "comparison",
+    "content": "A Vercel Preview deployment tests non-production changes separately from Production. A successful preview build does not show that production configuration, backend connectivity or external-provider behavior has been verified.",
+    "keywords": [
+      "Vercel Preview versus Production",
+      "Vercel",
+      "preview production"
+    ],
+    "applicability": {
+      "technology": "Vercel",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "vercel-env",
+        "title": "Preview, production and environment-specific configuration",
+        "publisher": "Vercel",
+        "url": "https://vercel.com/docs/deployments/environments",
+        "section": "Preview, production and environment-specific configuration",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:cloud-deployment:preview-trigger",
+    "title": "Vercel preview trigger",
+    "topic": "Vercel preview trigger",
+    "category": "Infrastructure",
+    "domain": "cloud-deployment",
+    "knowledgeType": "concept",
+    "content": "Vercel normally creates Preview deployments for non-production branches and pull requests. This automatic preview behavior is distinct from promoting a deployment to Production; review the project's configured production branch and deployment controls.",
+    "keywords": [
+      "Vercel preview trigger",
+      "Vercel",
+      "preview trigger"
+    ],
+    "applicability": {
+      "technology": "Vercel",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "vercel-env",
+        "title": "Preview, production and environment-specific configuration",
+        "publisher": "Vercel",
+        "url": "https://vercel.com/docs/deployments/environments",
+        "section": "Preview, production and environment-specific configuration",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ki:cloud-deployment:environment-values",
+    "title": "Vercel environment scope",
+    "topic": "Vercel environment scope",
+    "category": "Infrastructure",
+    "domain": "cloud-deployment",
+    "knowledgeType": "configuration",
+    "content": "Configure Vercel environment variables for their intended environment, such as Preview or Production. A value available in one scope should not be assumed available in another. Treat browser-exposed configuration separately from private server credentials.",
+    "keywords": [
+      "Vercel environment scope",
+      "Vercel",
+      "environment values"
+    ],
+    "applicability": {
+      "technology": "Vercel",
+      "versionScope": "Documentation inspected 2026-12-09"
+    },
+    "lastVerifiedAt": "2026-12-09",
+    "sourceReferences": [
+      {
+        "reviewId": "vercel-env",
+        "title": "Preview, production and environment-specific configuration",
+        "publisher": "Vercel",
+        "url": "https://vercel.com/docs/deployments/environments",
+        "section": "Preview, production and environment-specific configuration",
+        "version": "Documentation inspected 2026-12-09",
+        "verifiedAt": "2026-12-09"
+      }
+    ]
+  }
+]
