@@ -5388,5 +5388,335 @@
     ],
     "comparisonTargets": [],
     "relatedQuestions": []
+  },
+  {
+    "id": "qa:javascript-typescript:closures",
+    "question": "What is a JavaScript closure?",
+    "variations": [
+      "How can a function access an outer variable after its creator returns?",
+      "How can a function factory retain a private counter?",
+      "Do JavaScript closures capture bindings or fixed copies?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "JavaScript closures"
+    ],
+    "technologies": [
+      "JavaScript"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:javascript-typescript:closures",
+        "field": "content",
+        "start": 0,
+        "end": 293,
+        "contentHash": "71564722dfb2203a58f2a30f8911fc0279bb0c78115fb9bd2baa647d4e1e19fc"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:javascript-typescript:promise-chaining",
+    "question": "How does JavaScript promise chaining work?",
+    "variations": [
+      "Why return a promise inside a then callback?",
+      "What happens when a promise callback throws?",
+      "How does a then callback pass a value to the next step?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "Promise chaining"
+    ],
+    "technologies": [
+      "JavaScript"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:javascript-typescript:promise-chaining",
+        "field": "content",
+        "start": 0,
+        "end": 288,
+        "contentHash": "47f9c0a40812b1b4f454e4908119257f365c9b8900ef17e0c0febb82664cd61c"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:javascript-typescript:strict-equality",
+    "question": "How does strict equality work in JavaScript?",
+    "variations": [
+      "Does === convert different operand types?",
+      "When are two objects strictly equal?",
+      "Why is NaN not equal to itself with ===?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "JavaScript strict equality"
+    ],
+    "technologies": [
+      "JavaScript"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:javascript-typescript:strict-equality",
+        "field": "content",
+        "start": 0,
+        "end": 283,
+        "contentHash": "84ca4640c81157d6235c3681df0997631222787199e56dbaa56d7c27586fc6df"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:javascript-typescript:nullish-default",
+    "question": "What does JavaScript nullish coalescing do?",
+    "variations": [
+      "When does ?? use its fallback value?",
+      "Does ?? replace a zero value with a default?",
+      "How does ?? differ from || for falsy values?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "Nullish coalescing"
+    ],
+    "technologies": [
+      "JavaScript"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:javascript-typescript:nullish-default",
+        "field": "content",
+        "start": 0,
+        "end": 256,
+        "contentHash": "ce5a11763cc50928143e0d6f4c253dae887f1c2597853fd954080e9b25c58285"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:javascript-typescript:optional-chain",
+    "question": "How does JavaScript optional chaining work?",
+    "variations": [
+      "What happens when the receiver of ?. is null?",
+      "Does optional chaining catch every exception?",
+      "Can optional chaining safely access an undeclared root variable?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "Optional chaining"
+    ],
+    "technologies": [
+      "JavaScript"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:javascript-typescript:optional-chain",
+        "field": "content",
+        "start": 0,
+        "end": 290,
+        "contentHash": "9becd4c5a7d3b16f3940892533588357ca1a6514ba86a15891cb9404c7b098b6"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:javascript-typescript:spread-shallow",
+    "question": "Does JavaScript spread make a deep copy?",
+    "variations": [
+      "Are nested objects shared after copying with spread?",
+      "What kind of copy does array or object spread make?",
+      "Why can changing a nested object affect a spread copy?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "Spread shallow copying"
+    ],
+    "technologies": [
+      "JavaScript"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:javascript-typescript:spread-shallow",
+        "field": "content",
+        "start": 0,
+        "end": 319,
+        "contentHash": "e93f2213bc1a44bd1650214d7b99c814be53169fbc3cddc59753c479e4c75686"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:javascript-typescript:async-return",
+    "question": "What does a JavaScript async function return?",
+    "variations": [
+      "How does a return value become an async function result?",
+      "What happens when an async function throws?",
+      "How can try and catch handle a rejected await?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "Async function results"
+    ],
+    "technologies": [
+      "JavaScript"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:javascript-typescript:async-return",
+        "field": "content",
+        "start": 0,
+        "end": 283,
+        "contentHash": "086fe3e446b20e3d3bfcefd4f75542892e316b3c4871863386e756f46f1233f2"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:javascript-typescript:promise-all",
+    "question": "How does Promise.all handle multiple operations?",
+    "variations": [
+      "In what order are Promise.all results returned?",
+      "What happens when one Promise.all input rejects?",
+      "Does Promise.all cancel other operations on rejection?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "Promise.all behavior"
+    ],
+    "technologies": [
+      "JavaScript"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:javascript-typescript:promise-all",
+        "field": "content",
+        "start": 0,
+        "end": 293,
+        "contentHash": "17bd0b74cfac8ce5e70b859a42d2f8d0642427f5a29f7165cf1019387b75c9ce"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:javascript-typescript:module-bindings",
+    "question": "How do JavaScript module imports work?",
+    "variations": [
+      "Can an importing module assign to an import binding?",
+      "Are imported ES module bindings live?",
+      "Why do JavaScript modules avoid accidental shared declarations?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "JavaScript module imports"
+    ],
+    "technologies": [
+      "JavaScript"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:javascript-typescript:module-bindings",
+        "field": "content",
+        "start": 0,
+        "end": 295,
+        "contentHash": "ddfe3eecf4bfc85c9cc0405c87c02442c74db2c8a00b223aa9804a0e7b52d4a3"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:javascript-typescript:let-tdz",
+    "question": "What is the temporal dead zone for let?",
+    "variations": [
+      "Why does accessing let before its declaration throw?",
+      "Does a let binding shadow an outer variable before initialization?",
+      "What scope does a JavaScript let declaration use?"
+    ],
+    "intent": "definition",
+    "supportedIntents": [
+      "definition",
+      "concept"
+    ],
+    "topicAnchors": [
+      "JavaScript let temporal dead zone"
+    ],
+    "technologies": [
+      "JavaScript"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "ki:javascript-typescript:let-tdz",
+        "field": "content",
+        "start": 0,
+        "end": 289,
+        "contentHash": "fe900742edec5414b0e1cdc9226d5347511a0e3030e867da35a60a4480945082"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
   }
 ]

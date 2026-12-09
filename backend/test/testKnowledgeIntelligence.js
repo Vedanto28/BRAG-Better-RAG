@@ -20,9 +20,9 @@ const fixture=(records=[structuredClone(baseRecord)],answers=[structuredClone(ba
 const vector=()=>[1,...Array(767).fill(0)];
 
 test('manifest loads 21 domains, owns immutable source data and preserves the original 88/120 baseline',async()=>{
-  assert.equal(release.report.parentCount,224);assert.equal(release.report.newParents,136);assert.equal(release.report.answers,160);assert.equal(release.report.questionVariations,616);
+  assert.equal(release.report.parentCount,234);assert.equal(release.report.newParents,146);assert.equal(release.report.answers,170);assert.equal(release.report.questionVariations,656);
   assert.equal(new Set(release.records.filter(r=>r.domain).map(r=>r.domain)).size,21);assert.equal(release.vectorGeneration,null);
-  assert.equal((await createSnapshotLoader()()).chunks.length,120);assert.equal(release.snapshot.chunks.length,256);
+  assert.equal((await createSnapshotLoader()()).chunks.length,120);assert.equal(release.snapshot.chunks.length,266);
   assert.throws(()=>{release.records[0].title='mutated';},TypeError);assert.throws(()=>assertKnowledgeRelease({...release}),/Validated/);
 });
 test('every expanded chunk cites its actual governed domain manifest file',async()=>{
@@ -137,7 +137,7 @@ test('local metadata uses the actual V2 persistence projection and historical hy
 });
 test('embedding dry-run reports added chunks without connecting or invoking a provider',async()=>{
   const old=await createSnapshotLoader()(),plan=planKnowledgeEmbeddings(release,{previousManifest:old.manifest});
-  assert.equal(plan.requestsWithoutRetries,256);assert.equal(plan.changes.added.length,136);assert.equal(plan.changes.unchanged.length,120);assert.equal(plan.providerCalled,false);assert.equal(plan.databaseConnected,false);
+  assert.equal(plan.requestsWithoutRetries,266);assert.equal(plan.changes.added.length,146);assert.equal(plan.changes.unchanged.length,120);assert.equal(plan.providerCalled,false);assert.equal(plan.databaseConnected,false);
 });
 test('resumable embeddings require explicit budgets and associate cache with exact text and full request specification',async()=>{
   const small=fixture(),cache={};let requests=0,checkpoints=0;
