@@ -9,6 +9,7 @@ import {buildRetrievalSnapshot,sha256,deepFreeze} from './retrievalSnapshot.js';
 import {loadKnowledgeCorpus,knowledgeFiles,defaultDataDir} from './knowledgeCorpus.js';
 import {tokenizeTechnical} from './lexicalRetrieval.js';
 import {formatKnowledgeEntry} from '../services/retrievalContract.js';
+import {answerSourceText} from './answerSource.js';
 const releases=new WeakSet();
 export const releaseDirectory=fileURLToPath(new URL('../data/knowledge-v2/',import.meta.url));
 export const ANSWER_INTENTS=Object.freeze(['definition','concept','comparison','implementation','configuration','troubleshooting','architecture']);
@@ -58,11 +59,11 @@ export function validateQuestionAnswers(answers,records){
       (a.supportedIntents&&(!Array.isArray(a.supportedIntents)||!a.supportedIntents.length||!a.supportedIntents.every(i=>ANSWER_INTENTS.includes(i))))||
       [a.question,...a.variations].some(unsafe)||!Array.isArray(a.relatedQuestions)||a.relatedQuestions.some(id=>!answers.some(other=>other.id===id)))throw new Error('Invalid answer applicability or references');
     const unique=new Set([a.question,...a.variations].map(normalizeQuestion));if(unique.size!==a.variations.length+1)throw new Error('Trivial duplicate question variations');
-    for(const ref of a.refs){const r=byId.get(ref.parentRecordId);
-      if(!r||ref.field!=='content'||sha256(r.content)!==ref.contentHash||!Number.isInteger(ref.start)||!Number.isInteger(ref.end)||ref.start<0||ref.end>r.content.length||ref.end<=ref.start)throw new Error('Broken or stale answer source span');
+    for(const ref of a.refs){let value;try{value=answerSourceText(byId.get(ref.parentRecordId),ref);}catch{throw new Error('Broken or stale answer source span');}
+      if(sha256(value)!==ref.contentHash||!Number.isInteger(ref.start)||!Number.isInteger(ref.end)||ref.start<0||ref.end>value.length||ref.end<=ref.start)throw new Error('Broken or stale answer source span');
     }
     if(a.detailedRefs||a.codeRefs)for(const ref of [...(a.detailedRefs||[]),...(a.codeRefs||[])]){
-      const r=byId.get(ref.parentRecordId);if(!r||ref.contentHash!==sha256(r.content)||ref.field!=='content'||!Number.isInteger(ref.start)||!Number.isInteger(ref.end)||ref.start<0||ref.end>r.content.length||ref.end<=ref.start)throw new Error('Invalid optional answer span');
+      let value;try{value=answerSourceText(byId.get(ref.parentRecordId),ref);}catch{throw new Error('Invalid optional answer span');}if(ref.contentHash!==sha256(value)||!Number.isInteger(ref.start)||!Number.isInteger(ref.end)||ref.start<0||ref.end>value.length||ref.end<=ref.start)throw new Error('Invalid optional answer span');
     }
     for(const question of unique){const key=normalizeQuestion(question)+'|'+a.intent+'|'+JSON.stringify(a.versions||[]),prior=questions.get(key);
       if(prior&&sha256(prior.refs)!==sha256(a.refs))conflicts.push({questionKey:sha256(key),answerIds:[prior.id,a.id]});else questions.set(key,a);

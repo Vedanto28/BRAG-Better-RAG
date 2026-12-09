@@ -1,5 +1,6 @@
 export function renderLocalAnswer(answer,units,{detail='standard'}={}){
   const references=units.map(u=>u.label).join(' '),text=units.map(u=>u.text).join('\n\n');
+  if(units.some(u=>u.evidenceType==='diagnostic_hypothesis'))return `Curated diagnostic guidance; no repository defect has been observed.\n\n${text} ${references}`;
   if(detail==='concise'||['definition','concept'].includes(answer.intent))return `${text} ${references}`;
   if(answer.intent==='troubleshooting')return `Curated troubleshooting guidance; no repository defect has been observed.\n\n${text} ${references}`;
   if(answer.intent==='comparison')return `${text}\n\nSources: ${references}`;

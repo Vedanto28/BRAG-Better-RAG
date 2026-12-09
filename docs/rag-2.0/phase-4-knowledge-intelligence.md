@@ -2,6 +2,8 @@
 
 ## Recovery work in progress
 
+The corrected-identity baseline is preserved separately in [phase-4-corrected-baseline.json](phase-4-corrected-baseline.json). It reproduces 42/272 routine acceptances and 2/20 prospective acceptances, with no independent factual adjudication. The QA source-span contract now supports individual indexed diagnostic field strings with hash and bounds validation; a fixture demonstrates reconstruction as a curated hypothesis. This is infrastructure support, not yet a released set of diagnostic QA records or a claim of completed diagnostic coverage.
+
 The expanded chunk source path now resolves to `knowledge-v2/domains/<domain>.json` and is checked against the release manifest. This changes the experimental corpus and release identities: earlier evaluation artifacts below describe the previous generation and are preserved as historical baselines, not measurements of the corrected identity. With explicit server authorization, an insufficient general-knowledge request can use the same tool-free synthesis path; accepted local answers remain zero-call, and ambiguous requests continue to abstain. The broader coverage, structured diagnostic answers, multi-record composition and independently reviewed answer-quality goals remain unfinished.
 
 ## Review verdict

@@ -1,6 +1,7 @@
 import {assertKnowledgeRelease,normalizeQuestion} from './knowledgeRelease.js';
 import {buildLexicalIndex,tokenizeTechnical} from './lexicalRetrieval.js';
 import {filterExperimentalChunks} from './metadataFilters.js';
+import {answerSourceText} from './answerSource.js';
 export function buildQuestionAnswerIndex(release){
   assertKnowledgeRelease(release);const exact=new Map(),byId=new Map(release.answers.map(a=>[a.id,a]));
   const documents=release.answers.map(a=>{
@@ -9,13 +10,13 @@ export function buildQuestionAnswerIndex(release){
     return {...base,id:a.id,metadata:{...base.metadata,searchable:{parent:{...base.metadata.searchable.parent,title:a.question},section:{text:[a.question,...a.variations,...a.topicAnchors].join('\n')}}}};
   });
   const lexical=buildLexicalIndex(documents);
-  const answerTokens=new Map(release.answers.map(a=>[a.id,[...new Set(a.refs.flatMap(ref=>tokenizeTechnical(release.getRecord(ref.parentRecordId).content.slice(ref.start,ref.end))))]]));
+  const answerTokens=new Map(release.answers.map(a=>[a.id,[...new Set(a.refs.flatMap(ref=>tokenizeTechnical(answerSourceText(release.getRecord(ref.parentRecordId),ref).slice(ref.start,ref.end))))]]));
   const frequency=new Map();for(const terms of answerTokens.values())for(const term of terms)frequency.set(term,(frequency.get(term)||0)+1);
   return Object.freeze({releaseIdentity:release.releaseIdentity,
     search(query,{filters={},filterOptions={},refKind='refs'}={}){
       const eligible=filterExperimentalChunks(release.snapshot.chunks,filters,filterOptions);
       const valid=id=>(byId.get(id)[refKind]?.length?byId.get(id)[refKind]:byId.get(id).refs).every(ref=>{
-        const text=release.getRecord(ref.parentRecordId).content.slice(ref.start,ref.end);
+        const text=answerSourceText(release.getRecord(ref.parentRecordId),ref).slice(ref.start,ref.end);
         return eligible.matches.some(c=>c.metadata.parentRecordId===ref.parentRecordId&&c.chunk_text.includes(text));
       });
       const exactIds=(exact.get(normalizeQuestion(query))||[]).filter(valid);

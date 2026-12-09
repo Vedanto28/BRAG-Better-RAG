@@ -30,6 +30,16 @@ test('every expanded chunk cites its actual governed domain manifest file',async
   const paths=new Map(manifest.domains.map(d=>[d.id,`knowledge-v2/${d.path}`]));
   for(const record of release.records.filter(r=>r.domain))for(const chunk of release.snapshot.index.getChildren(record.id))assert.equal(chunk.source,paths.get(record.domain));
 });
+test('diagnostic field references validate source hashes and retain curated hypothesis citations',()=>{
+  const record=release.records.find(r=>Array.isArray(r.symptoms)&&r.symptoms.length&&typeof r.symptoms[0]==='string');
+  const text=record.symptoms[0],answer={...structuredClone(baseAnswer),id:'qa:diagnostic-fixture',question:'What are fixture diagnostic symptoms?',variations:['Describe fixture diagnostic symptoms'],topicAnchors:['fixture'],refs:[{parentRecordId:record.id,field:'symptoms',index:0,start:0,end:text.length,contentHash:sha256(text)}]};
+  const sourceFor=new Map([[record.id,'fixture.json']]);
+  const prepared=prepareKnowledgeRelease({records:[],answers:[answer],sources:release.sources,legacy:{records:[record],sourceFor}});
+  const result=createLocalAnswerEngine(prepared).answer(answer.question);
+  assert.equal(result.metadata.localAnswer.decision,'local_answer_accepted');assert.ok(result.answer.includes(text));assert.match(result.answer,/no repository defect has been observed/i);
+  assert.equal(result.metadata.contextAssembly.selectedContextUnits[0].evidenceType,'diagnostic_hypothesis');
+  const invalid=structuredClone(answer);invalid.refs[0].index=999;assert.throws(()=>validateQuestionAnswers([invalid],[record]),/Broken or stale/);
+});
 test('manifest rejects modified files, traversal and mismatched domain references',async()=>{
   const directory=await mkdtemp(path.join(tmpdir(),'brag-release-test-'));
   try{

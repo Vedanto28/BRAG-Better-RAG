@@ -8,6 +8,7 @@ import {createSnapshotLoader} from './retrievalSnapshot.js';
 import {retrieveKeywordContext} from '../services/keywordRagService.js';
 import {summarizeTimes} from './retrievalEvaluation.js';
 import {planKnowledgeEmbeddings} from './knowledgeEmbeddingPlan.js';
+import {answerSourceText} from './answerSource.js';
 const parent=c=>c.metadata.parentRecordId||c.metadata.id;
 const mean=values=>values.length?values.reduce((n,v)=>n+v,0)/values.length:null;
 function ranking(f,chunks){const parents=[...new Set(chunks.map(parent))],rank=parents.findIndex(id=>f.relevantParentIds.includes(id));return {hitAt1:Number(f.relevantParentIds.includes(parents[0])),hitAt3:Number(parents.slice(0,3).some(id=>f.relevantParentIds.includes(id))),mrr:rank<0?0:1/(rank+1)};}
@@ -24,7 +25,7 @@ export async function evaluateKnowledgeIntelligence(){
     {id:'C-expanded-lexical',run:q=>release.snapshot.lexical.search(q,{limit:3})},
     {id:'D-question-answer-index',run:q=>{
       const seen=new Set(),chunks=[];
-      for(const row of engine.index.search(q).slice(0,3))for(const ref of row.answer.refs){const text=release.getRecord(ref.parentRecordId).content.slice(ref.start,ref.end),c=release.snapshot.index.getChildren(ref.parentRecordId).find(c=>c.chunk_text.includes(text));if(c&&!seen.has(c.id)){seen.add(c.id);chunks.push(c);}}
+      for(const row of engine.index.search(q).slice(0,3))for(const ref of row.answer.refs){const text=answerSourceText(release.getRecord(ref.parentRecordId),ref).slice(ref.start,ref.end),c=release.snapshot.index.getChildren(ref.parentRecordId).find(c=>c.chunk_text.includes(text));if(c&&!seen.has(c.id)){seen.add(c.id);chunks.push(c);}}
       return chunks;
     }}
   ];

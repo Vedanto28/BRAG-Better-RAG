@@ -8,6 +8,7 @@ import {renderLocalAnswer,renderLocalEscalation} from './answerRenderer.js';
 import {sha256,deepFreeze} from './retrievalSnapshot.js';
 import {checkContextCitations} from './contextCitations.js';
 import {filterExperimentalChunks} from './metadataFilters.js';
+import {answerSourceText} from './answerSource.js';
 export function createLocalAnswerEngine(release,{cacheSize=0}={}){
   assertKnowledgeRelease(release);if(!Number.isInteger(cacheSize)||cacheSize<0||cacheSize>512)throw new Error('Invalid local cache bound');
   const index=buildQuestionAnswerIndex(release),cache=new Map(),counters=new Map();
@@ -23,10 +24,10 @@ export function createLocalAnswerEngine(release,{cacheSize=0}={}){
       if(chosen){
         const refs=analysis.codeRequired?chosen.codeRefs:analysis.detail==='detailed'?chosen.detailedRefs:chosen.refs;
         const eligibleIds=new Set(filterExperimentalChunks(release.snapshot.chunks,filters,filterOptions).matches.map(c=>c.id));
-        for(const ref of refs){const parent=release.getRecord(ref.parentRecordId),text=parent.content.slice(ref.start,ref.end),chunk=release.snapshot.index.getChildren(parent.id).find(c=>eligibleIds.has(c.id)&&c.chunk_text.includes(text));
+        for(const ref of refs){const parent=release.getRecord(ref.parentRecordId),text=answerSourceText(parent,ref).slice(ref.start,ref.end),chunk=release.snapshot.index.getChildren(parent.id).find(c=>eligibleIds.has(c.id)&&c.chunk_text.includes(text));
           if(!chunk)throw new Error('Answer span is not reconstructable from the pinned corpus');
           const offset=chunk.chunk_text.indexOf(text),label=`[R${units.length+1}]`,provenance={chunkId:chunk.id,parentRecordId:parent.id,corpusIdentity:release.corpusIdentity,knowledgeReleaseIdentity:release.releaseIdentity,answerId:chosen.id,answerVersion:chosen.answerVersion,sectionType:chunk.metadata.sectionType,sourceFile:chunk.source,sourceReferences:parent.sourceReferences,contentHash:chunk.metadata.contentHash,metadataHash:chunk.metadata.metadataHash,retainedSourceSpans:[{start:offset,end:offset+text.length}],origin:'local_answer'};
-          units.push({id:chunk.id,label,text,source:chunk.source,title:parent.title,evidenceType:'curated_general',provenance,spans:provenance.retainedSourceSpans});citationMap[label]=provenance;
+          units.push({id:chunk.id,label,text,source:chunk.source,title:parent.title,evidenceType:chunk.metadata.recordType==='diagnostic'?'diagnostic_hypothesis':'curated_general',provenance,spans:provenance.retainedSourceSpans});citationMap[label]=provenance;
         }
         if(cacheSize&&!cached){if(cache.size>=cacheSize)cache.delete(cache.keys().next().value);cache.set(key,deepFreeze({decision:structuredClone(decision),candidates}));}
       }
