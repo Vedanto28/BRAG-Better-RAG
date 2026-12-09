@@ -1,5 +1,5 @@
 import { Router } from 'express';
-import { runAgentOrchestrator } from '../services/agentOrchestrator.js';
+import { runConfiguredAgent } from '../rag/configuredAgent.js';
 import {
   recordChatInteraction,
   listUserInvestigations,
@@ -143,7 +143,9 @@ chatRouter.post('/chat', requireAuth, async (req, res) => {
       }
     }
 
-    const result = await runAgentOrchestrator(message, { userCredentials, conversationHistory });
+    const controller=new AbortController();
+    req.once('aborted',()=>controller.abort());res.once('close',()=>{if(!res.writableEnded)controller.abort();});
+    const result = await runConfiguredAgent(message, { userCredentials, conversationHistory, signal:controller.signal });
     const latencyMs = Date.now() - startTime;
 
     // Persist investigation, messages, evidence, and telemetry with user ownership
@@ -156,7 +158,8 @@ chatRouter.post('/chat', requireAuth, async (req, res) => {
         userId,
         userMessage: message,
         assistantResult: result,
-        latencyMs
+        latencyMs,
+        redactionCredentials:userCredentials
       });
       resolvedInvId = persistenceRes.investigationId;
       result.investigationId = resolvedInvId;

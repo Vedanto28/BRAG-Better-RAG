@@ -1,0 +1,42 @@
+name: Isolated PostgreSQL RAG integration
+on:
+  pull_request:
+  push:
+    branches: [main, feat/rag-v2-final-integration]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pgvector:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    services:
+      postgres:
+        # Registry digest reviewed against the official 0.8.2-pg17 image, 2026-12-09.
+        image: pgvector/pgvector:0.8.2-pg17@sha256:feb68f4f15446397d8cac7f4fe48fe4586de83160d1fc48b46283312d1a33966
+        env:
+          POSTGRES_DB: brag_experimental_ci
+          POSTGRES_USER: brag_ci
+          POSTGRES_PASSWORD: ci-${{ github.run_id }}-${{ github.run_attempt }}
+        ports:
+          - 127.0.0.1:55432:5432
+        options: >-
+          --health-cmd "pg_isready -U brag_ci -d brag_experimental_ci"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+    defaults:
+      run:
+        working-directory: backend
+    env:
+      BRAG_ISOLATED_SQL_AUTHORIZED: 'true'
+      BRAG_TEST_PG_PASSWORD: ci-${{ github.run_id }}-${{ github.run_attempt }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.4.1'
+          cache: npm
+          cache-dependency-path: backend/package-lock.json
+      - name: Mask disposable test credential
+        run: echo "::add-mask::$BRAG_TEST_PG_PASSWORD"
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm run test:sql

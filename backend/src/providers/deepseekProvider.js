@@ -8,7 +8,7 @@
  * Reads from env: DEEPSEEK_API_KEY, DEEPSEEK_MODEL (defaults to "deepseek-chat").
  */
 
-export async function generateResponse({ messages, systemPrompt, tools, maxTokens, signal, apiKey: overrideKey }) {
+export async function generateResponse({ messages, systemPrompt, tools, maxTokens, signal, apiKey: overrideKey, model:overrideModel, assertRequestBudget }) {
   // TEST INJECTION POINT: Only reachable when TEST_DEEPSEEK_FAIL_ALL env var is set.
   // Used by test suites to simulate DeepSeek failures. Must not fire in production.
   if (process.env.TEST_DEEPSEEK_FAIL_ALL === 'true') {
@@ -26,7 +26,7 @@ export async function generateResponse({ messages, systemPrompt, tools, maxToken
     throw err;
   }
 
-  const model = process.env.DEEPSEEK_MODEL || 'deepseek-chat';
+  const model = overrideModel || process.env.DEEPSEEK_MODEL || 'deepseek-chat';
 
   const formattedMessages = [
     { role: 'system', content: systemPrompt },
@@ -70,18 +70,15 @@ export async function generateResponse({ messages, systemPrompt, tools, maxToken
   })) : undefined;
 
   try {
+    const requestBody={model,messages:formattedMessages,tools:deepseekTools,max_tokens:maxTokens};
+    if(assertRequestBudget)await assertRequestBudget(requestBody);
     const fetchOptions = {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
         'Authorization': `Bearer ${apiKey}`
       },
-      body: JSON.stringify({
-        model,
-        messages: formattedMessages,
-        tools: deepseekTools,
-        max_tokens: maxTokens
-      })
+      body: JSON.stringify(requestBody)
     };
 
     // Wire AbortSignal if available

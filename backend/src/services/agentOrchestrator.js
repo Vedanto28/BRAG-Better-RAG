@@ -251,6 +251,7 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
     }
   }
 
+  const registryForRequest=experimentalIntegration?.registry||mcpRegistry;
   if (!message || typeof message !== 'string' || !message.trim()) {
     const err = new Error('Message is required.');
     err.status = 400;
@@ -277,9 +278,12 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
   const context = await (experimentalIntegration?.retrieve || retrieveContext)(trimmedMessage, { signal });
   if (experimentalIntegration && context.experimental !== true) throw new Error('Experimental retrieval contract required.');
   const generateForRequest = experimentalIntegration?.generate || generateResponse;
-  const fallbackForRequest = () => experimentalIntegration
+  const fallbackForRequest = () => {
+    if(experimentalIntegration?.assemble&&!contextAssembly)refreshExperimentalContext([]);
+    return experimentalIntegration
     ? contextAssembly ? experimentalIntegration.contextFallback(contextAssembly) : `Curated knowledge guidance (not observed repository evidence):\n\n${contextText || 'No relevant curated knowledge was retrieved.'}`
     : buildDeterministicFallback(trimmedMessage, contextText, mode === "normal_chat" ? [] : debuggingMatches, generalMatches);
+  };
   
   const generalMatches = context.chunks.filter(chunk => !isDiagnosticChunk(chunk)).map(chunk => ({
     id: chunk.id, topic: chunk.metadata.topic || chunk.id,
@@ -308,7 +312,7 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
   // entirely (no tool init, no connection cost).
   const mode = routeRequest(trimmedMessage, debuggingMatches);
   const needsTool = mode !== "normal_chat" && mode !== "knowledge_debugging";
-  if (experimentalIntegration && needsTool) {
+  if (experimentalIntegration && needsTool && !experimentalIntegration.allowTools) {
     throw new Error('Experimental knowledge harness does not run repository or MCP investigations.');
   }
   tPlanningMs = Date.now() - tPlanningStart;
@@ -322,20 +326,32 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
     toolsUsed: []
   });
   activeComplexity.toolsActive = needsTool;
+  if(experimentalIntegration?.intent)activeComplexity.fixAllowed=experimentalIntegration.intent(trimmedMessage).actionable;
 
   const baseSystemInstruction = buildMechamaruSystemInstruction(activeComplexity);
 
   let fullSystemPrompt = attachRetrievedContext(baseSystemInstruction, context, AI_CONFIG.MAX_CONTEXT_CHARS);
-  if (experimentalIntegration?.assemble) {
-    contextAssembly = experimentalIntegration.assemble({query:trimmedMessage,retrieval:context,systemInstructions:baseSystemInstruction,
-      history:historyToUse,signal,limits:{...experimentalIntegration.contextLimits,outputTokens:activeComplexity.maxTokens}});
-    contextText = contextAssembly.renderedContext;
-    contextFound = contextAssembly.knowledgeContextFound;
-    fullSystemPrompt = contextAssembly.systemPrompt;
+  let instructionExtras='',providerBudgetDiagnostics=null;
+  function refreshExperimentalContext(tools,limits={},counter){
+    contextAssembly=experimentalIntegration.assemble({query:trimmedMessage,retrieval:context,systemInstructions:baseSystemInstruction+instructionExtras,
+      history:historyToUse,messages:sessionMessages,tools,signal,counter,limits:{outputTokens:activeComplexity.maxTokens,...limits}});
+    contextText=contextAssembly.renderedContext;contextFound=contextAssembly.knowledgeContextFound;fullSystemPrompt=contextAssembly.systemPrompt;
   }
-
+  function generationArguments(tools){
+    if(experimentalIntegration?.assemble&&!experimentalIntegration.providerBudget)refreshExperimentalContext(tools);
+    if(contextAssembly&&!contextAssembly.budget.fits)throw new Error('context_input_budget_exceeded');
+    return {messages:contextAssembly?.messages||sessionMessages,systemPrompt:fullSystemPrompt,tools,userCredentials,maxTokens:activeComplexity.maxTokens,signal,
+      ...(experimentalIntegration?.providerBudget?{prepareForProvider:async candidate=>{
+        const policy=experimentalIntegration.providerBudget(candidate),maxTokens=Math.min(activeComplexity.maxTokens,policy.policy.outputTokens);
+        refreshExperimentalContext(tools,{...policy.limits,outputTokens:maxTokens},policy.counter);
+        if(!contextAssembly.budget.fits)throw new Error('provider_context_budget_exceeded');
+        return {messages:contextAssembly.messages,systemPrompt:fullSystemPrompt,tools,maxTokens,
+          assertRequestBudget:body=>{providerBudgetDiagnostics=policy.assertRequest(body);return providerBudgetDiagnostics;}};
+      }}:{})};
+  }
   if (needsTool && plan.suggestedPriority && plan.suggestedPriority.length > 0) {
       const advisoryGuidance = `\n\n=== EXECUTION GUIDANCE (ADVISORY ONLY) ===\nPriority Order Hint: ${plan.suggestedPriority.join(" -> ")}\nBudget Guidance: ${plan.suggestedBudgetGuidance}\n\nNote: You retain full authority to select whichever tools are necessary. This is merely a suggestion based on the initial query shape. The 6-call limit still applies.`;
+      instructionExtras=advisoryGuidance;
       fullSystemPrompt += advisoryGuidance;
   }
 
@@ -362,13 +378,7 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
       if (contextAssembly && !contextAssembly.budget.fits) throw new Error('Experimental input budget exceeded.');
       if (experimentalIntegration && signal?.aborted) throw new Error('Experimental request cancelled.');
       const tLlmStart = Date.now();
-      const result = await generateForRequest({
-        messages: sessionMessages,
-        systemPrompt: fullSystemPrompt,
-        tools: [],
-        userCredentials,
-        maxTokens: activeComplexity.maxTokens
-      });
+      const result = await generateForRequest(generationArguments([]));
       tLlmTotalMs += Date.now() - tLlmStart;
       if (result.usage) {
         cumulativeUsage.prompt_tokens += (result.usage.prompt_tokens || 0);
@@ -387,14 +397,14 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
 
     try {
       tRegistryStart = Date.now();
-      const registryResult = await mcpRegistry.getToolsForMode(mode, trimmedMessage);
+      const registryResult = await registryForRequest.getToolsForMode(mode, trimmedMessage);
       mcpTools = registryResult.tools || [];
       exposedProviders = registryResult.exposedProviders || [];
       registryAvailableTools = mcpTools.length;
       tRegistryMs = Date.now() - tRegistryStart;
     } catch (registryError) {
       console.warn("[Orchestrator] MCP Registry tool discovery failed or unavailable. Resetting capability providers.", registryError.message || registryError);
-      await mcpRegistry.resetAll();
+      await registryForRequest.resetAll();
     }
 
     let stepCount = 0;
@@ -414,13 +424,8 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
         });
 
         const tLlmStart = Date.now();
-        const result = await generateForRequest({
-          messages: sessionMessages,
-          systemPrompt: fullSystemPrompt,
-          tools: mcpTools,
-          userCredentials,
-          maxTokens: activeComplexity.maxTokens
-        });
+        if(experimentalIntegration?.intent)activeComplexity.fixAllowed=experimentalIntegration.intent(trimmedMessage).actionable;
+        const result = await generateForRequest(generationArguments(mcpTools));
         tLlmTotalMs += Date.now() - tLlmStart;
         if (result.usage) {
           cumulativeUsage.prompt_tokens += (result.usage.prompt_tokens || 0);
@@ -430,7 +435,7 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
         responseProvider = result.provider;
 
         if (result.toolCalls && result.toolCalls.length > 0) {
-          console.log(`[Orchestrator] Model requested ${result.toolCalls.length} tool calls:`, JSON.stringify(result.toolCalls));
+          console.log(`[Orchestrator] Model requested ${result.toolCalls.length} tool calls:`, experimentalIntegration?'[request-scoped tools]':JSON.stringify(result.toolCalls));
 
           sessionMessages.push({
             role: 'assistant',
@@ -466,7 +471,7 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
               continue;
             }
 
-            console.log(`[Orchestrator] Executing tool: ${toolCall.name} with args:`, JSON.stringify(toolCall.args));
+            console.log(`[Orchestrator] Executing tool: ${toolCall.name} with args:`, experimentalIntegration?'[not logged]':JSON.stringify(toolCall.args));
             toolUsed = toolCall.name;
             if (!allToolsUsed.includes(toolCall.name)) {
               allToolsUsed.push(toolCall.name);
@@ -476,13 +481,13 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
               if (!repositoryToolsUsed.includes(toolCall.name)) {
                 repositoryToolsUsed.push(toolCall.name);
               }
-              if (toolCall.name === "readFile" && toolCall.args?.path) {
+              if (!experimentalIntegration && toolCall.name === "readFile" && toolCall.args?.path) {
                 inspectedPaths.add(toolCall.args.path);
               }
-              if (toolCall.name === "listRepositoryFiles" && toolCall.args?.subPath) {
+              if (!experimentalIntegration && toolCall.name === "listRepositoryFiles" && toolCall.args?.subPath) {
                 inspectedPaths.add(toolCall.args.subPath);
               }
-              if (toolCall.name === "inspectCommit" && toolCall.args?.commitHash) {
+              if (!experimentalIntegration && toolCall.name === "inspectCommit" && toolCall.args?.commitHash) {
                 const shortHash = toolCall.args.commitHash.slice(0, 7).toLowerCase();
                 commitsInspected.add(shortHash);
               }
@@ -490,7 +495,7 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
 
             try {
               const tToolStart = Date.now();
-              const { toolResult, provider: owningProvider } = await mcpRegistry.callTool({
+              const { toolResult, provider: owningProvider } = await registryForRequest.callTool({
                 name: toolCall.name,
                 arguments: toolCall.args,
                 signal
@@ -498,7 +503,10 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
               tToolExecutionTotalMs += Date.now() - tToolStart;
 
               const contentText = (toolResult.content || []).map(c => c.text).join('\n');
-              console.log(`[Orchestrator] Tool result:`, contentText);
+              if(experimentalIntegration?.recordToolResult){
+                experimentalIntegration.recordToolResult(toolCall.name,toolCall.args,toolResult,owningProvider);
+                if(toolCall.name==='readFile'&&toolCall.args?.path)inspectedPaths.add(toolCall.args.path);
+              }else console.log(`[Orchestrator] Tool result:`, contentText);
 
               if (toolCall.name === "searchCode") {
                 try {
@@ -532,7 +540,7 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
                 }
               }
 
-              if (owningProvider && owningProvider.isExternal) {
+              if (!experimentalIntegration && owningProvider && owningProvider.isExternal) {
                 let parsedResult = contentText;
                 try {
                   parsedResult = JSON.parse(contentText);
@@ -554,17 +562,18 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
                 role: 'tool',
                 toolCallId: toolCall.id,
                 name: toolCall.name,
-                content: contentText
+                content: experimentalIntegration?'Tool completed. Accepted evidence is supplied only in the bounded, typed context.':contentText
               });
             } catch (execError) {
-              console.error(`[Orchestrator] Tool execution error for ${toolCall.name}:`, execError.message || execError);
+              if(experimentalIntegration?.recordFailure)experimentalIntegration.recordFailure(toolCall.name);
+              console.error(`[Orchestrator] Tool execution error for ${toolCall.name}:`, experimentalIntegration?'tool_evidence_unavailable':(execError.message || execError));
               // We do NOT call await mcpRegistry.resetAll() here. We gracefully fail closed 
               // and let the LLM continue investigating with remaining active providers or partial evidence.
               sessionMessages.push({
                 role: 'tool',
                 toolCallId: toolCall.id,
                 name: toolCall.name,
-                content: JSON.stringify({ error: `Failed to execute tool: ${execError.message || String(execError)}. Proceed with gathered evidence.` })
+                content: JSON.stringify({ error: experimentalIntegration?'Tool evidence unavailable; do not infer repository facts.':`Failed to execute tool: ${execError.message || String(execError)}. Proceed with gathered evidence.` })
               });
             }
           }
@@ -583,7 +592,7 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
         }
       }
     } catch (error) {
-      console.error("[Orchestrator] Agent loop error, triggering deterministic fallback:", error.message || error);
+      console.error("[Orchestrator] Agent loop error, triggering deterministic fallback:", experimentalIntegration?'experimental_generation_failure':(error.message || error));
       finalAnswer = fallbackForRequest();
       responseProvider = "fallback";
     }
@@ -624,6 +633,17 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
       finalAnswer = fallbackForRequest();
       responseProvider = 'fallback';
     }
+    // Identifier validity is structural, not proof of a model claim. Investigation
+    // answers require an accepted observed source; curated patterns alone cannot
+    // establish that this repository has a defect.
+    if (experimentalIntegration?.allowTools && ['repository_investigation','log_investigation','change_investigation','documentation_lookup'].includes(mode) && responseProvider !== 'fallback') {
+      const types=mode==='documentation_lookup'?['external_documentation']:['repository_evidence','runtime_observation'];
+      const observed=contextAssembly.selectedContextUnits.filter(u=>types.includes(u.evidenceType));
+      if (!observed.some(u=>finalAnswer.includes(u.label))) {
+        finalAnswer=(mode==='documentation_lookup'?'Insufficient cited external documentation for a verified documentation answer.':'Insufficient cited repository or runtime evidence to establish a root cause. Curated guidance remains a hypothesis.')+'\n\n'+fallbackForRequest();
+        responseProvider='fallback';
+      }
+    }
   }
 
   // Redact sensitive data globally
@@ -639,8 +659,10 @@ export async function runAgentOrchestrator(message, optionsOrSignal) {
       : "Answered via normal chat/debugging knowledge without tools.";
 
   const finalMetadata = {
+    ...(experimentalIntegration?.diagnostics?{ragV2:experimentalIntegration.diagnostics(),providerBudget:providerBudgetDiagnostics}:{}),
     ...(contextAssembly ? {contextAssembly:experimentalIntegration.contextDiagnostics(contextAssembly),contextCitationValidation,finalContextCitationValidation:experimentalIntegration.validateContextAnswer(finalAnswer,contextAssembly)} : {}),
     provider: responseProvider || "unknown",
+    ...(providerBudgetDiagnostics?.model?{model:providerBudgetDiagnostics.model}:{}),
     usage: cumulativeUsage,
     contextFound,
     retrieval: {

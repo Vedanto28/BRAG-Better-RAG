@@ -5,13 +5,25 @@ import { embeddingIdentity } from './experimentalEmbeddings.js';
 
 export const CONTEXT_GATE_DEFAULTS = Object.freeze({ minCoverage:0.34, minTerms:2 });
 export function queryIntent(query) {
-  const remediation=/\b(fix|fixes|repair|remediat\w*|solve|prevent)\b/i.test(query)||
-    (/\b(how|should|can)\b/i.test(query)&&/\b(retry|release)\b/i.test(query));
+  const action=/\b(move|offload|select|choose|use|implement|configure|set|enable|disable|handle|manage|retry|release|reduce|optimi[sz]e|write|build|design|secure)\b/i;
+  const implementation=(/\bhow\s+(?:do|can|should|would)\s+(?:i|we)\b|\bhow to\b|\b(?:should|can|may)\s+(?:i|we)\b/i.test(query)&&action.test(query))||
+    /^(?:please\s+)?(?:move|offload|implement|configure|set|enable|disable|write|build|design)\b/i.test(query);
+  const remediation=/\b(fix|fixes|repair|remediat\w*|resolve|solve|prevent|avoid)\b/i.test(query)||implementation;
   const sections=[];
+  const kinds=[];
+  if(/\bwhat (?:is|are)|\bdefine\b|\bexplain\b/i.test(query))kinds.push('conceptual');
+  if(implementation)kinds.push('implementation');
+  if(implementation&&/\b(configur\w*|settings?|parameters?|environment)\b/i.test(query))kinds.push('configuration');
+  if(/\b(prevent|avoid)\b/i.test(query))kinds.push('prevention');
+  if(/\b(compare|comparison|distinguish\w*|difference|versus|vs)\b/i.test(query)){kinds.push('comparison');sections.push('symptoms-causes','investigation-evidence');}
   if (/\b(symptom\w*|cause\w*|why|diagnos\w*|error\w*|failure\w*)\b/i.test(query)) sections.push('symptoms-causes');
   if (/\b(inspect|investigat\w*|evidence|measure|profil\w*|check|trace|diagnos\w*)\b/i.test(query)) sections.push('investigation-evidence');
+  if(sections.includes('symptoms-causes'))kinds.push('diagnostic');
+  if(sections.includes('investigation-evidence'))kinds.push('evidence');
   if (remediation) sections.push('fix-search');
-  return {remediation,sections};
+  if(remediation&&!implementation)kinds.push('remediation');
+  if(!kinds.length)kinds.push('ambiguous');
+  return {remediation,actionable:remediation,diagnosisOnly:!remediation,kinds:[...new Set(kinds)],mixed:kinds.length>1,sections:[...new Set(sections)]};
 }
 export function selectContextCandidates({ query, retrieval, snapshot, filters={}, filterOptions={},
   gate=true, gateConfig={}, recoverTelemetry=true, expansion=false, maxExpansions=2, maxCandidates=12, diversity=true, signal } = {}) {
@@ -45,17 +57,23 @@ export function selectContextCandidates({ query, retrieval, snapshot, filters={}
   const ranks=new Map(rankRows.map((r,i)=>[r.id,i]));
   const ids=[...new Set([...original.keys(),...(recoverTelemetry&&bound?lanes.keys():[])])];
   const terms=[...new Set(tokenizeTechnical(query))],intent=queryIntent(query);
+  const tokenSets=new Map();
+  const localTokens=chunk=>{if(!tokenSets.has(chunk.id))tokenSets.set(chunk.id,new Set(tokenizeTechnical(chunk.metadata.searchable.section.text)));return tokenSets.get(chunk.id);};
   function describe(chunk,origin,rank) {
-    const features=queryFeatures(query,chunk),local=new Set(tokenizeTechnical(chunk.metadata.searchable.section.text));
+    const features=queryFeatures(query,chunk),local=localTokens(chunk);
     const covered=terms.filter(t=>local.has(t)).length;
     // Phase 3C's all-caps identifier detector misses named Error/Exception classes.
     // This Boolean gate uses exact whole-token occurrence, not a new ranking score.
     const exactErrorIdentifier=terms.length===1&&/^[a-z][a-z0-9_]*(?:error|exception)$/i.test(query.trim())&&local.has(query.trim().toLowerCase());
     const vector=lanes.get(chunk.id)?.vector;
     const semantic=Boolean(vector&&vector.score>=(retrieval.telemetry.config?.threshold??0.55));
-    const useful=semantic||exactErrorIdentifier||features.exactIdentifierMatch>0||(covered>=settings.minTerms&&features.localCoverage>=settings.minCoverage)||(terms.length===1&&features.titleCoverage===1&&covered===1);
-    return {chunk,origin,rank,features:{...features,coveredTerms:covered,exactErrorIdentifier,vectorSimilarity:vector?.score??null},
-      gate:!gate?'disabled':semantic?'semantic_match':useful?'lexical_match':covered?'weak_match':'no_match',
+    const title=new Set(tokenizeTechnical(chunk.metadata.searchable.parent.title));
+    const titleCovered=terms.filter(t=>title.has(t)).length;
+    const parentConcept=titleCovered>=2&&covered>=1&&Boolean(lanes.get(chunk.id)?.lexical?.features?.bm25>0);
+    const uncertainTopic=terms.length===1&&features.titleCoverage===1&&covered===1&&intent.kinds.includes('ambiguous');
+    const useful=semantic||exactErrorIdentifier||parentConcept||features.exactIdentifierMatch>0||(covered>=settings.minTerms&&features.localCoverage>=settings.minCoverage)||(terms.length===1&&features.titleCoverage===1&&covered===1);
+    return {chunk,origin,rank,features:{...features,coveredTerms:covered,titleCoveredTerms:titleCovered,parentConcept,uncertainTopic,exactErrorIdentifier,vectorSimilarity:vector?.score??null},
+      gate:!gate?'disabled':semantic?'semantic_match':uncertainTopic?'uncertain_topic':parentConcept?'parent_concept_match':useful?'lexical_match':covered?'weak_match':'no_match',
       accepted:!gate||useful,reason:origin==='expanded'?'complementary_section_requested':undefined};
   }
   let candidates=ids.map((id,i)=>describe(snapshot.getChunk(id),original.has(id)?'retrieved':'telemetry',ranks.get(id)??(rankRows.length+i)));
@@ -67,7 +85,7 @@ export function selectContextCandidates({ query, retrieval, snapshot, filters={}
   // Bounded redundancy penalty uses section-local token Jaccard, not parent identity alone.
   while(candidates.length&&selected.length<maxCandidates){
     const redundancy=item=>Math.max(0,...selected.map(previous=>{
-      const a=new Set(tokenizeTechnical(item.chunk.metadata.searchable.section.text)),b=new Set(tokenizeTechnical(previous.chunk.metadata.searchable.section.text));
+      const a=localTokens(item.chunk),b=localTokens(previous.chunk);
       return [...a].filter(t=>b.has(t)).length/Math.max(1,new Set([...a,...b]).size);
     }));
     candidates.sort((a,b)=>(1/(b.rank+1)-(diversity?0.15*redundancy(b):0))-(1/(a.rank+1)-(diversity?0.15*redundancy(a):0))||a.rank-b.rank);
@@ -89,5 +107,5 @@ export function selectContextCandidates({ query, retrieval, snapshot, filters={}
   }
   const unavailable=retrieval.status==='degraded'&&!selected.length;
   return {candidates:selected,omitted,intent,gateConfig:settings,
-    relevanceStatus:unavailable?'retrieval_unavailable':retrieval.status==='degraded'&&selected.length?'partial_retrieval':selected.length?'useful_knowledge':omitted.some(o=>o.reason==='weak_match')?'uncertain_matches':'no_relevant_knowledge'};
+    relevanceStatus:unavailable?'retrieval_unavailable':retrieval.status==='degraded'&&selected.length?'partial_retrieval':selected.length?(selected.every(c=>c.features.uncertainTopic)?'uncertain_matches':'useful_knowledge'):omitted.some(o=>o.reason==='weak_match')?'uncertain_matches':'no_relevant_knowledge'};
 }

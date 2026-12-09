@@ -12,7 +12,8 @@ export async function generateResponse({
   maxTokens = 4096,
   signal,
   apiKey: overrideKey,
-  model: overrideModel
+  model: overrideModel,
+  assertRequestBudget
 }) {
   // TEST INJECTION POINT: Only reachable when TEST_ANTHROPIC_FAIL_ALL env var is set.
   if (process.env.TEST_ANTHROPIC_FAIL_ALL === 'true') {
@@ -111,6 +112,7 @@ export async function generateResponse({
       bodyPayload.tools = anthropicTools;
     }
 
+    if(assertRequestBudget)await assertRequestBudget(bodyPayload);
     const fetchOptions = {
       method: 'POST',
       headers: {

@@ -6,9 +6,10 @@ import context7McpProvider from './context7McpProvider.js';
 import { planCapabilities } from './capabilityPlanner.js';
 
 export class McpCapabilityRegistry {
-  constructor() {
+  constructor(providers) {
     this.providers = [];
     this.toolToProvider = new Map();
+    if(providers){this.providers=[...providers];return;}
 
     // Automatically register default providers
     this.registerProvider(internalMcpProvider);
@@ -17,6 +18,8 @@ export class McpCapabilityRegistry {
     this.registerProvider(chromeDevToolsMcpProvider);
     this.registerProvider(context7McpProvider);
   }
+
+  forkForRequest(){return new McpCapabilityRegistry(this.providers);}
 
   registerProvider(provider) {
     if (!provider || !provider.name) {

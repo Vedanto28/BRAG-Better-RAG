@@ -5,14 +5,16 @@ export const BYTE_TOKEN_COUNTER = Object.freeze({ name: 'utf8-bytes-conservative
   count: text => Buffer.byteLength(text, 'utf8') });
 
 export function createTokenBudget({ systemInstructions = '', query = '', history = [], tools = [],
-  counter = BYTE_TOKEN_COUNTER, limits = {} } = {}) {
+  counter = BYTE_TOKEN_COUNTER, limits = {}, messages: suppliedMessages } = {}) {
   const config = Object.freeze({ ...CONTEXT_BUDGET_DEFAULTS, ...limits });
   if (Object.keys(config).some(k => !Object.hasOwn(CONTEXT_BUDGET_DEFAULTS,k)) ||
     Object.values(config).some(n => !Number.isInteger(n) || n < 0 || n > 1000000) ||
     !config.modelTokens || !config.maxInputChars || typeof counter?.count !== 'function' || !counter.name) throw new Error('invalid_context_budget');
   if (typeof systemInstructions !== 'string' || typeof query !== 'string' || !Array.isArray(history) || !Array.isArray(tools) ||
     history.some(m => !['user','assistant'].includes(m.role) || typeof m.content !== 'string')) throw new Error('invalid_budget_input');
-  const messages = structuredClone([...history, { role:'user', content:query }]);
+  if(suppliedMessages&&(!Array.isArray(suppliedMessages)||suppliedMessages.some(m=>!['user','assistant','tool'].includes(m.role)||
+    (typeof m.content!=='string'&&m.content!==undefined&&m.content!==null))))throw new Error('invalid_budget_messages');
+  const messages = structuredClone(suppliedMessages||[...history, { role:'user', content:query }]);
   const count = text => {
     const value = counter.count(text);
     if (!Number.isFinite(value) || value < 0 || (text.length && !value)) throw new Error('invalid_token_counter');

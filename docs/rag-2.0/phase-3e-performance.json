@@ -1,0 +1,103 @@
+{
+  "version": "phase3e-performance-v1",
+  "environment": {
+    "node": "v24.4.1",
+    "platform": "win32",
+    "cpu": "11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz",
+    "logicalCpus": 8,
+    "memoryBytes": 16917716992
+  },
+  "corpusIdentity": "c8d9a5732dcf8ddf0d3fb8dae9dd0461cdac15343de1b2e40a3683a29802d1cf",
+  "warmups": 18,
+  "scheduleSeed": 731,
+  "samples": 180,
+  "order": "Deterministically shuffled query/diversity combinations, alternating variants before shuffle",
+  "preparation": {
+    "samples": 5,
+    "medianMs": 500.01750000000015,
+    "p95Ms": 533.0353999999999
+  },
+  "index": {
+    "samples": 5,
+    "medianMs": 8.848999999999705,
+    "p95Ms": 10.432099999999991
+  },
+  "coldRetrievalMs": 3.753700000000208,
+  "timings": {
+    "retrieval": {
+      "samples": 180,
+      "medianMs": 3.1378999999997177,
+      "p95Ms": 6.81919999999991
+    },
+    "assembly": {
+      "samples": 180,
+      "medianMs": 2.213300000000345,
+      "p95Ms": 5.633200000000215
+    },
+    "filter": {
+      "samples": 180,
+      "medianMs": 0.06939999999940483,
+      "p95Ms": 0.18189999999958673
+    },
+    "total": {
+      "samples": 180,
+      "medianMs": 5.8059000000002925,
+      "p95Ms": 11.531199999999444
+    }
+  },
+  "stages": {
+    "filterMs": {
+      "samples": 180,
+      "medianMs": 0.0072999999993044185,
+      "p95Ms": 0.026400000000649015
+    },
+    "fusionMs": {
+      "samples": 180,
+      "medianMs": 0.01680000000033033,
+      "p95Ms": 0.03299999999944703
+    },
+    "rerankMs": {
+      "samples": 180,
+      "medianMs": 0.6648999999997613,
+      "p95Ms": 1.5767000000005282
+    },
+    "selectionMs": {
+      "samples": 180,
+      "medianMs": 0.029500000000552973,
+      "p95Ms": 0.061400000000503496
+    },
+    "totalMs": {
+      "samples": 180,
+      "medianMs": 3.1314999999995052,
+      "p95Ms": 6.780999999999949
+    }
+  },
+  "diversityAblation": {
+    "diversity": {
+      "samples": 90,
+      "medianMs": 2.3321999999998297,
+      "p95Ms": 6.5692999999992026
+    },
+    "withoutDiversity": {
+      "samples": 90,
+      "medianMs": 2.053100000000086,
+      "p95Ms": 4.610999999999876
+    }
+  },
+  "isolatedSQL": {
+    "sourceRun": "https://github.com/Vedanto28/BRAG-Better-RAG/actions/runs/48225573609",
+    "commit": "527a2fdd6537eb07e7ee991ddce1553577329389",
+    "environment": "GitHub-hosted ubuntu-latest; Node 24.4.1; pinned pgvector 0.8.2 / PostgreSQL 17; host CPU not recorded",
+    "realSQL": true,
+    "semanticEmbeddings": false,
+    "fullGenerationValidationMs": [17.73789099999999,15.657868000000008,20.96158400000013,20.93078700000001,18.206084000000146],
+    "fullGenerationValidationSummary": {"samples":5,"medianMs":18.206084000000146,"p95Ms":20.96158400000013},
+    "initialPersistenceAndHydrationMs": 16.035083000000043,
+    "persistenceLimitation": "Initial single sample is not a distribution or performance improvement claim. Final SQL test emits a separate five-sample fixture series in its hosted logs."
+  },
+  "limitations": "Local lexical/context workload; no live provider or MCP latency included. Isolated SQL measurements are separately identified. Windows timings are not directly comparable to hosted Linux SQL timings. Historical context p95 used a different loop; no controlled end-to-end speedup claim.",
+  "blocked": [
+    "Actual Gemini embeddings, vector/hybrid semantic quality and generation: dedicated non-production key not yet created.",
+    "Live MCP and independently reviewed answer-level faithfulness."
+  ]
+}

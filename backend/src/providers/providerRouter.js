@@ -9,11 +9,12 @@ export const PROVIDER_SPECS = {
     module: openaiProvider,
     envKey: () => process.env.GROQ_API_KEY,
     baseUrl: 'https://api.groq.com/openai/v1',
-    model: process.env.GROQ_MODEL || 'qwen/qwen3.8-27b'
+    get model(){return process.env.GROQ_MODEL || 'qwen/qwen3.8-27b';}
   },
   gemini: {
     module: geminiProvider,
-    envKey: () => process.env.GEMINI_API_KEY
+    envKey: () => process.env.GEMINI_API_KEY,
+    get model(){return process.env.GEMINI_MODEL || 'gemini-2.5-flash';}
   },
   openai: {
     module: openaiProvider,
@@ -47,7 +48,7 @@ export const PROVIDER_SPECS = {
   deepseek: {
     module: deepseekProvider,
     envKey: () => process.env.DEEPSEEK_API_KEY || process.env.DEEPSEEK_MCP,
-    model: 'deepseek-chat'
+    get model(){return process.env.DEEPSEEK_MODEL || 'deepseek-chat';}
   },
   xai: {
     module: openaiProvider,
@@ -179,5 +180,5 @@ export async function buildProviderExecutionChain({
     });
   }
 
-  return { executionChain, diagnostics };
+  return { executionChain:executionChain.map(candidate=>({...candidate,spec:Object.freeze({...candidate.spec})})), diagnostics };
 }
