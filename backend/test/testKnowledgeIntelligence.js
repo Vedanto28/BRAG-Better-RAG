@@ -20,7 +20,7 @@ const fixture=(records=[structuredClone(baseRecord)],answers=[structuredClone(ba
 const vector=()=>[1,...Array(767).fill(0)];
 
 test('manifest loads 21 domains, owns immutable source data and preserves the original 88/120 baseline',async()=>{
-  assert.equal(release.report.parentCount,264);assert.equal(release.report.newParents,176);assert.equal(release.report.answers,200);assert.equal(release.report.questionVariations,776);
+  assert.equal(release.report.parentCount,264);assert.equal(release.report.newParents,176);assert.equal(release.report.answers,203);assert.equal(release.report.questionVariations,788);
   assert.equal(new Set(release.records.filter(r=>r.domain).map(r=>r.domain)).size,21);assert.equal(release.vectorGeneration,null);
   assert.equal((await createSnapshotLoader()()).chunks.length,120);assert.equal(release.snapshot.chunks.length,296);
   assert.throws(()=>{release.records[0].title='mutated';},TypeError);assert.throws(()=>assertKnowledgeRelease({...release}),/Validated/);
@@ -84,6 +84,18 @@ test('intent recognizes definitions, API concepts, comparisons, configuration, i
 });
 test('sufficiency refuses partial multi-question coverage, unknown versions, current information and private-repo diagnosis',()=>{
   for(const [query,status]of [['What is a const binding and how do volcanoes erupt?','synthesis_required'],['How does PostgreSQL 42 isolation work?','current_information_required'],['What is the latest Node.js version?','current_information_required'],['Investigate my repository database timeout','external_evidence_required'],['What about that approach?','ambiguous_question'],['Explain medieval Latin poetry','insufficient_local_knowledge']])assert.equal(engine.answer(query).metadata.localAnswer.decision,status,query);
+});
+test('natural explanatory question forms do not become false ambiguity or troubleshooting',()=>{
+  for(const query of ['When should Node worker threads be used?','How are Node EventEmitter listeners executed?','When is a PostgreSQL B-tree index useful?','Why can a Node timer run later than its delay?'])assert.equal(engine.answer(query).metadata.localAnswer.decision,'local_answer_accepted',query);
+  assert.equal(analyzeQuestion('Why does a pipe write fail?').intent,'troubleshooting');
+  assert.equal(engine.answer('Why is my repository failing?').metadata.localAnswer.decision,'external_evidence_required');
+  assert.notEqual(engine.answer('Can Node worker threads guarantee exactly once payments?').metadata.localAnswer.decision,'local_answer_accepted');
+});
+test('governed diagnostics preserve actual source spans and explicitly avoid observed-root-cause claims',()=>{
+  for(const query of ['Why does EADDRINUSE happen?','Why does SQLSTATE 40P01 occur?','Why does a token expired error happen?']){
+    const result=engine.answer(query);assert.equal(result.metadata.localAnswer.decision,'local_answer_accepted',query);assert.match(result.answer,/no repository defect has been observed/i);assert.ok(result.metadata.contextAssembly.selectedContextUnits.length>=3);assert.equal(result.metadata.localAnswer.zeroExternalCalls,true);
+    for(const unit of result.metadata.contextAssembly.selectedContextUnits){assert.equal(unit.evidenceType,'diagnostic_hypothesis');const chunk=release.snapshot.getChunk(unit.id);assert.equal(unit.text,unit.spans.map(s=>chunk.chunk_text.slice(s.start,s.end)).join('\n'));}
+  }
 });
 test('explicit filters do not silently broaden, including cached queries and unknown applicability',()=>{
   const cached=createLocalAnswerEngine(release,{cacheSize:2});cached.answer(baseAnswer.question);

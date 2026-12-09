@@ -6708,5 +6708,170 @@
     ],
     "comparisonTargets": [],
     "relatedQuestions": []
+  },
+  {
+    "id": "qa:diagnostic:node-003",
+    "question": "Why does EADDRINUSE happen?",
+    "variations": [
+      "Why does a server get EADDRINUSE?",
+      "Why can a Node server fail with EADDRINUSE?",
+      "Why is EADDRINUSE reported at startup?"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "troubleshooting"
+    ],
+    "topicAnchors": [
+      "EADDRINUSE"
+    ],
+    "technologies": [
+      "Node"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "node-003",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 91,
+        "contentHash": "a3843445d41adfa9ba0b96c2435318ae9ec4a871d6ced65e30f4feba7d8d6e91"
+      },
+      {
+        "parentRecordId": "node-003",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 103,
+        "contentHash": "19dd1f92e37d41b8bad5198de0c054b72b7160aca63945194689d632e618211d"
+      },
+      {
+        "parentRecordId": "node-003",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 76,
+        "contentHash": "0d506d3a590b463ece2b19d6d82472afc3b6d5adbf0fef3f2f750c3b095640c2"
+      },
+      {
+        "parentRecordId": "node-003",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 140,
+        "contentHash": "81675e5f3f0fe38c1504ad47a8bc36696c0b9f3820c8082e1c073b6323b90222"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:diagnostic:pg-002",
+    "question": "Why does SQLSTATE 40P01 occur?",
+    "variations": [
+      "Why does PostgreSQL report SQLSTATE 40P01?",
+      "Why does a database transaction get SQLSTATE 40P01?",
+      "Why does SQLSTATE 40P01 indicate a deadlock?"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "troubleshooting"
+    ],
+    "topicAnchors": [
+      "SQLSTATE 40P01"
+    ],
+    "technologies": [
+      "PostgreSQL"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "pg-002",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 82,
+        "contentHash": "4efe754baf5707eec9b6507c0e46e138ffe9723a4b52960828623b21570e057e"
+      },
+      {
+        "parentRecordId": "pg-002",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 96,
+        "contentHash": "8254fb4aa4a38ab9c4314d6dc47deeb1e355c3d8b3203e1bd0e9dd5d6d504291"
+      },
+      {
+        "parentRecordId": "pg-002",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 136,
+        "contentHash": "7c87814e52ea08b4e5bb3679b7e1ec8d4f8e4473677f69fa4068f4bc24f40c1d"
+      },
+      {
+        "parentRecordId": "pg-002",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 168,
+        "contentHash": "718bd8bd1814fb792249b570ea9f1c6df780d9829832c43a038276c9587ec9e6"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
+  },
+  {
+    "id": "qa:diagnostic:auth-002",
+    "question": "Why does a token expired error happen?",
+    "variations": [
+      "Why does a JWT expired error occur?",
+      "Why can an expired token error happen?",
+      "Why might a token expired error be reported?"
+    ],
+    "intent": "troubleshooting",
+    "supportedIntents": [
+      "troubleshooting"
+    ],
+    "topicAnchors": [
+      "expired token"
+    ],
+    "technologies": [
+      "HTTP"
+    ],
+    "versions": [],
+    "answerVersion": 1,
+    "refs": [
+      {
+        "parentRecordId": "auth-002",
+        "field": "commonCauses",
+        "index": 0,
+        "start": 0,
+        "end": 33,
+        "contentHash": "ddacce8784b3bb65cc1b6966795525311c6c8fe840f814885c7499e7e414ca1b"
+      },
+      {
+        "parentRecordId": "auth-002",
+        "field": "investigationSteps",
+        "index": 0,
+        "start": 0,
+        "end": 37,
+        "contentHash": "fedb02b73b8561261c5c3aca0d3b954c9565bf88720a2175014221f94705c7e8"
+      },
+      {
+        "parentRecordId": "auth-002",
+        "field": "typicalEvidence",
+        "start": 0,
+        "end": 98,
+        "contentHash": "9600fcdd9bdf1ab0e4cee5cc247be197d697a8442cf6e0b266405ab295dbfe29"
+      },
+      {
+        "parentRecordId": "auth-002",
+        "field": "typicalFix",
+        "start": 0,
+        "end": 117,
+        "contentHash": "0c9158ba67e87083d2889e80e53de0d7a1a44d74e9596a2f9405ac9a172f36a7"
+      }
+    ],
+    "comparisonTargets": [],
+    "relatedQuestions": []
   }
 ]

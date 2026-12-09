@@ -16,6 +16,7 @@ export function analyzeQuestion(query,{history=[]}={}){
   else if(/^(?:what|define)\b|\bmeaning\b/i.test(query))intent='definition';
   else if(/\bhow (?:does|do)\b(?!\s+(?:i|we)\b)|\b(explanation|explain|describe|details)\b/i.test(query))intent='concept';
   else if(/\b(implement|build|write|create|install|code example|snippet)\b|\bhow (?:do|can|should) (?:i|we)\b|\bhow to\b/i.test(query))intent='implementation';
+  else if(/^(?:when|where|which|who|can|could|does|do|is|are|should|how)\b/i.test(query))intent='concept';
   else if(/\b(why|error|exception|troubleshoot|diagnose|investigate|symptoms)\b/i.test(query))intent='troubleshooting';
   else if(/\b(architecture|components|pipeline|lifecycle)\b/i.test(query))intent='architecture';
   else if(/\bhow (?:does|do)\b|\bexplain\b|\bhow .*works?\b/i.test(query))intent='concept';
