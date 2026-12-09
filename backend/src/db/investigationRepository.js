@@ -1,4 +1,11 @@
-import { query } from './connection.js';
+import { query, getPool } from './connection.js';
+import {persistRagInteraction,hydrateRagMessages} from './ragEvidencePersistence.js';
+
+const productionTransactions={transaction:async work=>{
+  const pool=await getPool();if(!pool)throw new Error('Database unavailable');const client=await pool.connect();
+  try{await client.query('BEGIN');const result=await work((text,values)=>client.query(text,values));await client.query('COMMIT');return result;}
+  catch(error){await client.query('ROLLBACK').catch(()=>{});throw error;}finally{client.release();}
+}};
 
 /**
  * Ensures an investigation record exists or creates one.
@@ -173,8 +180,13 @@ export async function recordChatInteraction({
   userId = null,
   userMessage,
   assistantResult,
-  latencyMs = 0
-}) {
+  latencyMs = 0,
+  redactionCredentials = {}
+}, database = productionTransactions) {
+  if(assistantResult?.metadata?.ragV2){
+    try{return await persistRagInteraction({investigationId,userId,userMessage,assistantResult,redactionCredentials},database);}
+    catch(error){if(error.status===403)throw error;assistantResult.metadata.persistence={status:'failed',reason:'transaction_rolled_back'};return {investigationId:investigationId||'ephemeral-investigation'};}
+  }
   try {
     const activeInvId = await findOrCreateInvestigation(
       investigationId,
@@ -275,15 +287,15 @@ export async function recordChatInteraction({
  * @param {string} userId
  * @returns {Promise<object>}
  */
-export async function getInvestigation(investigationId, userId) {
-  const res = await query('SELECT * FROM investigations WHERE id = $1', [investigationId]);
+export async function getInvestigation(investigationId, userId, databaseQuery=query) {
+  const res = await databaseQuery('SELECT * FROM investigations WHERE id = $1', [investigationId]);
   if (!res.rows || res.rows.length === 0) {
     const err = new Error('Investigation not found.');
     err.status = 404;
     throw err;
   }
   const inv = res.rows[0];
-  if (inv.user_id && userId && inv.user_id !== userId) {
+  if (!userId || inv.user_id !== userId) {
     const err = new Error('Forbidden: You do not have permission to access this investigation.');
     err.status = 403;
     throw err;
@@ -316,13 +328,14 @@ export async function listUserInvestigations(userId) {
  * @param {string} userId
  * @returns {Promise<any[]>}
  */
-export async function getInvestigationMessages(investigationId, userId) {
-  await getInvestigation(investigationId, userId);
-  const res = await query(
+export async function getInvestigationMessages(investigationId, userId, databaseQuery=query) {
+  await getInvestigation(investigationId, userId,databaseQuery);
+  const res = await databaseQuery(
     'SELECT * FROM messages WHERE investigation_id = $1 ORDER BY created_at ASC',
     [investigationId]
   );
-  return res.rows || [];
+  const evidence=await databaseQuery('SELECT source,content,metadata FROM evidence WHERE investigation_id=$1 AND metadata ? $2',[investigationId,'requestId']);
+  return hydrateRagMessages(res.rows||[],evidence.rows||[]);
 }
 
 /**

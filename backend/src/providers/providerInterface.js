@@ -22,16 +22,19 @@ export async function generateResponse({
   tools,
   userCredentials = {},
   mockUsage = null,
-  maxTokens = AI_CONFIG.MAX_OUTPUT_TOKENS
+  maxTokens = AI_CONFIG.MAX_OUTPUT_TOKENS,
+  prepareForProvider,
+  executionChainOverride,
+  signal: requestSignal
 }) {
   // MOCK MODE: When MOCK_LLM=true, delegate to the isolated mock handler module.
-  if (process.env.MOCK_LLM === 'true') {
+  if (process.env.MOCK_LLM === 'true' && !prepareForProvider && !executionChainOverride) {
     const { getMockResponse } = await import('./mockProvider.js');
     return getMockResponse({ messages, systemPrompt, tools });
   }
 
   // Build the intelligent, rate-limit aware execution chain
-  const { executionChain, diagnostics } = await buildProviderExecutionChain({
+  const { executionChain, diagnostics } = executionChainOverride?{executionChain:executionChainOverride,diagnostics:[]} : await buildProviderExecutionChain({
     userCredentials,
     mockUsage
   });
@@ -54,8 +57,12 @@ export async function generateResponse({
     const timeoutId = setTimeout(() => {
       controller.abort();
     }, AI_CONFIG.REQUEST_TIMEOUT_MS);
+    const requestAbort=()=>controller.abort();
+    if(requestSignal?.aborted)controller.abort();else requestSignal?.addEventListener('abort',requestAbort,{once:true});
 
     try {
+      if(signal.aborted)throw new Error('request_cancelled');
+      const prepared=prepareForProvider?await prepareForProvider(candidate):{};
       const result = await spec.module.generateResponse({
         messages,
         systemPrompt,
@@ -64,18 +71,27 @@ export async function generateResponse({
         signal,
         apiKey,
         baseUrl: spec.baseUrl,
-        model: spec.model
+        model: spec.model,
+        ...prepared
       });
       clearTimeout(timeoutId);
+      requestSignal?.removeEventListener('abort',requestAbort);
       return {
         ...result,
         provider: providerName,
+        model: spec.model,
         credentialSource: source,
         routerDiagnostics: diagnostics
       };
     } catch (error) {
       clearTimeout(timeoutId);
+      requestSignal?.removeEventListener('abort',requestAbort);
+      if(requestSignal?.aborted)throw new Error('request_cancelled');
       let errMessage = error.message || String(error);
+      if(prepareForProvider){
+        const safeReasons=new Set(['provider_model_budget_unverified','invalid_model_budget_policy','provider_context_budget_exceeded','serialized_generation_budget_exceeded','generation_model_mismatch']);
+        errMessage=safeReasons.has(errMessage)?errMessage:(error.status===429?'provider_rate_limited':signal.aborted?'provider_timeout':'provider_attempt_failed');
+      }
 
       // Security hardening: ensure raw key string is NEVER in logged error text
       errMessage = sanitizeOutput(errMessage, userCredentials);

@@ -2,7 +2,7 @@ name: Offline backend regression
 on:
   pull_request:
   push:
-    branches: [main, feat/rag-hybrid-retrieval-v2]
+    branches: [main, feat/rag-hybrid-retrieval-v2, feat/rag-v2-final-integration]
 permissions:
   contents: read
 jobs:
@@ -22,3 +22,19 @@ jobs:
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: npm run validate:knowledge
       - run: npm run test:offline
+  frontend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.4.1'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm run build
+      - run: npx --no-install eslint src/components/EvidenceDrawer.jsx

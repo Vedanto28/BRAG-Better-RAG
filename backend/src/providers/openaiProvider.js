@@ -1,4 +1,4 @@
-export async function generateResponse({ messages, systemPrompt, tools, maxTokens, signal, apiKey: overrideKey, baseUrl: overrideUrl, model: overrideModel }) {
+export async function generateResponse({ messages, systemPrompt, tools, maxTokens, signal, apiKey: overrideKey, baseUrl: overrideUrl, model: overrideModel, assertRequestBudget }) {
   // TEST INJECTION POINT: Only reachable when TEST_OPENAI_FAIL_ALL env var is set.
   // Used by testResiliency.js and testOrchestratorFailures.js to simulate OpenAI quota errors.
   // If this fires outside a test context, it indicates an environment misconfiguration.
@@ -63,18 +63,15 @@ export async function generateResponse({ messages, systemPrompt, tools, maxToken
   })) : undefined;
 
   try {
+    const requestBody={model:targetModel,messages:formattedMessages,tools:openaiTools,max_tokens:maxTokens};
+    if(assertRequestBudget)await assertRequestBudget(requestBody);
     const fetchOptions = {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
         'Authorization': `Bearer ${apiKey}`
       },
-      body: JSON.stringify({
-        model: targetModel,
-        messages: formattedMessages,
-        tools: openaiTools,
-        max_tokens: maxTokens
-      })
+      body: JSON.stringify(requestBody)
     };
     if (signal) fetchOptions.signal = signal;
 

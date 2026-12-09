@@ -9,6 +9,8 @@ import chatRouter from './src/routes/chatRouter.js';
 import userRouter from './src/routes/userRouter.js';
 import { SSEServerTransport } from "@modelcontextprotocol/sdk/server/sse.js";
 import mcpServer from "./src/services/mcpServer.js";
+import {requireInternalMcp} from './src/services/internalMcpAuth.js';
+import {initializeConfiguredRagV2} from './src/rag/configureRagV2.js';
 
 const currentFilePath = fileURLToPath(import.meta.url);
 const backendDir = path.dirname(currentFilePath);
@@ -77,7 +79,7 @@ app.get('/api/health', (req, res) => {
 });
 
 // MCP Server SSE Endpoint
-app.get('/api/sse', async (req, res) => {
+app.get('/api/sse', requireInternalMcp, async (req, res) => {
   const currentSessionId = req.query.sessionId || 'unknown';
   console.log(`[Express] Establishing SSE connection for MCP... currentSessionId query: ${currentSessionId}`);
   const transport = new SSEServerTransport('/api/messages', res);
@@ -106,7 +108,7 @@ app.get('/api/sse', async (req, res) => {
 });
 
 // MCP Server POST Messages Endpoint
-app.post('/api/messages', async (req, res) => {
+app.post('/api/messages', requireInternalMcp, async (req, res) => {
   const { sessionId } = req.query;
   const transport = mcpTransports[sessionId];
 
@@ -154,6 +156,7 @@ app.use((err, req, res, next) => {
 
 let server;
 if (process.env.NODE_ENV !== 'test') {
+  initializeConfiguredRagV2().catch(()=>console.error('[RAG] Configured generation not ready; explicit RAG 2.0 requests remain unavailable.'));
   server = app.listen(PORT, () => {
     console.log(`Server is running on port ${PORT}`);
   });

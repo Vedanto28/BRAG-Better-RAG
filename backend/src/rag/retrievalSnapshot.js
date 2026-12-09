@@ -17,6 +17,11 @@ export function deepFreeze(value) {
   return value;
 }
 export function assertCandidate(snapshot, chunk) {
+  const owned = snapshot.getChunk(chunk?.id);
+  // Only the privately branded snapshot's deeply frozen metadata may skip rehashing.
+  // Persisted JSON and externally constructed metadata always take the full validation path.
+  if (validatedSnapshots.has(snapshot) && owned && chunk.metadata === owned.metadata &&
+      chunk.chunk_text === owned.chunk_text && chunk.category === owned.category && chunk.source === owned.source) return owned;
   try { validateChunkMetadata(chunk); } catch { throw retrievalError('invalid_candidate'); }
   const expected = snapshot.getChunk(chunk.id);
   if (!expected || chunk.metadata.corpusIdentity !== snapshot.corpusIdentity || chunk.source !== expected.source ||

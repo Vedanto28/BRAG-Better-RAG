@@ -6,6 +6,7 @@ import {snapshot} from './helpers/experimentalFixtures.js';
 import {createStrictEmbedder,prepareEmbeddingRows} from '../src/rag/experimentalEmbeddings.js';
 import {createExperimentalVectorStore,validateExperimentalDatabaseConfig} from '../src/rag/experimentalVectorStore.js';
 import {createSnapshotLoader} from '../src/rag/retrievalSnapshot.js';
+import {createRagRuntime} from '../src/rag/ragRuntime.js';
 if(process.env.BRAG_ISOLATED_SQL_AUTHORIZED!=='true'||!process.env.BRAG_TEST_PG_PASSWORD)throw new Error('Isolated test configuration required');
 const config={authorizedNonProduction:true,connectionString:`postgresql://brag_ci:${encodeURIComponent(process.env.BRAG_TEST_PG_PASSWORD)}@127.0.0.1:55432/brag_experimental_ci`};
 const connection=validateExperimentalDatabaseConfig(config),clients=[];
@@ -42,6 +43,12 @@ test('real isolated PostgreSQL/pgvector adapter execution (fixture vectors, not 
       await control.query('UPDATE brag_experimental.vector_chunks SET metadata=$3::jsonb,corpus_identity=$4 WHERE generation_id=$1 AND id=$2',[gen,id,JSON.stringify(snapshot.chunks[0].metadata),'mixed']);
       await assert.rejects(store.verifyGeneration(),/mixed/);
       await control.query('UPDATE brag_experimental.vector_chunks SET corpus_identity=$3 WHERE generation_id=$1 AND id=$2',[gen,id,snapshot.corpusIdentity]);
+    });
+    await t.test('published generation remains pinned through rollback; legacy corpus stays intact',async()=>{
+      const runtime=createRagRuntime();await runtime.publish({snapshot,vectorStore:store,retriever:{corpusIdentity:snapshot.corpusIdentity},repositoryIdentity:'fixture/project'});
+      const lease=runtime.capture('v2');runtime.rollback();assert.equal(runtime.capture().mode,'legacy');
+      assert.equal((await lease.bundle.vectorStore.verifyGeneration()).count,120);
+      assert.equal((await control.query("SELECT marker FROM knowledge_chunks WHERE id='legacy-fixture'")).rows[0].marker,'preserve');
     });
     await t.test('invalid dimensions, nonfinite and zero norm are rejected before staging',async()=>{
       for(const vector of [Array(767).fill(1),Array(768).fill(0),[NaN,...Array(767).fill(1)]]){

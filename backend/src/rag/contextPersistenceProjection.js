@@ -1,6 +1,6 @@
 // Pure records for an explicitly injected persistence sink. No DB import or write.
-// Production recordChatInteraction currently drops citation/span metadata and must
-// be reviewed before experimental activation; this projection is not wired to it.
+// The explicitly selected V2 persistence path stores these records transactionally
+// using existing evidence.metadata JSONB; historical writes retain their shape.
 export function projectContextEvidence(assembly) {
   return assembly.selectedContextUnits.map(unit=>({
     source:unit.evidenceType,content:unit.text,

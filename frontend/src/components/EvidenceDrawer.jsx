@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { 
   ChevronDown, 
   ChevronUp, 
@@ -6,11 +6,7 @@ import {
   FileCode, 
   Terminal, 
   GitCommit, 
-  Eye, 
-  Sparkles, 
-  ExternalLink,
-  ShieldCheck,
-  Code
+  Sparkles
 } from 'lucide-react';
 
 export default function EvidenceDrawer({ metadata, inlineEvidenceText }) {
@@ -21,9 +17,38 @@ export default function EvidenceDrawer({ metadata, inlineEvidenceText }) {
 
   // Build categorized evidence items from metadata and parsed evidence
   const evidenceItems = [];
+  const v2 = metadata?.contextAssembly;
+  const classifications = {
+    curated_general: 'Curated General Knowledge',
+    curated_diagnostic: 'Curated Diagnostic Hypothesis',
+    repository_evidence: 'Repository Fact',
+    runtime_observation: 'Observed Fact',
+    external_documentation: 'External Documentation'
+  };
+  for (const unit of v2?.selectedContextUnits || []) {
+    const provenance = unit.provenance || {};
+    evidenceItems.push({
+      id: unit.id, category: classifications[unit.evidenceType] || 'Unclassified Reference',
+      categoryColor: 'bg-[#7c5cff]/10 text-[#a18dff] border-[#7c5cff]/20',
+      source: provenance.sourceFile || provenance.source || unit.source || 'Attributed reference',
+      title: `${unit.label || ''} ${provenance.parentRecordId || unit.id}`,
+      detail: unit.text, type: 'rag_v2_reference',
+      payload: { section: provenance.sectionType, sourceReferences: provenance.sourceReferences,
+        contentHash: provenance.contentHash, metadataHash: provenance.metadataHash,
+        retainedSourceSpans: provenance.retainedSourceSpans,
+        corpusIdentity: v2.corpusIdentity, semanticClaimSupportVerified: false }
+    });
+  }
+  if (v2) evidenceItems.push({
+    id: 'rag-v2-status', category: 'Retrieval Status',
+    categoryColor: 'bg-[#7c5cff]/10 text-[#a18dff] border-[#7c5cff]/20',
+    source: 'RAG 2.0', title: `${metadata?.retrieval?.status || 'unknown'} retrieval / ${v2.contextStatus}`,
+    detail: `Relevance: ${v2.relevanceStatus || 'unknown'}. ${metadata?.retrieval?.fallbackReason || ''} Citation validity does not establish claim support.`,
+    type: 'rag_v2_status'
+  });
 
   // 1. Observed Facts (Logs, error parser frames, runtime errors)
-  if (metadata?.logEvidence?.errorType) {
+  if (!v2 && metadata?.logEvidence?.errorType) {
     evidenceItems.push({
       id: 'log-error',
       category: 'Observed Fact',
@@ -37,7 +62,7 @@ export default function EvidenceDrawer({ metadata, inlineEvidenceText }) {
   }
 
   // 2. Repository Facts (Inspected paths, files, commits)
-  if (Array.isArray(metadata?.inspectedPaths) && metadata.inspectedPaths.length > 0) {
+  if (!v2 && Array.isArray(metadata?.inspectedPaths) && metadata.inspectedPaths.length > 0) {
     metadata.inspectedPaths.forEach((path, idx) => {
       evidenceItems.push({
         id: `path-${idx}`,
@@ -51,7 +76,7 @@ export default function EvidenceDrawer({ metadata, inlineEvidenceText }) {
     });
   }
 
-  if (Array.isArray(metadata?.commitsInspected) && metadata.commitsInspected.length > 0) {
+  if (!v2 && Array.isArray(metadata?.commitsInspected) && metadata.commitsInspected.length > 0) {
     metadata.commitsInspected.forEach((commit, idx) => {
       evidenceItems.push({
         id: `commit-${idx}`,
@@ -66,7 +91,7 @@ export default function EvidenceDrawer({ metadata, inlineEvidenceText }) {
   }
 
   // 3. MCP External Evidence (GitHub, Chrome DevTools, Context7)
-  if (Array.isArray(metadata?.externalEvidence) && metadata.externalEvidence.length > 0) {
+  if (!v2 && Array.isArray(metadata?.externalEvidence) && metadata.externalEvidence.length > 0) {
     metadata.externalEvidence.forEach((ext, idx) => {
       evidenceItems.push({
         id: `ext-${idx}`,
@@ -81,7 +106,7 @@ export default function EvidenceDrawer({ metadata, inlineEvidenceText }) {
   }
 
   // 4. Inferences (RAG Debugging matches, hypotheses)
-  if (Array.isArray(metadata?.debuggingMatches) && metadata.debuggingMatches.length > 0) {
+  if (!v2 && Array.isArray(metadata?.debuggingMatches) && metadata.debuggingMatches.length > 0) {
     metadata.debuggingMatches.forEach((matchId, idx) => {
       evidenceItems.push({
         id: `rag-${idx}`,

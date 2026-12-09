@@ -1,0 +1,29 @@
+{
+  "annotationPolicy": "Source-authored target judgments before this evaluation run. Not independently human-reviewed; targets are incomplete. Query wording is new, but corpus topics may overlap historical tests. Development and final groups have disjoint labelled parents. Final results are descriptive; no post-run parameter selection. Contradictory-evidence answers are assessed separately in answerSupport.json.",
+  "fixtures": [
+    {"id":"final-01","split":"development","query":"Investigate PayloadTooLargeError and check the upload Content-Length","parent":"rest-001","requiredText":["Content-Length"]},
+    {"id":"final-02","split":"development","query":"How can we configure bounded express.json upload limits?","parent":"rest-001","requiredText":["bounded parser limit"]},
+    {"id":"final-03","split":"development","query":"Which observations support PostgreSQL SQLSTATE 40P01 transaction deadlock?","parent":"pg-002","requiredText":["lock"]},
+    {"id":"final-04","split":"development","query":"How should we retry a complete aborted PostgreSQL transaction?","parent":"pg-002","requiredText":["complete aborted transaction"]},
+    {"id":"final-05","split":"development","query":"Check JWT signature failure locally without sending credentials to websites","parent":"auth-005","requiredText":["locally"]},
+    {"id":"final-06","split":"development","query":"Investigate dotenv client initialization before environment configuration","parent":"env-003","requiredText":["import order"]},
+    {"id":"final-07","split":"development","query":"How do I configure explicit CORS origins with credentials?","parent":"cors-004","requiredText":["explicit origin"]},
+    {"id":"final-08","split":"development","query":"Express 4 versus Express 5 async handler rejected promise forwarding","parent":"async-004","requiredText":["Express 4","Express 5"]},
+    {"id":"final-09","split":"final","query":"Investigate Docker exit 137 and confirm the OOMKilled state","parent":"docker-001","requiredText":["memory"]},
+    {"id":"final-10","split":"final","query":"How can we bound caches and concurrency before increasing container memory?","parent":"docker-001","requiredText":["Bound caches and concurrency"]},
+    {"id":"final-11","split":"final","query":"Why does localhost inside Docker not reach the host database?","parent":"docker-002","requiredText":["container"]},
+    {"id":"final-12","split":"final","query":"Investigate silent WebSocket drops and abnormal closure code 1006","parent":"ws-001","requiredText":["1006"]},
+    {"id":"final-13","split":"final","query":"How can I select heartbeat intervals below the proxy idle timeout?","parent":"ws-001","requiredText":["below that timeout"]},
+    {"id":"final-14","split":"final","query":"Vite deployment module content type differs from generated asset URLs","parent":"frontend:asset-base","requiredText":["content type"]},
+    {"id":"final-15","split":"final","query":"Inspect CI cache restore keys against lockfile and runtime versions","parent":"infra:ci-cache-drift","requiredText":["lockfile"]},
+    {"id":"final-16","split":"final","query":"Why must Express error middleware have four arguments and follow routes?","parent":"mid-002","requiredText":["four"]},
+    {"id":"final-17","split":"final","query":"What distinguishes semantic search from matching literal query words?","parent":"semantic-001","requiredText":[]},
+    {"id":"final-18","split":"final","query":"Explain how a context window limits the model input","parent":"context-win-001","requiredText":[]},
+    {"id":"final-19","split":"ambiguous","query":"configuration broken","relevantParentIds":[],"labelCompleteness":"unknown"},
+    {"id":"final-20","split":"ambiguous","query":"connection hangs","relevantParentIds":[],"labelCompleteness":"unknown"},
+    {"id":"final-21","split":"noRelevant","query":"What is the recipe for a mango cheesecake?","relevantParentIds":[],"parentLabelStatus":"reviewed-no-relevant"},
+    {"id":"final-22","split":"noRelevant","query":"Which planet has the longest astronomical year?","relevantParentIds":[],"parentLabelStatus":"reviewed-no-relevant"},
+    {"id":"final-23","split":"noRelevant","query":"Give the score of yesterday's badminton final","relevantParentIds":[],"parentLabelStatus":"reviewed-no-relevant"},
+    {"id":"final-24","split":"noRelevant","query":"Translate this medieval poem into Latin","relevantParentIds":[],"parentLabelStatus":"reviewed-no-relevant"}
+  ]
+}

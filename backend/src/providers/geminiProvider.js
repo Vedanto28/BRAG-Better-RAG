@@ -53,7 +53,11 @@ function delay(ms) {
   return new Promise(resolve => setTimeout(resolve, ms));
 }
 
-export async function generateResponse({ messages, systemPrompt, tools, maxTokens, signal, apiKey: overrideKey }) {
+export function buildGeminiGenerationConfig(model,maxTokens){
+  const thinkingConfig=model==='gemini-3.8-flash'?{thinkingLevel:'low'}:model==='gemini-2.5-flash'?{thinkingBudget:0}:undefined;
+  return {...(maxTokens?{maxOutputTokens:maxTokens}:{}),...(thinkingConfig?{thinkingConfig}:{})};
+}
+export async function generateResponse({ messages, systemPrompt, tools, maxTokens, signal, apiKey: overrideKey, model:overrideModel, assertRequestBudget }) {
   // TEST INJECTION POINT: Only reachable when TEST_GEMINI_FAIL_ALL env var is set.
   // This is deliberately used by testResiliency.js and testOrchestratorFailures.js.
   // If this fires outside a test context, it indicates an environment misconfiguration.
@@ -86,12 +90,11 @@ export async function generateResponse({ messages, systemPrompt, tools, maxToken
     }))
   }] : undefined;
 
-  const genConfig = maxTokens 
-    ? { maxOutputTokens: maxTokens, thinkingConfig: { thinkingBudget: 0 } } 
-    : { thinkingConfig: { thinkingBudget: 0 } };
+  const targetModel=overrideModel||process.env.GEMINI_MODEL||'gemini-2.5-flash';
+  const genConfig=buildGeminiGenerationConfig(targetModel,maxTokens);
 
   const activeModel = genAI.getGenerativeModel({
-    model: 'gemini-2.5-flash',
+    model: targetModel,
     systemInstruction: systemPrompt,
     tools: geminiTools,
     generationConfig: genConfig
@@ -134,6 +137,7 @@ export async function generateResponse({ messages, systemPrompt, tools, maxToken
     };
   });
 
+  if(assertRequestBudget)await assertRequestBudget({model:targetModel,systemInstruction:{role:'system',parts:[{text:systemPrompt}]},contents,tools:geminiTools,generationConfig:genConfig});
   let attempts = 0;
   const maxAttempts = 3;
   while (attempts < maxAttempts) {

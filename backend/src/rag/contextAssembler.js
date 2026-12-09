@@ -13,14 +13,25 @@ export const renderContextUnit = unit => `${unit.label?unit.label+' ':''}${label
 const render = units => units.map(renderContextUnit).join('\n\n');
 
 export function assembleExperimentalContext({ query, retrieval, snapshot, filters={}, filterOptions={}, signal,
-  systemInstructions='', history=[], tools=[], counter, limits={}, ledger=createCitationLedger(), externalEvidence=[],
-  selection={}, compression=true, citations=true } = {}) {
+  systemInstructions='', history=[], messages, tools=[], counter, limits={}, ledger=createCitationLedger(), externalEvidence=[],
+  selection={}, compression=true, citations=true, additionalRetrievals=[] } = {}) {
   const started=performance.now();
   if(typeof compression!=='boolean'||typeof citations!=='boolean')throw new Error('invalid_context_configuration');
   if(signal?.aborted)throw new Error('context_cancelled');
   const selected=selectContextCandidates({...selection,query,retrieval,snapshot,filters,filterOptions,signal});
-  const budget=createTokenBudget({systemInstructions:systemInstructions+`\n\nCurated retrieval state: ${selected.relevanceStatus}.`,query,history,tools,counter,limits});
+  if(!Array.isArray(additionalRetrievals)||additionalRetrievals.length>2)throw new Error('additional_retrieval_limit');
+  const known=new Set(selected.candidates.map(c=>c.chunk.id));
+  for(const extra of additionalRetrievals){
+    const supplemental=selectContextCandidates({...selection,query:extra.query,retrieval:extra.retrieval,snapshot,filters,filterOptions,signal});
+    for(const item of supplemental.candidates)if(!known.has(item.chunk.id)&&(selected.intent.remediation||item.chunk.metadata.sectionType!=='fix-search')){
+      selected.candidates.push({...item,origin:'tool_retrieval'});known.add(item.chunk.id);
+      selected.relevanceStatus=retrieval.status==='degraded'||extra.retrieval.status==='degraded'?'partial_retrieval':'useful_knowledge';
+    }
+  }
+  const budget=createTokenBudget({systemInstructions:systemInstructions+`\n\nCurated retrieval state: ${selected.relevanceStatus}.`,query,history,messages,tools,counter,limits});
   const knowledge=[],evidence=[],omitted=[...selected.omitted],citationMap={},seenEvidence=new Set(),selectedText=new Set();
+  let knowledgeRendered='',evidenceRendered='';
+  const append=(previous,next)=>previous?previous+'\n\n'+next:next;
   const include = (item, external=false) => {
     if(signal?.aborted)throw new Error('context_cancelled');
     const chunk=item.chunk,original=external?item.text:chunk.chunk_text;
@@ -32,7 +43,8 @@ export function assembleExperimentalContext({ query, retrieval, snapshot, filter
     const fits = text => {
       if(!text)return false;
       const proposed={...base,label,text};
-      return budget.assess(render(external?knowledge:[...knowledge,proposed]),render(external?[...evidence,proposed]:evidence)).fits;
+      const rendered=renderContextUnit(proposed);
+      return budget.assess(external?knowledgeRendered:append(knowledgeRendered,rendered),external?append(evidenceRendered,rendered):evidenceRendered).fits;
     };
     // Tool evidence is an indivisible attributed observation. Never compress away its qualifiers.
     const compressed=external?(fits(original)?{text:original,spans:[{start:0,end:original.length}],compressed:false}:{text:'',reason:'external_unit_over_budget'}):
@@ -42,6 +54,7 @@ export function assembleExperimentalContext({ query, retrieval, snapshot, filter
     if(selectedText.has(textIdentity)){omitted.push({id:base.id,reason:'duplicate_selected_text'});return;}selectedText.add(textIdentity);
     const unit={...base,label:citations?ledger.include(key):null,text:compressed.text,spans:compressed.spans,compressed:compressed.compressed};
     (external?evidence:knowledge).push(unit);
+    if(external)evidenceRendered=append(evidenceRendered,renderContextUnit(unit));else knowledgeRendered=append(knowledgeRendered,renderContextUnit(unit));
     const provenance=external?{evidenceId:item.id,evidenceType:item.evidenceType,source:item.source,contentHash:sha256(original),retainedSourceSpans:unit.spans,origin:'external'}:
       {chunkId:chunk.id,parentRecordId:chunk.metadata.parentRecordId,corpusIdentity:snapshot.corpusIdentity,sectionType:chunk.metadata.sectionType,
         sourceFile:chunk.source,sourceReferences:structuredClone(chunk.metadata.sourceReferences),contentHash:chunk.metadata.contentHash,metadataHash:chunk.metadata.metadataHash,
@@ -59,7 +72,7 @@ export function assembleExperimentalContext({ query, retrieval, snapshot, filter
   }
   const seeds=selected.candidates.filter(c=>c.origin!=='expanded');
   for(const seed of seeds){include(seed);for(const expanded of selected.candidates.filter(c=>c.expansionSeedId===seed.chunk.id))include(expanded);}
-  const renderedKnowledge=render(knowledge),renderedEvidence=render(evidence),renderedContext=[renderedKnowledge,renderedEvidence].filter(Boolean).join('\n\n');
+  const renderedKnowledge=knowledgeRendered,renderedEvidence=evidenceRendered,renderedContext=[renderedKnowledge,renderedEvidence].filter(Boolean).join('\n\n');
   const accounting=budget.assess(renderedKnowledge,renderedEvidence);
   const units=[...knowledge,...evidence];
   const contextStatus=!accounting.fits?'input_budget_exceeded':units.length?'accepted':selected.candidates.length||externalEvidence.length?'budget_exhausted':selected.relevanceStatus;

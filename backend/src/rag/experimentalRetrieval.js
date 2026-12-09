@@ -7,7 +7,7 @@ import { deduplicateLane, fuseExperimental, rerankExperimental, selectExperiment
 import { isDiagnosticChunk } from '../services/retrievalContract.js';
 
 export const EXPERIMENTAL_RETRIEVAL_DEFAULTS=Object.freeze({vectorCandidates:12,lexicalCandidates:12,rerankCandidates:24,finalResults:3,threshold:0.55,laneTimeoutMs:1000,queryTimeoutMs:2000});
-const safeCodes=new Set(['query_timeout','query_cancelled','embedding_failure','embedding_unavailable','invalid_embedding','vector_store_failure','vector_generation_preparing','incomplete_vector_generation','mixed_vector_generation','invalid_candidate','corpus_mismatch']);
+const safeCodes=new Set(['query_timeout','query_cancelled','embedding_failure','embedding_unavailable','embedding_timeout','embedding_rate_limited','invalid_embedding','vector_store_failure','vector_generation_preparing','incomplete_vector_generation','mixed_vector_generation','invalid_candidate','corpus_mismatch']);
 async function runLane(fn,{timeoutMs,signal}){
   const start=performance.now(),controller=new AbortController();let timer,abortListener;
   try{

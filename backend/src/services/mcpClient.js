@@ -2,6 +2,7 @@ import { Client } from "@modelcontextprotocol/sdk/client/index.js";
 import { SSEClientTransport } from "@modelcontextprotocol/sdk/client/sse.js";
 import { ConnectionCircuitBreaker } from "./connectionCircuitBreaker.js";
 import { EXTERNAL_MCP_CONFIG } from "../utils/config.js";
+import {internalMcpHeaders} from './internalMcpAuth.js';
 
 let clientInstance = null;
 let transportInstance = null;
@@ -37,7 +38,10 @@ export async function getMcpClient() {
 
   let transport = null;
   try {
-    transport = new SSEClientTransport(sseUrl);
+    transport = new SSEClientTransport(sseUrl,{requestInit:{headers:internalMcpHeaders()},eventSourceInit:{fetch:async(url,init)=>{
+      const headers=new Headers(init?.headers);for(const [name,value]of Object.entries(internalMcpHeaders()))headers.set(name,value);
+      return fetch(url,{...init,headers});
+    }}});
     const client = new Client(
       {
         name: "mechamaru-mcp-client",
