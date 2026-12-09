@@ -51,11 +51,13 @@ test('real isolated PostgreSQL/pgvector adapter execution (fixture vectors, not 
       assert.equal((await store.verifyGeneration()).count,120);
     });
     await t.test('different generation can share IDs; interrupted staging rolls back',async()=>{
-      const other=await createSnapshotLoader({maxChars:2100})(),e=embedder(other),otherClient=await connect();
+      const other=await createSnapshotLoader({options:{maxChars:2100}})(),e=embedder(other),otherClient=await connect();
+      assert.notEqual(other.corpusIdentity,snapshot.corpusIdentity);
       const second=createExperimentalVectorStore({config,client:otherClient,snapshot:other,embedder:e});
       await second.stage(await prepareEmbeddingRows(other,e));assert.equal((await second.verifyGeneration()).ready,true);
       assert.equal((await store.verifyGeneration()).count,120);
-      const third=await createSnapshotLoader({maxChars:2200})(),thirdClient=await connect();let inserts=0;
+      const third=await createSnapshotLoader({options:{maxChars:2200}})(),thirdClient=await connect();let inserts=0;
+      assert.notEqual(third.corpusIdentity,other.corpusIdentity);
       const broken=createExperimentalVectorStore({config,snapshot:third,embedder:embedder(third),client:{query:async args=>{
         if(args.text.includes('INSERT INTO brag_experimental.vector_chunks')&&++inserts===2)throw new Error('fixture interruption');return thirdClient.query(args);
       }}});

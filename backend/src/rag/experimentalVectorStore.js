@@ -18,6 +18,8 @@ export async function connectExperimentalVectorStore({ config, snapshot, embedde
   const connection = validateExperimentalDatabaseConfig(config);
   const { Client } = await import('pg');
   const client = new Client(connection);
+  // Connection loss must become a safe failed lane, never an unhandled EventEmitter error.
+  client.on('error', () => {});
   try { await client.connect(); return createExperimentalVectorStore({ config, client, snapshot, embedder, close: () => client.end() }); }
   catch { await client.end().catch(() => {}); throw retrievalError('experimental_database_unavailable'); }
 }
