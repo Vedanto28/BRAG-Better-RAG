@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-09",
-  "releaseIdentity": "85325120ce2ff22c6509380a646de4e957e721b79659b2961e4d6f156c6541cc",
+  "updated": "2026-12-10",
+  "releaseIdentity": "402578ccdbab10a2ee85fcc4b14535179c1c27d3659f5e2021add265140d826f",
   "items": [
     {
       "requirement": "general concept and facet matching",
       "status": "partial",
       "files": "answerConcepts.js, answerSufficiency.js, questionAnswerIndex.js",
-      "evidence": "Historical routine 39/272 versus 42/272; broad paraphrase support remains weak"
+      "evidence": "248 entries annotated; historical recovery achieved; general acceptance below target"
     },
     {
       "requirement": "multi-record composition",
       "status": "partial",
       "files": "answerComposition.js, localAnswerEngine.js",
-      "evidence": "Simple independent two-part questions work; causal multi-record synthesis and comprehensive conflicts incomplete"
+      "evidence": "Bounded independently cited definitions, shared-topic clauses; operational trade-offs remain limited"
     },
     {
       "requirement": "diagnostic QA",
@@ -46,9 +46,9 @@
     },
     {
       "requirement": "representative benchmark",
-      "status": "pending",
-      "files": "phase-4-completion-regression.json",
-      "evidence": "Existing regressions only; independent fresh 200-query set not completed"
+      "status": "implemented with limitations",
+      "files": "backend/test/fixtures/phase4QualityBenchmark.json, phase-4-quality-benchmark-results.json",
+      "evidence": "200 agent-authored questions; no independent factual adjudication; later rerun is regression evidence"
     },
     {
       "requirement": "independent human factual review",
@@ -62,5 +62,24 @@
       "files": "README.md",
       "evidence": "Legacy defaults and disabled flags; live checks remain operational prerequisites"
     }
-  ]
+  ],
+  "qualityClosure": {
+    "historicalRegressions": "Recovered six prior losses in the first final run; see phase-4-quality-regression.json",
+    "benchmark": "200 authored questions evaluated; initially locked partition now disclosed as regression after test-driven changes",
+    "semanticEncoderComparison": "not implemented; not adopted",
+    "humanReview": "pending; phase-4-quality-human-review.json",
+    "qualityTarget": "FAILED: 75/180 versus baseline 50/180",
+    "verdicts": {
+      "engineering": "INCOMPLETE",
+      "answerQuality": "FAILED",
+      "experimentalMerge": "NO-GO",
+      "independentFactualReview": "PENDING",
+      "productionActivation": "NO-GO"
+    },
+    "finalArtifacts": {
+      "benchmark": "phase-4-quality-benchmark-results.json",
+      "authored": "phase-4-quality-authored-regression.json",
+      "baseline": "phase-4-quality-baseline-results.json"
+    }
+  }
 }

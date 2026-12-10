@@ -29,7 +29,7 @@
 
 The backend knowledge expansion contains **264 governed parents, 296 chunks, 200 answer entries and 776 question phrasings**. Evaluation found substantial local-answer coverage gaps; experimental merge and production activation require separate review. See the [backend expansion report](docs/rag-2.0/phase-4-backend-expansion.md).
 
-Phase 4 provides an opt-in governed local-answer path with source spans. The current review release has 268 parents, 300 chunks, 248 QA entries and 968 phrasings. Historical routine acceptance is 39/272, so the completion quality gate remains unmet. Local answering is disabled by default. See the [Phase 4 completion report](docs/rag-2.0/phase-4-completion-report.md).
+Phase 4 provides an opt-in governed local-answer path with source spans. The current review release has 268 parents, 300 chunks, 248 QA entries and 968 phrasings. Historical regressions were recovered in quality closure; the 200-question comparison accepted 75/180 in-scope questions versus 50/180 on previous main, so the completion quality gate remains unmet. Local answering is disabled by default. See the [Phase 4 completion report](docs/rag-2.0/phase-4-completion-report.md).
 
 RAG 2.0 now has an explicitly selectable integration through the common Mechamaru orchestrator, fingerprinted keyword/vector corpora, bounded typed context, provider-aware budgets and citation-history persistence. **Legacy remains the production default.** Real isolated PostgreSQL/pgvector and offline integration checks pass; live embeddings, semantic hybrid quality and independent answer review remain unverified. Production rollout is **NO-GO** pending the gates in the [Phase 3E report](docs/rag-2.0/phase-3e-final-integration.md).
 

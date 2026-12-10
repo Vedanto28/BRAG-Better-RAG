@@ -18,7 +18,8 @@ export function decideAnswerSufficiency(analysis,candidates,release){
   const accepted=candidates.filter(candidate=>{
     const a=candidate.answer,intents=a.supportedIntents||[a.intent];
     const reviewedWhy=candidate.matchType==='reviewed_question'&&analysis.intent==='troubleshooting'&&/^why\b/i.test(analysis.normalized)&&intents.includes('concept');
-    if(!intents.includes(analysis.intent)&&!reviewedWhy){rejected.add('intent_mismatch');return false;}
+    const explanatoryDiagnostic=analysis.intent==='concept'&&a.facetRefs?.mechanism?.length&&intents.includes('troubleshooting');
+    if(!intents.includes(analysis.intent)&&!reviewedWhy&&!explanatoryDiagnostic){rejected.add('intent_mismatch');return false;}
     if(analysis.codeRequired&&!a.codeRefs?.length){rejected.add('unsupported_code');return false;}
     if(analysis.detail==='detailed'&&!a.detailedRefs?.length){rejected.add('unsupported_detail');return false;}
     if(analysis.technologies.some(t=>!(a.technologies||[]).includes(t))){rejected.add('technology_mismatch');return false;}
@@ -29,12 +30,15 @@ export function decideAnswerSufficiency(analysis,candidates,release){
     // coverage independently determine whether an answer is complete.
     const anchorCovered=a.topicAnchors.some(anchor=>tokenizeTechnical(anchor).every(t=>queryTerms.has(semanticForm(t))));
     const rareTopicCovered=candidate.topicSignals.some(t=>queryTerms.has(semanticForm(t)))&&candidate.answerTerms.filter(t=>queryTerms.has(semanticForm(t))).length>=2;
-    if(!anchorCovered&&!rareTopicCovered&&!candidate.conceptIds?.length){rejected.add('topic_anchor_not_covered');return false;}
     const coverage=assessAnswerFacets(analysis,candidate,tokenizeTechnical);
+    const sourceOverlap=candidate.answerTerms.filter(t=>queryTerms.has(semanticForm(t))).length;
+    if(!anchorCovered&&!rareTopicCovered&&!candidate.conceptIds?.length&&!(coverage.covered&&sourceOverlap>=2)){rejected.add('topic_anchor_not_covered');return false;}
     if(!coverage.covered)rejected.add(coverage.unsupportedFacets.length?'required_answer_facet_missing':'answer_qualifier_not_supported');return coverage.covered;
   });
   if(analysis.versions.length&&!accepted.length)return decision('current_information_required','version_applicability_not_established');
-  if(accepted.length>1&&new Set(accepted.map(c=>JSON.stringify(c.answer.refs))).size>1)return decision('ambiguous_question','multiple_distinct_answers');
+  const preferred=analysis.intent==='troubleshooting'?accepted:accepted.filter(c=>!c.answer.id.startsWith('qa:diagnostic:'));
+  const selected=preferred.length?preferred:accepted;
+  if(selected.length>1&&new Set(selected.map(c=>JSON.stringify(c.answer.refs))).size>1)return decision('ambiguous_question','multiple_distinct_answers');
   if(!accepted.length)return decision(analysis.intent==='unknown'?'ambiguous_question':analysis.detail==='detailed'||analysis.multipleSubtopics?'synthesis_required':'insufficient_local_knowledge',[...rejected].sort().join(',')||'intent_topic_or_completeness_not_covered');
-  return decision('local_answer_accepted','governed_answer_covers_request',[accepted[0]]);
+  return decision('local_answer_accepted','governed_answer_covers_request',[selected[0]]);
 }

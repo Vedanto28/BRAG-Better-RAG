@@ -37,7 +37,9 @@
     "test:phase4": "node test/testDiagnosticQualityAndAdaptiveLength.js",
     "test:phase5": "node test/testMcpEvidenceLayer.js",
     "test:phase6": "node test/testAuthenticationAndOwnership.js",
-    "test:phase4f": "node test/testReliabilityAndPerformance.js"
+    "test:phase4f": "node test/testReliabilityAndPerformance.js",
+    "test:quality": "node --import ./test/offlineGuard.js --test test/testPhase4QualityClosure.js",
+    "eval:quality": "node --import ./test/offlineGuard.js src/rag/evaluatePhase4Quality.js"
   },
   "dependencies": {
     "@google/generative-ai": "^0.24.1",

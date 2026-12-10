@@ -1,6 +1,6 @@
 // Reviewed terminology equivalences, not query-specific answer overrides.
 // Preserve identifiers, numbers and negation; never use edit distance on them.
-export const ANSWER_POLICY_VERSION='concept-facets-v3';
+export const ANSWER_POLICY_VERSION='concept-facets-v4';
 const aliases=[
   [/\bnodejs\b|\bnode\.js\b/gi,'node'],[/\bpostgres\b/gi,'postgresql'],
   [/\bcomputationally heavy\b|\bcompute intensive\b|\bcpu intensive\b/gi,'cpu-intensive'],
@@ -64,17 +64,25 @@ export function assessAnswerFacets(analysis,candidate,tokenize){
   const a=candidate.answer;
   const concepts=matchedConcepts(analysis.normalized,a);
   const available=new Set(terms([...candidate.answerTerms,...candidate.questionTerms,...a.topicAnchors,...concepts.flatMap(c=>c.aliases),...(a.technologies||[]).flatMap(t=>technologyTerms[t]||[])].join(' ')));
-  const requirements=[...new Set(terms(analysis.normalized).filter(t=>!discourse.has(t)))];
+  // Request operators name the desired facets, not additional domain facts.
+  // Remove them only when the governed entry contains the corresponding spans.
+  const operators=new Set();
+  if(analysis.intent==='troubleshooting'&&a.facetRefs?.cause?.length&&a.facetRefs?.investigation?.length&&a.facetRefs?.remediation?.length)
+    for(const term of ['diagnose','troubleshoot','investigate','possible','cause','investigation','step','resolution','remediation'])operators.add(term);
+  const requirements=[...new Set(terms(analysis.normalized).filter(t=>!discourse.has(t)&&!operators.has(t)))];
   const missing=requirements.filter(t=>!available.has(t));
   const topic=terms(a.topicAnchors.join(' '));
   const matchedTopic=topic.filter(t=>requirements.includes(t));
   const unsupportedFacets=(concepts.length?essentialFacets(analysis):analysis.requiredFacets||[]).filter(f=>{
     if(a.facetRefs?.[f]?.length)return false;
+    // A plain request to explain a definition may return that definition; an
+    // explicit why/how request still requires a source-backed mechanism.
+    if(f==='mechanism'&&/^explain\b/i.test(analysis.normalized)&&!/^explain (?:why|how)\b/i.test(analysis.normalized)&&a.facetRefs?.definition?.length)return false;
     if(f==='example')return !a.codeRefs?.length&&!a.facets?.includes('example');
     if(f==='implementation')return !['implementation','configuration','troubleshooting'].includes(a.intent)&&!a.facets?.includes('implementation');
     if(f==='comparison')return a.intent!=='comparison'&&!a.facets?.includes('comparison');
     if(f==='limitation')return !a.facets?.includes('limitation');
     return true;
   });
-  return {covered:requirements.length>=2&&missing.length===0&&unsupportedFacets.length===0,missing,unsupportedFacets,matchedTopic,conceptIds:concepts.map(c=>c.id)};
+  return {covered:requirements.length>=(concepts.length?1:2)&&missing.length===0&&unsupportedFacets.length===0,missing,unsupportedFacets,matchedTopic,conceptIds:concepts.map(c=>c.id)};
 }

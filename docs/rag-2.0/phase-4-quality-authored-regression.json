@@ -1,0 +1,1157 @@
+{
+  "releaseIdentity": "402578ccdbab10a2ee85fcc4b14535179c1c27d3659f5e2021add265140d826f",
+  "summary": {
+    "canonical": {
+      "total": 30,
+      "accepted": 30
+    },
+    "variation": {
+      "total": 90,
+      "accepted": 81
+    }
+  },
+  "diagnosticCanonical": {
+    "total": 44,
+    "accepted": 44
+  },
+  "rows": [
+    {
+      "id": "qa:node-express:event-loop-phases",
+      "kind": "canonical",
+      "question": "What are Node event loop phases?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:event-loop-phases",
+      "kind": "variation",
+      "question": "Which event loop phase handles setImmediate callbacks?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:event-loop-phases",
+      "kind": "variation",
+      "question": "Why can a Node timer run later than its delay?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:event-loop-phases",
+      "kind": "variation",
+      "question": "What does the Node event loop poll phase process?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:nexttick-microtasks",
+      "kind": "canonical",
+      "question": "How does Node schedule nextTick and promise callbacks?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:nexttick-microtasks",
+      "kind": "variation",
+      "question": "Why can recursive process.nextTick calls starve I/O?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:nexttick-microtasks",
+      "kind": "variation",
+      "question": "Are promise callbacks and process.nextTick in the same queue?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:nexttick-microtasks",
+      "kind": "variation",
+      "question": "Is top-level nextTick ordering identical in every module context?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:worker-purpose",
+      "kind": "canonical",
+      "question": "When should Node worker threads be used?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:worker-purpose",
+      "kind": "variation",
+      "question": "Are Node workers useful for CPU-intensive JavaScript?",
+      "decision": "insufficient_local_knowledge",
+      "targetMatch": false,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:worker-purpose",
+      "kind": "variation",
+      "question": "Should every asynchronous I/O operation get its own worker?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:worker-purpose",
+      "kind": "variation",
+      "question": "How do Node worker threads exchange data?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:shutdown-drain",
+      "kind": "canonical",
+      "question": "What is graceful shutdown for an Express service?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:shutdown-drain",
+      "kind": "variation",
+      "question": "What should an Express app do when it receives SIGTERM?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:shutdown-drain",
+      "kind": "variation",
+      "question": "Why drain active requests before stopping an Express server?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:shutdown-drain",
+      "kind": "variation",
+      "question": "Which resources should a service release during shutdown?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:express-router",
+      "kind": "canonical",
+      "question": "What is an Express Router?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:express-router",
+      "kind": "variation",
+      "question": "How can Express group related routes under a prefix?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:express-router",
+      "kind": "variation",
+      "question": "Can an Express router contain middleware and routes?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:express-router",
+      "kind": "variation",
+      "question": "What must an Express route handler do after matching a request?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:express-route-params",
+      "kind": "canonical",
+      "question": "How do Express route parameters work?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:express-route-params",
+      "kind": "variation",
+      "question": "Where does Express expose a named URL parameter?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:express-route-params",
+      "kind": "variation",
+      "question": "What does a users route with :userId capture?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:express-route-params",
+      "kind": "variation",
+      "question": "Why should an Express route parameter be validated?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:express-middleware-chain",
+      "kind": "canonical",
+      "question": "How does Express middleware control flow work?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:express-middleware-chain",
+      "kind": "variation",
+      "question": "What does next() do in Express middleware?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:express-middleware-chain",
+      "kind": "variation",
+      "question": "Why can a request hang when middleware neither responds nor calls next?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:express-middleware-chain",
+      "kind": "variation",
+      "question": "Does Express middleware registration order matter?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:response-headers-sent",
+      "kind": "canonical",
+      "question": "What does Node response.headersSent indicate?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:response-headers-sent",
+      "kind": "variation",
+      "question": "Why can a handler not replace headers after sending them?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:response-headers-sent",
+      "kind": "variation",
+      "question": "How can duplicate response sends be avoided?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:response-headers-sent",
+      "kind": "variation",
+      "question": "What should an Express handler consider when an error happens after headers are sent?",
+      "decision": "insufficient_local_knowledge",
+      "targetMatch": false,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:eventemitter-sync",
+      "kind": "canonical",
+      "question": "How are Node EventEmitter listeners executed?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:eventemitter-sync",
+      "kind": "variation",
+      "question": "Are EventEmitter listeners called synchronously?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:eventemitter-sync",
+      "kind": "variation",
+      "question": "In what order does EventEmitter invoke registered listeners?",
+      "decision": "ambiguous_question",
+      "targetMatch": false,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:eventemitter-sync",
+      "kind": "variation",
+      "question": "Why can a slow event listener delay the emitter?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:async-io-worker-pool",
+      "kind": "canonical",
+      "question": "How does Node handle asynchronous I/O?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:async-io-worker-pool",
+      "kind": "variation",
+      "question": "Does async I/O mean a JavaScript callback cannot block the event loop?",
+      "decision": "insufficient_local_knowledge",
+      "targetMatch": false,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:async-io-worker-pool",
+      "kind": "variation",
+      "question": "What kinds of Node operations can use the worker pool?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:node-express:async-io-worker-pool",
+      "kind": "variation",
+      "question": "Does Node handle all network I/O by creating a JavaScript worker thread?",
+      "decision": "insufficient_local_knowledge",
+      "targetMatch": false,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:inner-left-join",
+      "kind": "canonical",
+      "question": "How do inner and left joins differ?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:inner-left-join",
+      "kind": "variation",
+      "question": "Which rows does a LEFT JOIN preserve without a match?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:inner-left-join",
+      "kind": "variation",
+      "question": "What does an INNER JOIN return?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:inner-left-join",
+      "kind": "variation",
+      "question": "Why can a WHERE condition remove unmatched left join rows?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:primary-key",
+      "kind": "canonical",
+      "question": "What does a PostgreSQL primary key enforce?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:primary-key",
+      "kind": "variation",
+      "question": "Can a primary key contain null values?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:primary-key",
+      "kind": "variation",
+      "question": "Does PostgreSQL create an index for a primary key?",
+      "decision": "insufficient_local_knowledge",
+      "targetMatch": false,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:primary-key",
+      "kind": "variation",
+      "question": "Can a primary key consist of multiple columns?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:foreign-key",
+      "kind": "canonical",
+      "question": "What does a PostgreSQL foreign key enforce?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:foreign-key",
+      "kind": "variation",
+      "question": "How does a foreign key protect references between tables?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:foreign-key",
+      "kind": "variation",
+      "question": "Does PostgreSQL automatically index referencing foreign key columns?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:foreign-key",
+      "kind": "variation",
+      "question": "Why can an index on referencing columns matter during deletion?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:unique-null",
+      "kind": "canonical",
+      "question": "How does a PostgreSQL unique constraint handle nulls?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:unique-null",
+      "kind": "variation",
+      "question": "Can a unique constraint allow more than one null by default?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:unique-null",
+      "kind": "variation",
+      "question": "What does NULLS NOT DISTINCT change for uniqueness?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:unique-null",
+      "kind": "variation",
+      "question": "Can a unique constraint cover multiple columns?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:transaction-rollback",
+      "kind": "canonical",
+      "question": "What does rollback do in PostgreSQL?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:transaction-rollback",
+      "kind": "variation",
+      "question": "How can a transaction cancel its changes?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:transaction-rollback",
+      "kind": "variation",
+      "question": "What is the difference between COMMIT and ROLLBACK?",
+      "decision": "synthesis_required",
+      "targetMatch": false,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:transaction-rollback",
+      "kind": "variation",
+      "question": "How can a savepoint undo part of a transaction?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:btree-range",
+      "kind": "canonical",
+      "question": "When is a PostgreSQL B-tree index useful?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:btree-range",
+      "kind": "variation",
+      "question": "Can a B-tree index support range comparisons?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:btree-range",
+      "kind": "variation",
+      "question": "Does PostgreSQL always choose a B-tree index when one exists?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:btree-range",
+      "kind": "variation",
+      "question": "What write cost can an index add?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:explain-analyze",
+      "kind": "canonical",
+      "question": "What does PostgreSQL EXPLAIN ANALYZE do?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:explain-analyze",
+      "kind": "variation",
+      "question": "Does EXPLAIN ANALYZE actually execute the statement?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:explain-analyze",
+      "kind": "variation",
+      "question": "How can actual rows be compared with planner estimates?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:explain-analyze",
+      "kind": "variation",
+      "question": "Can EXPLAIN ANALYZE on an update change data?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:offset-pagination",
+      "kind": "canonical",
+      "question": "How does PostgreSQL OFFSET pagination work?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:offset-pagination",
+      "kind": "variation",
+      "question": "Why is ORDER BY needed for predictable LIMIT pages?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:offset-pagination",
+      "kind": "variation",
+      "question": "Why can a large OFFSET be inefficient?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:offset-pagination",
+      "kind": "variation",
+      "question": "What does LIMIT do after an OFFSET?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:keyset-pagination",
+      "kind": "canonical",
+      "question": "How does PostgreSQL keyset pagination work?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:keyset-pagination",
+      "kind": "variation",
+      "question": "How can a last-seen timestamp and id select the next page?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:keyset-pagination",
+      "kind": "variation",
+      "question": "Why use a unique tie-breaker in keyset pagination?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:keyset-pagination",
+      "kind": "variation",
+      "question": "Does keyset pagination guarantee an unchanged dataset between requests?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:check-constraint",
+      "kind": "canonical",
+      "question": "How does a PostgreSQL CHECK constraint handle null?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:check-constraint",
+      "kind": "variation",
+      "question": "Does a null check expression reject a row?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:check-constraint",
+      "kind": "variation",
+      "question": "Why might CHECK need a separate NOT NULL constraint?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:postgresql-sql:check-constraint",
+      "kind": "variation",
+      "question": "When is a PostgreSQL check constraint evaluated?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:401-challenge",
+      "kind": "canonical",
+      "question": "What does HTTP 401 mean?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:401-challenge",
+      "kind": "variation",
+      "question": "When does a server return HTTP 401?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:401-challenge",
+      "kind": "variation",
+      "question": "What authentication header accompanies a 401 response?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:401-challenge",
+      "kind": "variation",
+      "question": "Can a client retry a 401 request with suitable credentials?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:403-forbidden",
+      "kind": "canonical",
+      "question": "What does HTTP 403 mean?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:403-forbidden",
+      "kind": "variation",
+      "question": "Why might a server refuse an understood request with 403?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:403-forbidden",
+      "kind": "variation",
+      "question": "Does reauthentication generally resolve a 403 permission denial?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:403-forbidden",
+      "kind": "variation",
+      "question": "What should be checked when a resource returns 403?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:502-gateway",
+      "kind": "canonical",
+      "question": "What does HTTP 502 indicate?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:502-gateway",
+      "kind": "variation",
+      "question": "Who returns a 502 bad gateway response?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:502-gateway",
+      "kind": "variation",
+      "question": "What should be inspected when a gateway receives an invalid upstream response?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:502-gateway",
+      "kind": "variation",
+      "question": "Does a 502 status identify the exact underlying defect?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:503-unavailable",
+      "kind": "canonical",
+      "question": "What does HTTP 503 mean?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:503-unavailable",
+      "kind": "variation",
+      "question": "When might a service return 503?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:503-unavailable",
+      "kind": "variation",
+      "question": "How can Retry-After help a client handle 503?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:503-unavailable",
+      "kind": "variation",
+      "question": "Does HTTP 503 establish the exact cause of an outage?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:504-timeout",
+      "kind": "canonical",
+      "question": "What does HTTP 504 mean?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:504-timeout",
+      "kind": "variation",
+      "question": "Why does a gateway return 504?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:504-timeout",
+      "kind": "variation",
+      "question": "What should be inspected after an upstream gateway timeout?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:504-timeout",
+      "kind": "variation",
+      "question": "Does a 504 prove an upstream side effect did not occur?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:content-type",
+      "kind": "canonical",
+      "question": "What does the HTTP Content-Type header describe?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:content-type",
+      "kind": "variation",
+      "question": "How does a server identify a JSON request body media type?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:content-type",
+      "kind": "variation",
+      "question": "Does application/json prove a request body is valid?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:content-type",
+      "kind": "variation",
+      "question": "Can Content-Type appear on a response as well as a request?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:accept-header",
+      "kind": "canonical",
+      "question": "What does the HTTP Accept header do?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:accept-header",
+      "kind": "variation",
+      "question": "How can a client express preferred response media types?",
+      "decision": "insufficient_local_knowledge",
+      "targetMatch": false,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:accept-header",
+      "kind": "variation",
+      "question": "How is Accept different from Content-Type?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:accept-header",
+      "kind": "variation",
+      "question": "Does an Accept header itself describe the request body media type?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:bearer-token",
+      "kind": "canonical",
+      "question": "How does bearer token authentication work?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:bearer-token",
+      "kind": "variation",
+      "question": "How is a bearer token sent in an Authorization header?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:bearer-token",
+      "kind": "variation",
+      "question": "Why must bearer tokens be protected from disclosure?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:bearer-token",
+      "kind": "variation",
+      "question": "Does possessing a bearer token grant access to every resource?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:cookie-security",
+      "kind": "canonical",
+      "question": "What do Secure HttpOnly and SameSite cookies do?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:cookie-security",
+      "kind": "variation",
+      "question": "Can JavaScript read an HttpOnly cookie through document.cookie?",
+      "decision": "insufficient_local_knowledge",
+      "targetMatch": false,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:cookie-security",
+      "kind": "variation",
+      "question": "What does the Secure cookie attribute restrict?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:cookie-security",
+      "kind": "variation",
+      "question": "How does SameSite relate to cross-site cookie requests?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:rate-limit-429",
+      "kind": "canonical",
+      "question": "What does HTTP 429 mean?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:rate-limit-429",
+      "kind": "variation",
+      "question": "How can a client respond to a 429 rate limit?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:rate-limit-429",
+      "kind": "variation",
+      "question": "What may Retry-After say on a 429 response?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    },
+    {
+      "id": "qa:http-rest:rate-limit-429",
+      "kind": "variation",
+      "question": "Why should retries consider the safety of the original operation?",
+      "decision": "local_answer_accepted",
+      "targetMatch": true,
+      "citations": true
+    }
+  ],
+  "diagnostics": [
+    {
+      "id": "qa:diagnostic:node-003",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:pg-002",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:auth-002",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:rest-001",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:rest-002",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:auth-005",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:auth-006",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:pg-001",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:pg-003",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:redis-001",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:redis-002",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:mongo-001",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:node-001",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:node-002",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:async-001",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:async-002",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:net-001",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:docker-001",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:docker-002",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:ws-001",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:frontend:effect-race",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:frontend:asset-base",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:infra:ci-cache-drift",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:retrieval:empty-vector",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:auth-003",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:auth-004",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:db-001",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:db-002",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:db-004",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:cors-001",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:cors-002",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:cors-003",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:cors-004",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:env-001",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:env-002",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:env-003",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:env-004",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:debugging:async-002",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:async-003",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:async-004",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:mid-001",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:mid-002",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:mid-003",
+      "decision": "local_answer_accepted"
+    },
+    {
+      "id": "qa:diagnostic:mid-004",
+      "decision": "local_answer_accepted"
+    }
+  ]
+}

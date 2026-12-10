@@ -19,20 +19,23 @@ export function createLocalAnswerEngine(release,{cacheSize=0}={}){
     answer(query,{history=[],filters={},filterOptions={},signal,_facet=false}={}){
       const start=performance.now();if(signal?.aborted)throw new Error('request_cancelled');
       const analysis=analyzeQuestion(query,{history});
-      if(analysis.historyDependent&&history.length<=20&&/^(?:how does (?:that|it) work\??|what about (?:its|the) limitations\??|give me an example\.?|explain that\??)$/i.test(query.trim())){
+      if(analysis.historyDependent&&history.length<=20&&/^(?:how does (?:that|it) work\??|what about (?:its|the) limitations\??|give me an example\.?|explain that\??|can you compare it with .{2,100}\??)$/i.test(query.trim())){
         const previous=[...history].reverse().find(m=>m.role==='user'&&typeof m.content==='string');
-        if(previous){const p=analyzeQuestion(previous.content),matches=index.search(previous.content,{filters,filterOptions}).filter(c=>c.matchType==='reviewed_question');
-          if(p.valid&&!p.repositoryEvidence&&!p.currentInformation&&!p.historyDependent&&matches.length===1){
+        if(previous){const p=analyzeQuestion(previous.content),matches=index.search(previous.content,{filters,filterOptions});
+          if(p.valid&&!p.repositoryEvidence&&!p.currentInformation&&!p.historyDependent){
             const prior=decideAnswerSufficiency(p,matches,release);
             if(prior.status==='local_answer_accepted'){
-              const topic=release.getRecord(matches[0].answer.refs[0].parentRecordId).title;
-              const resolved=/limitations/i.test(query)?`What are the limitations of ${topic}?`:/example/i.test(query)?`Give a code example for ${topic}`:`Explain ${topic}`;
-              return engine.answer(resolved,{history:[],filters,filterOptions,signal,_facet:true});
+              const chosen=release.answers.find(a=>a.id===prior.answerIds[0]);
+              const topic=release.getRecord(chosen.refs[0].parentRecordId).title;
+              const compare=query.match(/^can you compare it with (.+?)\??$/i);
+              const resolved=compare?`Compare ${topic} with ${compare[1]}`:/limitations/i.test(query)?`What are the limitations of ${topic}?`:/example/i.test(query)?`Give a code example for ${topic}`:`Explain ${topic}`;
+              return engine.answer(resolved,{history:[],filters,filterOptions,signal,_facet:!compare});
             }
           }
         }
       }
-      const facets=splitQuestionFacets(query);
+      const comparison=!_facet&&typeof query==='string'&&query.match(/^compare (.{2,120}?) (?:with|versus|vs\.?) (.{2,120}?)[?.]?$/i);
+      const facets=comparison?[`What is ${comparison[1]}?`,`What is ${comparison[2]}?`]:splitQuestionFacets(query);
       if(!_facet&&analysis.valid&&!analysis.repositoryEvidence&&!analysis.currentInformation&&!analysis.historyDependent&&facets.length>1&&facets.length<=3){
         const parts=[];
         for(let q of facets){
@@ -48,7 +51,10 @@ export function createLocalAnswerEngine(release,{cacheSize=0}={}){
         // are not silently combined. Each facet still passes its own applicability gate.
         const versions=facets.flatMap(q=>analyzeQuestion(q).versions);
         const compatible=!versions.some((v,i)=>versions.some((w,j)=>i!==j&&v.split(' ')[0]===w.split(' ')[0]&&v!==w));
-        const composed=compatible&&composeLocalAnswers(parts,facets);if(composed)return composed;
+        const composed=compatible&&composeLocalAnswers(parts,facets);if(composed){
+          if(comparison){composed.answer='Comparison of supported definitions; operational trade-offs require additional governed evidence.\n\n'+composed.answer;composed.metadata.localAnswer.comparisonScope='definitions';}
+          return composed;
+        }
       }
       const key=sha256({question:normalizeQuestion(query),intent:analysis.intent,release:release.releaseIdentity,policy:ANSWER_POLICY_VERSION,filters,filterOptions,detail:analysis.detail,code:analysis.codeRequired});
       let cached=cache.get(key),candidates,decision;
