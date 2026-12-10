@@ -11,9 +11,9 @@ import {filterExperimentalChunks} from './metadataFilters.js';
 import {answerSourceText} from './answerSource.js';
 import {splitQuestionFacets,ANSWER_POLICY_VERSION} from './answerConcepts.js';
 import {composeLocalAnswers} from './answerComposition.js';
-export function createLocalAnswerEngine(release,{cacheSize=0}={}){
+export function createLocalAnswerEngine(release,{cacheSize=0,rankCandidates,decide=decideAnswerSufficiency}={}){
   assertKnowledgeRelease(release);if(!Number.isInteger(cacheSize)||cacheSize<0||cacheSize>512)throw new Error('Invalid local cache bound');
-  const index=buildQuestionAnswerIndex(release),cache=new Map(),counters=new Map();
+  const index=buildQuestionAnswerIndex(release,{rankCandidates}),cache=new Map(),counters=new Map();
   const recordCounter=(decision,domain='unknown')=>{const key=`${domain}:${decision}`;counters.set(key,(counters.get(key)||0)+1);};
   const engine=Object.freeze({release,index,
     answer(query,{history=[],filters={},filterOptions={},signal,_facet=false}={}){
@@ -23,7 +23,7 @@ export function createLocalAnswerEngine(release,{cacheSize=0}={}){
         const previous=[...history].reverse().find(m=>m.role==='user'&&typeof m.content==='string');
         if(previous){const p=analyzeQuestion(previous.content),matches=index.search(previous.content,{filters,filterOptions});
           if(p.valid&&!p.repositoryEvidence&&!p.currentInformation&&!p.historyDependent){
-            const prior=decideAnswerSufficiency(p,matches,release);
+            const prior=decide(p,matches,release);
             if(prior.status==='local_answer_accepted'){
               const chosen=release.answers.find(a=>a.id===prior.answerIds[0]);
               const topic=release.getRecord(chosen.refs[0].parentRecordId).title;
@@ -59,7 +59,7 @@ export function createLocalAnswerEngine(release,{cacheSize=0}={}){
       const key=sha256({question:normalizeQuestion(query),intent:analysis.intent,release:release.releaseIdentity,policy:ANSWER_POLICY_VERSION,filters,filterOptions,detail:analysis.detail,code:analysis.codeRequired});
       let cached=cache.get(key),candidates,decision;
       if(cached&&!analysis.historyDependent&&!analysis.repositoryEvidence&&!analysis.currentInformation){decision=cached.decision;candidates=cached.candidates;}
-      else{candidates=analysis.valid?index.search(query,{filters,filterOptions,refKind:analysis.codeRequired?'codeRefs':analysis.detail==='detailed'?'detailedRefs':'refs'}):[];decision=decideAnswerSufficiency(analysis,candidates,release);}
+      else{candidates=analysis.valid?index.search(query,{filters,filterOptions,refKind:analysis.codeRequired?'codeRefs':analysis.detail==='detailed'?'detailedRefs':'refs'}):[];decision=decide(analysis,candidates,release);}
       const chosen=release.answers.find(a=>a.id===decision.answerIds[0]),units=[],citationMap={};
       if(chosen){
         const refs=analysis.codeRequired?chosen.codeRefs:analysis.detail==='detailed'?chosen.detailedRefs:chosen.refs;

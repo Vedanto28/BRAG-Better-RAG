@@ -81,5 +81,21 @@
       "authored": "phase-4-quality-authored-regression.json",
       "baseline": "phase-4-quality-baseline-results.json"
     }
+  },
+  "semanticEvaluation": {
+    "engineering": "COMPLETE for bounded semantic experiment",
+    "measuredQuality": "NOT MET",
+    "experimentalMerge": "GO for evaluation-only changes",
+    "productionActivation": "NO-GO",
+    "independentFactReview": "PENDING",
+    "oracle": "105 rows, 102 with all targets in lexical top 12, 2 accepted by oracle",
+    "comparison": "A/B/C 75/180, D/E 81/180 on regression. All 0/30 on new covered cases.",
+    "recommendation": "Existing lexical and concept retrieval with existing sufficiency gate.",
+    "artifacts": [
+      "phase-4-semantic-oracle.json",
+      "phase-4-semantic-evaluation.json",
+      "phase-4-semantic-historical.json",
+      "phase-4-semantic-human-review.json"
+    ]
   }
 }

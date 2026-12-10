@@ -1,0 +1,4256 @@
+{
+  "summary": {
+    "rows": 105,
+    "allExpectedIdsExist": 105,
+    "factsPresentInPinnedSpans": 105,
+    "allTargetsInTop12": 102,
+    "oracleAccepts": 2,
+    "counts": {
+      "retrieval": 0,
+      "intent": 19,
+      "sufficiency": 78,
+      "missing_knowledge": 0,
+      "ambiguity": 2,
+      "composition": 6
+    }
+  },
+  "rows": [
+    {
+      "id": "quality:0",
+      "query": "Diagnose possible causes and investigation steps for Port Conflict / EADDRINUSE Error on Server Startup",
+      "kind": "diagnostic",
+      "baselineDecision": "synthesis_required",
+      "baselineReason": "answer_qualifier_not_supported,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:diagnostic:node-003",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "Previous instance of Node backend did not terminate cleanly and is still holding the socket",
+            "Check open sockets on target port using netstat -ano | findstr :PORT (Windows) or lsof -i :PORT (Linux)",
+            "Server crash during startup with code EADDRINUSE and port number in syscall.",
+            "Identify the owning process before stopping it gracefully, or choose an available configured port. Avoid indiscriminate process termination."
+          ],
+          "gate": {
+            "status": "synthesis_required",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "conflict",
+              "error"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "eaddrinuse"
+            ],
+            "conceptIds": [
+              "node-003"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:17",
+      "query": "Diagnose possible causes and investigation steps for Container Exit Code 137 (OOMKilled) & Memory Limit Exceeded",
+      "kind": "diagnostic",
+      "baselineDecision": "synthesis_required",
+      "baselineReason": "intent_mismatch,required_answer_facet_missing,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:diagnostic:docker-001",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "Container exited with code 137",
+            "dmesg shows: Memory cgroup out of memory: Kill process (node)",
+            "Kubernetes pod terminating with reason OOMKilled",
+            "Docker container memory limit (e.g. --memory=512m) exceeded by Node.js process and native allocations",
+            "Node.js default heap limit not tuned for container cgroups, causing V8 to grow past container limit before triggering GC",
+            "Inspect container exit code via docker inspect <container_id> --format='{{.State.ExitCode}}'",
+            "Check kernel logs via dmesg -T | grep -i oom",
+            "Verify memory limits in docker-compose.yml or k8s deployment spec",
+            "Exit 137 indicates SIGKILL; an OOM diagnosis additionally requires OOMKilled state or host memory-kill evidence.",
+            "Confirm the container was OOM-killed using runtime state and host events. Bound caches and concurrency and reserve memory for native allocations and buffers before tuning V8 heap and container limits."
+          ],
+          "gate": {
+            "status": "synthesis_required",
+            "reason": "required_answer_facet_missing",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [],
+            "unsupportedFacets": [
+              "example"
+            ],
+            "matchedTopic": [
+              "container",
+              "exit",
+              "code",
+              "137",
+              "oomkilled",
+              "memory",
+              "limit",
+              "exceeded",
+              "container",
+              "code",
+              "137",
+              "oomkilled"
+            ],
+            "conceptIds": [
+              "docker-001"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:20",
+      "query": "Where does Express put named URL segments?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,technology_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:node-express:express-route-params",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "Named route segments capture parts of the URL into req.params. For example, a route with /users/:userId exposes the matched userId parameter to its handler. Route parameters are client-controlled strings, so validate their format and authorization before using them to select data."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "put"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "express"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:21",
+      "query": "Are Express route parameter values trusted?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,technology_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:node-express:express-route-params",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "Named route segments capture parts of the URL into req.params. For example, a route with /users/:userId exposes the matched userId parameter to its handler. Route parameters are client-controlled strings, so validate their format and authorization before using them to select data."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "value",
+              "trusted"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "express",
+              "route",
+              "parameter"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:23",
+      "query": "Why validate Express route parameters before selecting data?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,technology_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:node-express:express-route-params",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "Named route segments capture parts of the URL into req.params. For example, a route with /users/:userId exposes the matched userId parameter to its handler. Route parameters are client-controlled strings, so validate their format and authorization before using them to select data."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "selecting"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "express",
+              "route",
+              "parameter"
+            ],
+            "conceptIds": [
+              "ki:node-express:express-route-params"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:24",
+      "query": "Explain control passing between Express middleware.",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "intent_mismatch,technology_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:node-express:express-middleware-chain",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "Express middleware runs in registration order when its path matches. A middleware function can end the response or call next() to pass control to the next matching function. If it does neither, the request can remain pending; a middleware ordering mistake can also leave later handlers without the data they expect."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "topic_anchor_not_covered",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "passing"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "express",
+              "middleware",
+              "control"
+            ],
+            "conceptIds": [
+              "ki:node-express:express-middleware-chain"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:28",
+      "query": "Are EventEmitter listeners asynchronous by default?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:node-express:eventemitter-sync",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "EventEmitter invokes registered listeners synchronously in registration order when emit is called. A slow listener therefore delays the emitting code; a listener can explicitly schedule later work when appropriate. Removing or limiting listeners is also important for avoiding unintended retained references."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "asynchronous",
+              "default"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "eventemitter",
+              "listener"
+            ],
+            "conceptIds": [
+              "ki:node-express:eventemitter-sync"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:30",
+      "query": "Does EventEmitter retain listener references?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:node-express:eventemitter-sync",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "EventEmitter invokes registered listeners synchronously in registration order when emit is called. A slow listener therefore delays the emitting code; a listener can explicitly schedule later work when appropriate. Removing or limiting listeners is also important for avoiding unintended retained references."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "retain"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "eventemitter",
+              "listener"
+            ],
+            "conceptIds": [
+              "ki:node-express:eventemitter-sync"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:32",
+      "query": "Does Node asynchronous I/O prevent expensive callbacks blocking JavaScript?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "intent_mismatch,technology_mismatch",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:node-express:async-io-worker-pool",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "Node handles many network operations using operating-system facilities and uses a worker pool for selected expensive operations such as some filesystem and cryptographic tasks. Asynchronous APIs prevent the calling JavaScript from waiting synchronously, but expensive JavaScript callbacks can still block the event loop."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "technology_mismatch",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "blocking"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "node",
+              "asynchronous",
+              "o"
+            ],
+            "conceptIds": [
+              "ki:node-express:async-io-worker-pool"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:34",
+      "query": "Which Node operations may use the worker pool?",
+      "kind": "natural",
+      "baselineDecision": "ambiguous_question",
+      "baselineReason": "multiple_distinct_answers",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": true,
+      "cause": "ambiguity",
+      "targets": [
+        {
+          "id": "qa:node-express:async-io-worker-pool",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "Node handles many network operations using operating-system facilities and uses a worker pool for selected expensive operations such as some filesystem and cryptographic tasks. Asynchronous APIs prevent the calling JavaScript from waiting synchronously, but expensive JavaScript callbacks can still block the event loop."
+          ],
+          "gate": {
+            "status": "local_answer_accepted",
+            "reason": "governed_answer_covers_request",
+            "answerIds": [
+              "qa:node-express:async-io-worker-pool"
+            ]
+          },
+          "qualifierAudit": {
+            "covered": true,
+            "missing": [],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "node",
+              "worker",
+              "pool"
+            ],
+            "conceptIds": [
+              "ki:node-express:async-io-worker-pool"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:35",
+      "query": "Explain the difference between asynchronous APIs and nonblocking callbacks.",
+      "kind": "natural",
+      "baselineDecision": "synthesis_required",
+      "baselineReason": "intent_mismatch",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "intent",
+      "targets": [
+        {
+          "id": "qa:node-express:async-io-worker-pool",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "Node handles many network operations using operating-system facilities and uses a worker pool for selected expensive operations such as some filesystem and cryptographic tasks. Asynchronous APIs prevent the calling JavaScript from waiting synchronously, but expensive JavaScript callbacks can still block the event loop."
+          ],
+          "gate": {
+            "status": "synthesis_required",
+            "reason": "intent_mismatch",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "nonblocking"
+            ],
+            "unsupportedFacets": [
+              "comparison"
+            ],
+            "matchedTopic": [
+              "asynchronous"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:36",
+      "query": "Explain a Node stream writer waiting for drain.",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,technology_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:node-express:stream-backpressure",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A writable stream returning false from write signals that the producer should pause until drain. Continuing to enqueue data ignores backpressure and can increase memory consumption; it is not a promise that the chunk was rejected."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "writer",
+              "waiting"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "node",
+              "stream",
+              "stream"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:37",
+      "query": "What should a writer do when write returns false?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "intent",
+      "targets": [
+        {
+          "id": "qa:node-express:stream-backpressure",
+          "exists": true,
+          "rank": 2,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A writable stream returning false from write signals that the producer should pause until drain. Continuing to enqueue data ignores backpressure and can increase memory consumption; it is not a promise that the chunk was rejected."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "intent_mismatch",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "writer"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:38",
+      "query": "Can continuing writes without backpressure increase memory?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:node-express:stream-backpressure",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A writable stream returning false from write signals that the producer should pause until drain. Continuing to enqueue data ignores backpressure and can increase memory consumption; it is not a promise that the chunk was rejected."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "without"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "backpressure",
+              "backpressure"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:39",
+      "query": "How does Node stream backpressure control a fast producer?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,technology_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:node-express:stream-backpressure",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A writable stream returning false from write signals that the producer should pause until drain. Continuing to enqueue data ignores backpressure and can increase memory consumption; it is not a promise that the chunk was rejected."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "control",
+              "fast"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "node",
+              "stream",
+              "backpressure",
+              "stream",
+              "backpressure"
+            ],
+            "conceptIds": [
+              "ki:node-express:stream-backpressure"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:40",
+      "query": "Does a PostgreSQL primary key allow null values?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,technology_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:postgresql-sql:primary-key",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A primary key identifies rows using one or more columns that must be unique and non-null. PostgreSQL automatically creates a unique B-tree index for the key. A table has at most one primary key, although it can have additional unique constraints."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "allow"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "postgresql",
+              "primary"
+            ],
+            "conceptIds": [
+              "ki:postgresql-sql:primary-key"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:43",
+      "query": "Can a PostgreSQL table have two primary keys?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,technology_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:postgresql-sql:primary-key",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A primary key identifies rows using one or more columns that must be unique and non-null. PostgreSQL automatically creates a unique B-tree index for the key. A table has at most one primary key, although it can have additional unique constraints."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "two"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "postgresql",
+              "primary",
+              "keys"
+            ],
+            "conceptIds": [
+              "ki:postgresql-sql:primary-key"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:45",
+      "query": "Must a foreign key match a referenced key?",
+      "kind": "natural",
+      "baselineDecision": "ambiguous_question",
+      "baselineReason": "intent_mismatch",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "intent",
+      "targets": [
+        {
+          "id": "qa:postgresql-sql:foreign-key",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A foreign key constrains referencing columns to match an existing referenced key, subject to its null and match rules. It helps preserve referential integrity between tables. PostgreSQL does not automatically index the referencing columns, which may matter when referenced rows are updated or deleted."
+          ],
+          "gate": {
+            "status": "ambiguous_question",
+            "reason": "intent_mismatch",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "must"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "foreign"
+            ],
+            "conceptIds": [
+              "ki:postgresql-sql:foreign-key"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:47",
+      "query": "Why might a referencing-column index matter for deletes?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:postgresql-sql:foreign-key",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A foreign key constrains referencing columns to match an existing referenced key, subject to its null and match rules. It helps preserve referential integrity between tables. PostgreSQL does not automatically index the referencing columns, which may matter when referenced rows are updated or deleted."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "referencing-column",
+              "delete"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:48",
+      "query": "Can multiple PostgreSQL rows contain null under a unique constraint?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,technology_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:postgresql-sql:unique-null",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A unique constraint prevents duplicate combinations of its constrained columns. By default PostgreSQL treats nulls as distinct for this purpose, so multiple rows with null can be allowed. NULLS NOT DISTINCT changes that behavior when nulls should conflict."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "contain",
+              "under"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "postgresql",
+              "unique",
+              "constraint",
+              "null"
+            ],
+            "conceptIds": [
+              "ki:postgresql-sql:unique-null"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:51",
+      "query": "Explain PostgreSQL default null treatment in unique constraints.",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,technology_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:postgresql-sql:unique-null",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A unique constraint prevents duplicate combinations of its constrained columns. By default PostgreSQL treats nulls as distinct for this purpose, so multiple rows with null can be allowed. NULLS NOT DISTINCT changes that behavior when nulls should conflict."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "treatment"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "postgresql",
+              "unique",
+              "constraint",
+              "null"
+            ],
+            "conceptIds": [
+              "ki:postgresql-sql:unique-null"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:53",
+      "query": "Which PostgreSQL command makes updates permanent?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,technology_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:postgresql-sql:transaction-rollback",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A transaction groups statements into an all-or-nothing operation. BEGIN starts an explicit transaction; COMMIT makes its updates permanent, while ROLLBACK cancels its updates. Savepoints permit rolling back part of the transaction without discarding all earlier work."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "command"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "postgresql"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:54",
+      "query": "Can a savepoint preserve earlier transaction work?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:postgresql-sql:transaction-rollback",
+          "exists": true,
+          "rank": 2,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A transaction groups statements into an all-or-nothing operation. BEGIN starts an explicit transaction; COMMIT makes its updates permanent, while ROLLBACK cancels its updates. Savepoints permit rolling back part of the transaction without discarding all earlier work."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "preserve"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "transaction"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:57",
+      "query": "Why might PostgreSQL choose a sequential scan despite an index?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:postgresql-sql:btree-range",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "PostgreSQL B-tree indexes support equality and ordered range comparisons on sortable data, and can help retrieve rows in index order. The planner may still choose a sequential scan when that is cheaper for the estimated workload. Indexes occupy space and impose maintenance work on writes."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "despite"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "postgresql"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:58",
+      "query": "Do B-tree indexes add write maintenance work?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "intent",
+      "targets": [
+        {
+          "id": "qa:postgresql-sql:btree-range",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "PostgreSQL B-tree indexes support equality and ordered range comparisons on sortable data, and can help retrieve rows in index order. The planner may still choose a sequential scan when that is cheaper for the estimated workload. Indexes occupy space and impose maintenance work on writes."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "intent_mismatch",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": true,
+            "missing": [],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "b-tree",
+              "b",
+              "tree",
+              "indexe"
+            ],
+            "conceptIds": [
+              "ki:postgresql-sql:btree-range"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:59",
+      "query": "Can PostgreSQL use B-tree order when retrieving rows?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:postgresql-sql:btree-range",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "PostgreSQL B-tree indexes support equality and ordered range comparisons on sortable data, and can help retrieve rows in index order. The planner may still choose a sequential scan when that is cheaper for the estimated workload. Indexes occupy space and impose maintenance work on writes."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "retrieving"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "postgresql",
+              "b-tree",
+              "b",
+              "tree"
+            ],
+            "conceptIds": [
+              "ki:postgresql-sql:btree-range"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:61",
+      "query": "Can EXPLAIN ANALYZE change stored data?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:postgresql-sql:explain-analyze",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "EXPLAIN shows a planned execution strategy, while EXPLAIN ANALYZE executes the statement and reports actual timing and row counts alongside estimates. Compare estimates with actual values to investigate planner misestimates. Because ANALYZE executes the statement, data-changing statements have their normal side effects unless safely rolled back."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "stored"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "analyze"
+            ],
+            "conceptIds": [
+              "ki:postgresql-sql:explain-analyze"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:63",
+      "query": "Does plain EXPLAIN execute the statement like ANALYZE?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:postgresql-sql:explain-analyze",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "EXPLAIN shows a planned execution strategy, while EXPLAIN ANALYZE executes the statement and reports actual timing and row counts alongside estimates. Compare estimates with actual values to investigate planner misestimates. Because ANALYZE executes the statement, data-changing statements have their normal side effects unless safely rolled back."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "plain",
+              "like"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "analyze"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:64",
+      "query": "Are SQL pages predictable without ORDER BY?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:postgresql-sql:offset-pagination",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "LIMIT restricts the number of returned rows and OFFSET skips rows before returning the page. Use an ORDER BY that establishes a predictable order, otherwise pages are not reliably defined. Large offsets can be inefficient because skipped rows still have to be computed."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "without"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:68",
+      "query": "Explain paging after a last-seen sort key.",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:postgresql-sql:keyset-pagination",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "Keyset pagination selects rows after the last seen sort key rather than discarding a fixed count of earlier rows. For a stable ascending order on timestamp and unique id, a row comparison can select keys greater than the last pair. Index and null-ordering choices must match the query, and changing data still affects what later pages can see."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "paging"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:69",
+      "query": "Does keyset pagination discard a fixed count of rows?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:postgresql-sql:keyset-pagination",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "Keyset pagination selects rows after the last seen sort key rather than discarding a fixed count of earlier rows. For a stable ascending order on timestamp and unique id, a row comparison can select keys greater than the last pair. Index and null-ordering choices must match the query, and changing data still affects what later pages can see."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "discard"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "keyset",
+              "pagination"
+            ],
+            "conceptIds": [
+              "ki:postgresql-sql:keyset-pagination"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:70",
+      "query": "Why include a unique id with a timestamp cursor?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:postgresql-sql:keyset-pagination",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "Keyset pagination selects rows after the last seen sort key rather than discarding a fixed count of earlier rows. For a stable ascending order on timestamp and unique id, a row comparison can select keys greater than the last pair. Index and null-ordering choices must match the query, and changing data still affects what later pages can see."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "include",
+              "cursor"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:71",
+      "query": "Do data changes still affect later keyset pages?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:postgresql-sql:keyset-pagination",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "Keyset pagination selects rows after the last seen sort key rather than discarding a fixed count of earlier rows. For a stable ascending order on timestamp and unique id, a row comparison can select keys greater than the last pair. Index and null-ordering choices must match the query, and changing data still affects what later pages can see."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "change"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "keyset"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:73",
+      "query": "Why add NOT NULL alongside CHECK?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:postgresql-sql:check-constraint",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A CHECK constraint requires its expression to evaluate to true or null for each row; false rejects the row. Use NOT NULL separately when a missing value must be rejected, because a null result does not fail a check. Checks are intended for conditions on the row being inserted or updated."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "topic_anchor_not_covered",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "add",
+              "alongside"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "check"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:76",
+      "query": "Why reuse database connections instead of reconnecting?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:postgresql-sql:pool-lifecycle",
+          "exists": true,
+          "rank": 12,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A PostgreSQL connection pool reuses a bounded set of connected clients, avoiding a new connection handshake for every operation. Checking out a client reserves it until release; failing to return it can leave later requests waiting. Use pool.query for a standalone query when no transaction needs one reserved client. For a checked-out client, release in finally after the work completes. Set an appropriate pool size and timeout; adding connections cannot fix slow queries or leaked clients."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "instead",
+              "reconnecting"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "connection",
+              "connection"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:77",
+      "query": "What happens when checked-out clients are never released?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:postgresql-sql:pool-lifecycle",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A PostgreSQL connection pool reuses a bounded set of connected clients, avoiding a new connection handshake for every operation. Checking out a client reserves it until release; failing to return it can leave later requests waiting. Use pool.query for a standalone query when no transaction needs one reserved client. For a checked-out client, release in finally after the work completes. Set an appropriate pool size and timeout; adding connections cannot fix slow queries or leaked clients."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "never",
+              "released"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "client"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:78",
+      "query": "Can increasing pool size fix leaked clients?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:postgresql-sql:pool-lifecycle",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A PostgreSQL connection pool reuses a bounded set of connected clients, avoiding a new connection handshake for every operation. Checking out a client reserves it until release; failing to return it can leave later requests waiting. Use pool.query for a standalone query when no transaction needs one reserved client. For a checked-out client, release in finally after the work completes. Set an appropriate pool size and timeout; adding connections cannot fix slow queries or leaked clients."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "topic_anchor_not_covered",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "increasing"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "pool",
+              "client"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:79",
+      "query": "When is pool.query suitable instead of a reserved client?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:postgresql-sql:pool-lifecycle",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A PostgreSQL connection pool reuses a bounded set of connected clients, avoiding a new connection handshake for every operation. Checking out a client reserves it until release; failing to return it can leave later requests waiting. Use pool.query for a standalone query when no transaction needs one reserved client. For a checked-out client, release in finally after the work completes. Set an appropriate pool size and timeout; adding connections cannot fix slow queries or leaked clients."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "suitable",
+              "instead"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "pool",
+              "client"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:81",
+      "query": "Does HTTP 401 mean credentials are missing or invalid?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,technology_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:http-rest:401-challenge",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "HTTP 401 indicates that a request lacks valid authentication credentials for the target resource. The response includes a WWW-Authenticate challenge describing an authentication scheme. A client can provide suitable credentials and retry, but must avoid exposing them in logs."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "missing",
+              "invalid"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "http",
+              "401"
+            ],
+            "conceptIds": [
+              "ki:http-rest:401-challenge"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:82",
+      "query": "Can suitable credentials allow retry after HTTP 401?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,technology_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:http-rest:401-challenge",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "HTTP 401 indicates that a request lacks valid authentication credentials for the target resource. The response includes a WWW-Authenticate challenge describing an authentication scheme. A client can provide suitable credentials and retry, but must avoid exposing them in logs."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "allow",
+              "after"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "http",
+              "401"
+            ],
+            "conceptIds": [
+              "ki:http-rest:401-challenge"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:83",
+      "query": "Should authentication credentials be written to logs?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:http-rest:401-challenge",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "HTTP 401 indicates that a request lacks valid authentication credentials for the target resource. The response includes a WWW-Authenticate challenge describing an authentication scheme. A client can provide suitable credentials and retry, but must avoid exposing them in logs."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "topic_anchor_not_covered",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "written"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "authentication"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:84",
+      "query": "Does logging in again necessarily resolve HTTP 403?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,technology_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:http-rest:403-forbidden",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "HTTP 403 means the server understood the request but refuses to fulfill it. Unlike a 401 authentication challenge, simply reauthenticating generally does not resolve a permission denial. Investigate the access policy and resource ownership rather than assuming a missing password."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "logging",
+              "again",
+              "necessarily"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "http",
+              "403"
+            ],
+            "conceptIds": [
+              "ki:http-rest:403-forbidden"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:86",
+      "query": "Explain a server refusing an understood request.",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:http-rest:403-forbidden",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "HTTP 403 means the server understood the request but refuses to fulfill it. Unlike a 401 authentication challenge, simply reauthenticating generally does not resolve a permission denial. Investigate the access policy and resource ownership rather than assuming a missing password."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "refusing"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:87",
+      "query": "Does HTTP 403 prove a password is missing?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,technology_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:http-rest:403-forbidden",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "HTTP 403 means the server understood the request but refuses to fulfill it. Unlike a 401 authentication challenge, simply reauthenticating generally does not resolve a permission denial. Investigate the access policy and resource ownership rather than assuming a missing password."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "prove"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "http",
+              "403"
+            ],
+            "conceptIds": [
+              "ki:http-rest:403-forbidden"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:88",
+      "query": "Does HTTP 502 identify a specific upstream defect?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:http-rest:502-gateway",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A gateway or proxy returns HTTP 502 when it receives an invalid response from an upstream server. Check the proxy-to-upstream connection and upstream response, while recognizing that the status alone does not identify the underlying defect. A retry policy should consider whether the request is safe to repeat."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "specific"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "http",
+              "502"
+            ],
+            "conceptIds": [
+              "ki:http-rest:502-gateway"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:89",
+      "query": "What response problem makes a gateway return 502?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:http-rest:502-gateway",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A gateway or proxy returns HTTP 502 when it receives an invalid response from an upstream server. Check the proxy-to-upstream connection and upstream response, while recognizing that the status alone does not identify the underlying defect. A retry policy should consider whether the request is safe to repeat."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "problem",
+              "make"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "502",
+              "gateway"
+            ],
+            "conceptIds": [
+              "ki:http-rest:502-gateway"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:90",
+      "query": "Should a client check repeat safety before retrying 502?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:http-rest:502-gateway",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A gateway or proxy returns HTTP 502 when it receives an invalid response from an upstream server. Check the proxy-to-upstream connection and upstream response, while recognizing that the status alone does not identify the underlying defect. A retry policy should consider whether the request is safe to repeat."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "client",
+              "safety",
+              "before",
+              "retrying"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "502"
+            ],
+            "conceptIds": [
+              "ki:http-rest:502-gateway"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:91",
+      "query": "Where should an operator investigate a bad gateway response?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:http-rest:502-gateway",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A gateway or proxy returns HTTP 502 when it receives an invalid response from an upstream server. Check the proxy-to-upstream connection and upstream response, while recognizing that the status alone does not identify the underlying defect. A retry policy should consider whether the request is safe to repeat."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "operator",
+              "investigate"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "bad",
+              "gateway"
+            ],
+            "conceptIds": [
+              "ki:http-rest:502-gateway"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:92",
+      "query": "Can maintenance produce HTTP 503?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:http-rest:503-unavailable",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "HTTP 503 indicates that a server is temporarily unable to handle a request, commonly due to overload or maintenance. A Retry-After header can tell a client when to retry. Treat the response as temporary without assuming a specific root cause from the status alone."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "produce"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "http",
+              "503"
+            ],
+            "conceptIds": [
+              "ki:http-rest:503-unavailable"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:93",
+      "query": "What can Retry-After communicate with HTTP 503?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,technology_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:http-rest:503-unavailable",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "HTTP 503 indicates that a server is temporarily unable to handle a request, commonly due to overload or maintenance. A Retry-After header can tell a client when to retry. Treat the response as temporary without assuming a specific root cause from the status alone."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "communicate"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "http",
+              "503"
+            ],
+            "conceptIds": [
+              "ki:http-rest:503-unavailable"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:94",
+      "query": "Does 503 establish the exact cause of unavailability?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:http-rest:503-unavailable",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "HTTP 503 indicates that a server is temporarily unable to handle a request, commonly due to overload or maintenance. A Retry-After header can tell a client when to retry. Treat the response as temporary without assuming a specific root cause from the status alone."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "unavailability"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "503"
+            ],
+            "conceptIds": [
+              "ki:http-rest:503-unavailable"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:95",
+      "query": "Explain temporary inability to handle an HTTP request.",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,technology_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:http-rest:503-unavailable",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "HTTP 503 indicates that a server is temporarily unable to handle a request, commonly due to overload or maintenance. A Retry-After header can tell a client when to retry. Treat the response as temporary without assuming a specific root cause from the status alone."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "inability"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "http"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:96",
+      "query": "Can an upstream side effect occur despite a gateway timeout?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:http-rest:504-timeout",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A gateway returns HTTP 504 when it does not receive a timely response from an upstream server needed to complete the request. Investigate upstream latency and timeout configuration. A timeout does not prove the upstream failed to perform a side effect, so retry non-idempotent operations carefully."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "despite"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "gateway",
+              "timeout"
+            ],
+            "conceptIds": [
+              "ki:http-rest:504-timeout"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:98",
+      "query": "What should be investigated for HTTP 504?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "intent_mismatch,required_answer_facet_missing,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:http-rest:504-timeout",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A gateway returns HTTP 504 when it does not receive a timely response from an upstream server needed to complete the request. Investigate upstream latency and timeout configuration. A timeout does not prove the upstream failed to perform a side effect, so retry non-idempotent operations carefully."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "required_answer_facet_missing",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "investigated"
+            ],
+            "unsupportedFacets": [
+              "purpose"
+            ],
+            "matchedTopic": [
+              "http",
+              "504"
+            ],
+            "conceptIds": [
+              "ki:http-rest:504-timeout"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:99",
+      "query": "Does a gateway return 504 for an untimely upstream response?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:http-rest:504-timeout",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A gateway returns HTTP 504 when it does not receive a timely response from an upstream server needed to complete the request. Investigate upstream latency and timeout configuration. A timeout does not prove the upstream failed to perform a side effect, so retry non-idempotent operations carefully."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "untimely"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "504",
+              "gateway"
+            ],
+            "conceptIds": [
+              "ki:http-rest:504-timeout"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:101",
+      "query": "Which header identifies a sent representation media type?",
+      "kind": "natural",
+      "baselineDecision": "ambiguous_question",
+      "baselineReason": "multiple_distinct_answers",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": true,
+      "cause": "ambiguity",
+      "targets": [
+        {
+          "id": "qa:http-rest:content-type",
+          "exists": true,
+          "rank": 2,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "Content-Type identifies the media type of the representation sent in a request or response, such as application/json. A server can use the request Content-Type to select a parser; it does not by itself establish that the body is valid or safe. Validate the parsed content independently."
+          ],
+          "gate": {
+            "status": "local_answer_accepted",
+            "reason": "governed_answer_covers_request",
+            "answerIds": [
+              "qa:http-rest:content-type"
+            ]
+          },
+          "qualifierAudit": {
+            "covered": true,
+            "missing": [],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "type",
+              "header"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:103",
+      "query": "Should parsed request content still be validated?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:http-rest:content-type",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "Content-Type identifies the media type of the representation sent in a request or response, such as application/json. A server can use the request Content-Type to select a parser; it does not by itself establish that the body is valid or safe. Validate the parsed content independently."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "topic_anchor_not_covered",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "still",
+              "validated"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "content"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:104",
+      "query": "Which header declares desired response media types?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:http-rest:accept-header",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "The Accept request header tells a server which response media types the client can understand and can include preferences. It concerns the desired response representation, whereas Content-Type identifies the representation being sent. A server still chooses how to respond according to its negotiation behavior."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "declare"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "header"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:106",
+      "query": "Does Accept identify the representation already being sent?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:http-rest:accept-header",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "The Accept request header tells a server which response media types the client can understand and can include preferences. It concerns the desired response representation, whereas Content-Type identifies the representation being sent. A server still chooses how to respond according to its negotiation behavior."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "already"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "accept"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:107",
+      "query": "Who chooses the negotiated HTTP response representation?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,technology_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:http-rest:accept-header",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "The Accept request header tells a server which response media types the client can understand and can include preferences. It concerns the desired response representation, whereas Content-Type identifies the representation being sent. A server still chooses how to respond according to its negotiation behavior."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "negotiated"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "http"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:109",
+      "query": "Where can an HTTP bearer token be carried?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,technology_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:http-rest:bearer-token",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A bearer token grants access to whoever possesses it, so it must be protected in transit and storage. The Authorization header can carry it using the Bearer scheme. A resource server must validate the token and applicable authorization before granting access; possession alone does not establish permission for every resource."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "http",
+              "carried"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "bearer",
+              "token"
+            ],
+            "conceptIds": [
+              "ki:http-rest:bearer-token"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:110",
+      "query": "Why protect bearer tokens in storage and transit?",
+      "kind": "natural",
+      "baselineDecision": "synthesis_required",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:http-rest:bearer-token",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A bearer token grants access to whoever possesses it, so it must be protected in transit and storage. The Authorization header can carry it using the Bearer scheme. A resource server must validate the token and applicable authorization before granting access; possession alone does not establish permission for every resource."
+          ],
+          "gate": {
+            "status": "synthesis_required",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "protect"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "bearer",
+              "token"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:111",
+      "query": "Must a resource server validate bearer token authorization?",
+      "kind": "natural",
+      "baselineDecision": "ambiguous_question",
+      "baselineReason": "intent_mismatch",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "intent",
+      "targets": [
+        {
+          "id": "qa:http-rest:bearer-token",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A bearer token grants access to whoever possesses it, so it must be protected in transit and storage. The Authorization header can carry it using the Bearer scheme. A resource server must validate the token and applicable authorization before granting access; possession alone does not establish permission for every resource."
+          ],
+          "gate": {
+            "status": "ambiguous_question",
+            "reason": "intent_mismatch",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": true,
+            "missing": [],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "bearer",
+              "token"
+            ],
+            "conceptIds": [
+              "ki:http-rest:bearer-token"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:112",
+      "query": "Does HttpOnly stop JavaScript reading document.cookie?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "intent_mismatch,technology_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:http-rest:cookie-security",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "Secure restricts cookie transmission to secure channels, while HttpOnly prevents JavaScript from reading a cookie through document.cookie. SameSite controls when a browser sends a cookie with cross-site requests. These attributes address different risks and do not replace server-side authorization or a complete CSRF defense."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "technology_mismatch",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "stop"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "cookie"
+            ],
+            "conceptIds": [
+              "ki:http-rest:cookie-security"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:116",
+      "query": "Can Retry-After accompany HTTP 429?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,technology_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:http-rest:rate-limit-429",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "HTTP 429 indicates that a client has sent too many requests within a period. A Retry-After header may specify when the client should retry. Backoff helps avoid repeated overload, but clients must still consider whether the original operation can safely be repeated."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "accompany"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "http",
+              "429"
+            ],
+            "conceptIds": [
+              "ki:http-rest:rate-limit-429"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:119",
+      "query": "Must repeat safety still be checked when retrying a rate-limited operation?",
+      "kind": "natural",
+      "baselineDecision": "ambiguous_question",
+      "baselineReason": "intent_mismatch",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "intent",
+      "targets": [
+        {
+          "id": "qa:http-rest:rate-limit-429",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "HTTP 429 indicates that a client has sent too many requests within a period. A Retry-After header may specify when the client should retry. Backoff helps avoid repeated overload, but clients must still consider whether the original operation can safely be repeated."
+          ],
+          "gate": {
+            "status": "ambiguous_question",
+            "reason": "intent_mismatch",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "repeat",
+              "checked",
+              "retrying",
+              "rate-limited",
+              "limited"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "rate"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:120",
+      "query": "Does FastAPI run ordinary def routes in a thread pool?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,technology_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:python-fastapi:def-threadpool",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "FastAPI runs ordinary def path operations and ordinary def dependencies in an external thread pool and awaits them. This behavior is specific to functions FastAPI invokes, not every synchronous function in an application."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "run",
+              "route"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "fastapi",
+              "def",
+              "thread",
+              "pool",
+              "def"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:121",
+      "query": "Does a synchronous helper automatically use FastAPI's thread pool?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,technology_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:python-fastapi:def-threadpool",
+          "exists": true,
+          "rank": 2,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "FastAPI runs ordinary def path operations and ordinary def dependencies in an external thread pool and awaits them. This behavior is specific to functions FastAPI invokes, not every synchronous function in an application."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "topic_anchor_not_covered",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "helper",
+              "automatically",
+              "s"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "fastapi",
+              "thread",
+              "pool"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:122",
+      "query": "Who invokes functions placed in the FastAPI thread pool?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,technology_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:python-fastapi:def-threadpool",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "FastAPI runs ordinary def path operations and ordinary def dependencies in an external thread pool and awaits them. This behavior is specific to functions FastAPI invokes, not every synchronous function in an application."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "placed"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "fastapi",
+              "thread",
+              "pool"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:123",
+      "query": "Explain awaiting a synchronous FastAPI path operation.",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "intent_mismatch,technology_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:python-fastapi:def-threadpool",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "FastAPI runs ordinary def path operations and ordinary def dependencies in an external thread pool and awaits them. This behavior is specific to functions FastAPI invokes, not every synchronous function in an application."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "topic_anchor_not_covered",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "awaiting"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "fastapi"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:124",
+      "query": "What does single-document atomicity protect in MongoDB?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,technology_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:mongodb-redis:document-atomicity",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "MongoDB guarantees atomicity for a single-document write, including changes to multiple fields in that document. This does not imply that an operation modifying several documents is atomic as a group."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "protect"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "mongodb",
+              "single",
+              "document",
+              "atomicity",
+              "document",
+              "atomicity"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:125",
+      "query": "Does atomicity for one document imply atomicity across documents?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "intent",
+      "targets": [
+        {
+          "id": "qa:mongodb-redis:document-atomicity",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "MongoDB guarantees atomicity for a single-document write, including changes to multiple fields in that document. This does not imply that an operation modifying several documents is atomic as a group."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "intent_mismatch",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "across"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "document",
+              "atomicity",
+              "document",
+              "atomicity"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:126",
+      "query": "Explain a MongoDB operation updating multiple fields of one document.",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,technology_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "intent",
+      "targets": [
+        {
+          "id": "qa:mongodb-redis:document-atomicity",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "MongoDB guarantees atomicity for a single-document write, including changes to multiple fields in that document. This does not imply that an operation modifying several documents is atomic as a group."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "intent_mismatch",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": true,
+            "missing": [],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "mongodb",
+              "document",
+              "document"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:127",
+      "query": "Can a multi-document change require a different atomicity boundary?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "intent",
+      "targets": [
+        {
+          "id": "qa:mongodb-redis:document-atomicity",
+          "exists": true,
+          "rank": 2,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "MongoDB guarantees atomicity for a single-document write, including changes to multiple fields in that document. This does not imply that an operation modifying several documents is atomic as a group."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "intent_mismatch",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "multi-document",
+              "multi",
+              "require",
+              "different",
+              "boundary"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "document",
+              "atomicity",
+              "document",
+              "atomicity"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:128",
+      "query": "What does Redis EXPIRE attach to a key?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "intent_mismatch,technology_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "intent",
+      "targets": [
+        {
+          "id": "qa:mongodb-redis:key-expiration",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "Redis EXPIRE assigns a timeout in seconds to an existing key. Once its timeout expires the key is deleted. Check the command's return value rather than assuming an absent key received a timeout."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "intent_mismatch",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "attach"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "redis",
+              "expire",
+              "key"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:129",
+      "query": "What happens when the Redis key timeout elapses?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "intent_mismatch,technology_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "intent",
+      "targets": [
+        {
+          "id": "qa:mongodb-redis:key-expiration",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "Redis EXPIRE assigns a timeout in seconds to an existing key. Once its timeout expires the key is deleted. Check the command's return value rather than assuming an absent key received a timeout."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "intent_mismatch",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "elapse"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "redis",
+              "timeout",
+              "key"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:130",
+      "query": "Can Redis manage automatic key removal with expiry?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "intent_mismatch,technology_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:mongodb-redis:key-expiration",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "Redis EXPIRE assigns a timeout in seconds to an existing key. Once its timeout expires the key is deleted. Check the command's return value rather than assuming an absent key received a timeout."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "topic_anchor_not_covered",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "manage",
+              "automatic",
+              "removal"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "redis",
+              "key"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:132",
+      "query": "Why give each password hash a salt?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "intent",
+      "targets": [
+        {
+          "id": "qa:authentication-security:password-salt",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A password salt is a distinct random value used when hashing each password. It prevents identical passwords from automatically producing identical stored hashes. Modern password-hashing implementations normally manage and store salts alongside the hash."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "intent_mismatch",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": true,
+            "missing": [],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "password",
+              "salt",
+              "password",
+              "salt"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:133",
+      "query": "Should salts be secret like passwords?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "intent",
+      "targets": [
+        {
+          "id": "qa:authentication-security:password-salt",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A password salt is a distinct random value used when hashing each password. It prevents identical passwords from automatically producing identical stored hashes. Modern password-hashing implementations normally manage and store salts alongside the hash."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "intent_mismatch",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "secret",
+              "like"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "password",
+              "salt",
+              "password",
+              "salt"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:134",
+      "query": "Can salts stop precomputed password hash reuse?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "intent",
+      "targets": [
+        {
+          "id": "qa:authentication-security:password-salt",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A password salt is a distinct random value used when hashing each password. It prevents identical passwords from automatically producing identical stored hashes. Modern password-hashing implementations normally manage and store salts alongside the hash."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "intent_mismatch",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "stop",
+              "precomputed",
+              "reuse"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "password",
+              "salt",
+              "password",
+              "salt"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:135",
+      "query": "Explain unique salts for identical passwords.",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "intent",
+      "targets": [
+        {
+          "id": "qa:authentication-security:password-salt",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A password salt is a distinct random value used when hashing each password. It prevents identical passwords from automatically producing identical stored hashes. Modern password-hashing implementations normally manage and store salts alongside the hash."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "intent_mismatch",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "unique"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "password",
+              "salt",
+              "password",
+              "salt"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:136",
+      "query": "Can Docker volume data survive deleting a container?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "intent_mismatch,technology_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:docker-containers:volume-lifecycle",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A Docker volume stores data outside an individual container's writable layer. Removing a container does not inherently remove its named volume. Data retention still depends on explicit volume removal and operational backup policies."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "topic_anchor_not_covered",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "survive",
+              "deleting"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "docker",
+              "volume",
+              "volume"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:137",
+      "query": "Is volume lifetime tied to a container process?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:docker-containers:volume-lifecycle",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A Docker volume stores data outside an individual container's writable layer. Removing a container does not inherently remove its named volume. Data retention still depends on explicit volume removal and operational backup policies."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "topic_anchor_not_covered",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "lifetime",
+              "tied",
+              "process"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "volume",
+              "volume"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:139",
+      "query": "What owns the stored data after a container stops?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "intent",
+      "targets": [
+        {
+          "id": "qa:docker-containers:volume-lifecycle",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A Docker volume stores data outside an individual container's writable layer. Removing a container does not inherently remove its named volume. Data retention still depends on explicit volume removal and operational backup policies."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "intent_mismatch",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "owns",
+              "stored",
+              "after",
+              "stop"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:140",
+      "query": "Does encrypted traffic alone prove endpoint authenticity?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:networking-dns:certificate-auth",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A TLS server certificate participates in authenticating the server endpoint. Clients must validate trust and the intended hostname. Accepting any certificate or disabling verification removes that protection even if traffic remains encrypted."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "prove",
+              "authenticity"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:142",
+      "query": "Does accepting any certificate remove authentication protection?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:networking-dns:certificate-auth",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A TLS server certificate participates in authenticating the server endpoint. Clients must validate trust and the intended hostname. Accepting any certificate or disabling verification removes that protection even if traffic remains encrypted."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "authentication"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "certificate",
+              "certificate"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:144",
+      "query": "Does an in-process cache automatically agree across replicas?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:architecture-patterns:local-cache-consistency",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A local cache belongs to one application instance. Other instances can retain different values after an update. Use explicit freshness and invalidation policies, and do not assume an in-process cache is automatically consistent across a deployment."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "agree",
+              "replica"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "cache",
+              "cache"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:145",
+      "query": "Why can application instances retain different cached values?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:architecture-patterns:local-cache-consistency",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A local cache belongs to one application instance. Other instances can retain different values after an update. Use explicit freshness and invalidation policies, and do not assume an in-process cache is automatically consistent across a deployment."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "cached"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:146",
+      "query": "What policies are needed for local cache freshness?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "intent",
+      "targets": [
+        {
+          "id": "qa:architecture-patterns:local-cache-consistency",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A local cache belongs to one application instance. Other instances can retain different values after an update. Use explicit freshness and invalidation policies, and do not assume an in-process cache is automatically consistent across a deployment."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "intent_mismatch",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "needed"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "local",
+              "cache",
+              "local",
+              "cache"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:147",
+      "query": "Explain invalidation for per-instance caches.",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:architecture-patterns:local-cache-consistency",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A local cache belongs to one application instance. Other instances can retain different values after an update. Use explicit freshness and invalidation policies, and do not assume an in-process cache is automatically consistent across a deployment."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "per-instance",
+              "per"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "cache",
+              "cache"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:148",
+      "query": "Does structured output prove every model value is true?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:generative-ai:schema-facts",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "Structured output constrains representation, not the truth of every generated value. Validate business rules and source support after parsing. A response can fit its schema while still containing an incorrect answer."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "topic_anchor_not_covered",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "true"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "structured",
+              "output"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:150",
+      "query": "Can schema-conforming data still be factually wrong?",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:generative-ai:schema-facts",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "Structured output constrains representation, not the truth of every generated value. Validate business rules and source support after parsing. A response can fit its schema while still containing an incorrect answer."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "topic_anchor_not_covered",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "data",
+              "factually",
+              "wrong"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "schema"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:151",
+      "query": "Explain evidence checking after structured output parsing.",
+      "kind": "natural",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:generative-ai:schema-facts",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "Structured output constrains representation, not the truth of every generated value. Validate business rules and source support after parsing. A response can fit its schema while still containing an incorrect answer."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "topic_anchor_not_covered",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "evidence",
+              "checking"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "structured",
+              "output"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:152",
+      "query": "Show sample code that sends a Node worker result to its parent.",
+      "kind": "implementation",
+      "baselineDecision": "ambiguous_question",
+      "baselineReason": "intent_mismatch",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "intent",
+      "targets": [
+        {
+          "id": "qa:node-express:worker-message-example",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "Save this ESM example as worker-demo.mjs and execute it with Node. The main thread creates a worker running the same file; the worker sends a computed value back. The message handler should print 42. The error handler reports failure without printing private inputs. This is a messaging demonstration, not a benchmark or a production worker-pool implementation.\n\n```js\nimport { Worker, isMainThread, parentPort } from \"node:worker_threads\";\nif (isMainThread) {\n  const task = new Worker(new URL(import.meta.url));\n  task.once(\"message\", value => console.log(value));\n  task.once(\"error\", () => { process.exitCode = 1; });\n} else {\n  parentPort.postMessage(6 * 7);\n}\n```"
+          ],
+          "gate": {
+            "status": "ambiguous_question",
+            "reason": "intent_mismatch",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "that",
+              "result",
+              "parent"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "worker",
+              "worker",
+              "worker"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:154",
+      "query": "Does the worker messaging example benchmark production throughput?",
+      "kind": "implementation",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,required_answer_facet_missing,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:node-express:worker-message-example",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "Save this ESM example as worker-demo.mjs and execute it with Node. The main thread creates a worker running the same file; the worker sends a computed value back. The message handler should print 42. The error handler reports failure without printing private inputs. This is a messaging demonstration, not a benchmark or a production worker-pool implementation.\n\n```js\nimport { Worker, isMainThread, parentPort } from \"node:worker_threads\";\nif (isMainThread) {\n  const task = new Worker(new URL(import.meta.url));\n  task.once(\"message\", value => console.log(value));\n  task.once(\"error\", () => { process.exitCode = 1; });\n} else {\n  parentPort.postMessage(6 * 7);\n}\n```"
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "throughput"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "worker",
+              "worker",
+              "worker"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:156",
+      "query": "Show sample code exporting an Express app with a mounted router.",
+      "kind": "implementation",
+      "baselineDecision": "ambiguous_question",
+      "baselineReason": "intent_mismatch",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "intent",
+      "targets": [
+        {
+          "id": "qa:node-express:router-mount-example",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "With Express installed, this ESM module exports an application with a mounted router. A GET request to /tools/status returns a JSON object whose ready property is true. Mounting adds the /tools prefix to router paths. Authentication and application-specific validation are separate concerns; this example exposes only a constant status value. The application is exported without opening a listening socket so a test or the hosting entry point can own startup.\n\n```js\nimport express from \"express\";\nconst app = express();\nconst tools = express.Router();\ntools.get(\"/status\", (req, res) => res.json({ ready: true }));\napp.use(\"/tools\", tools);\nexport default app;\n```"
+          ],
+          "gate": {
+            "status": "ambiguous_question",
+            "reason": "intent_mismatch",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "exporting"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "router",
+              "express",
+              "router",
+              "express",
+              "router"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:157",
+      "query": "Which URL serves the router mounting example status?",
+      "kind": "implementation",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:node-express:router-mount-example",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "With Express installed, this ESM module exports an application with a mounted router. A GET request to /tools/status returns a JSON object whose ready property is true. Mounting adds the /tools prefix to router paths. Authentication and application-specific validation are separate concerns; this example exposes only a constant status value. The application is exported without opening a listening socket so a test or the hosting entry point can own startup.\n\n```js\nimport express from \"express\";\nconst app = express();\nconst tools = express.Router();\ntools.get(\"/status\", (req, res) => res.json({ ready: true }));\napp.use(\"/tools\", tools);\nexport default app;\n```"
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "url",
+              "serve"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "router",
+              "mounting",
+              "mounting",
+              "router",
+              "router"
+            ],
+            "conceptIds": [
+              "ki:node-express:router-mount-example"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:158",
+      "query": "Does the Express mounting example open a listening socket?",
+      "kind": "implementation",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,technology_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:node-express:router-mount-example",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "With Express installed, this ESM module exports an application with a mounted router. A GET request to /tools/status returns a JSON object whose ready property is true. Mounting adds the /tools prefix to router paths. Authentication and application-specific validation are separate concerns; this example exposes only a constant status value. The application is exported without opening a listening socket so a test or the hosting entry point can own startup.\n\n```js\nimport express from \"express\";\nconst app = express();\nconst tools = express.Router();\ntools.get(\"/status\", (req, res) => res.json({ ready: true }));\napp.use(\"/tools\", tools);\nexport default app;\n```"
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "open"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "mounting",
+              "mounting",
+              "express",
+              "express"
+            ],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:159",
+      "query": "Does a constant status example implement application authorization?",
+      "kind": "implementation",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "sufficiency",
+      "targets": [
+        {
+          "id": "qa:node-express:router-mount-example",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "With Express installed, this ESM module exports an application with a mounted router. A GET request to /tools/status returns a JSON object whose ready property is true. Mounting adds the /tools prefix to router paths. Authentication and application-specific validation are separate concerns; this example exposes only a constant status value. The application is exported without opening a listening socket so a test or the hosting entry point can own startup.\n\n```js\nimport express from \"express\";\nconst app = express();\nconst tools = express.Router();\ntools.get(\"/status\", (req, res) => res.json({ ready: true }));\napp.use(\"/tools\", tools);\nexport default app;\n```"
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "answer_qualifier_not_supported",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "authorization"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:181",
+      "query": "Compare HTTP 401 authentication challenge with HTTP 403 forbidden",
+      "kind": "definition-comparison",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "intent_mismatch,technology_mismatch",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "composition",
+      "targets": [
+        {
+          "id": "qa:http-rest:401-challenge",
+          "exists": true,
+          "rank": 2,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "HTTP 401 indicates that a request lacks valid authentication credentials for the target resource. The response includes a WWW-Authenticate challenge describing an authentication scheme. A client can provide suitable credentials and retry, but must avoid exposing them in logs."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "intent_mismatch",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "compare",
+              "403",
+              "forbidden"
+            ],
+            "unsupportedFacets": [
+              "comparison"
+            ],
+            "matchedTopic": [
+              "http",
+              "401",
+              "authentication",
+              "challenge"
+            ],
+            "conceptIds": [
+              "ki:http-rest:401-challenge"
+            ]
+          }
+        },
+        {
+          "id": "qa:http-rest:403-forbidden",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "HTTP 403 means the server understood the request but refuses to fulfill it. Unlike a 401 authentication challenge, simply reauthenticating generally does not resolve a permission denial. Investigate the access policy and resource ownership rather than assuming a missing password."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "intent_mismatch",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "compare"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "http",
+              "403",
+              "forbidden"
+            ],
+            "conceptIds": [
+              "ki:http-rest:403-forbidden"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:183",
+      "query": "Compare HTTP Content-Type header with HTTP Accept header",
+      "kind": "definition-comparison",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "intent_mismatch",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "composition",
+      "targets": [
+        {
+          "id": "qa:http-rest:content-type",
+          "exists": true,
+          "rank": 2,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "Content-Type identifies the media type of the representation sent in a request or response, such as application/json. A server can use the request Content-Type to select a parser; it does not by itself establish that the body is valid or safe. Validate the parsed content independently."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "intent_mismatch",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "compare",
+              "accept"
+            ],
+            "unsupportedFacets": [
+              "comparison"
+            ],
+            "matchedTopic": [
+              "http",
+              "content-type",
+              "content",
+              "type",
+              "header"
+            ],
+            "conceptIds": [
+              "ki:http-rest:content-type"
+            ]
+          }
+        },
+        {
+          "id": "qa:http-rest:accept-header",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "The Accept request header tells a server which response media types the client can understand and can include preferences. It concerns the desired response representation, whereas Content-Type identifies the representation being sent. A server still chooses how to respond according to its negotiation behavior."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "intent_mismatch",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "compare"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [
+              "http",
+              "accept",
+              "header"
+            ],
+            "conceptIds": [
+              "ki:http-rest:accept-header"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:184",
+      "query": "Compare Express Router with middleware",
+      "kind": "definition-comparison",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "intent_mismatch",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "composition",
+      "targets": [
+        {
+          "id": "qa:node-express:express-router",
+          "exists": true,
+          "rank": 1,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "express.Router creates a modular, mountable set of middleware and routes. A router can be mounted at a path prefix so related endpoints share a boundary. Middleware order still matters: matching handlers must either end the response or pass control onward with next."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "intent_mismatch",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "compare"
+            ],
+            "unsupportedFacets": [
+              "comparison"
+            ],
+            "matchedTopic": [
+              "express",
+              "router"
+            ],
+            "conceptIds": [
+              "ki:node-express:express-router"
+            ]
+          }
+        },
+        {
+          "id": "qa:legacy:middleware-001",
+          "exists": true,
+          "rank": 5,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "Middleware is code that executes between receiving a request and sending a response in Express applications, often used for parsing, logging, or authentication."
+          ],
+          "gate": {
+            "status": "insufficient_local_knowledge",
+            "reason": "intent_mismatch",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "compare",
+              "router"
+            ],
+            "unsupportedFacets": [
+              "comparison"
+            ],
+            "matchedTopic": [
+              "middleware",
+              "middleware"
+            ],
+            "conceptIds": [
+              "middleware-001"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:191",
+      "query": "How does that work?",
+      "kind": "followup",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "answer_qualifier_not_supported,intent_mismatch,technology_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "composition",
+      "targets": [
+        {
+          "id": "qa:postgresql-sql:pool-lifecycle",
+          "exists": true,
+          "rank": null,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "A PostgreSQL connection pool reuses a bounded set of connected clients, avoiding a new connection handshake for every operation. Checking out a client reserves it until release; failing to return it can leave later requests waiting. Use pool.query for a standalone query when no transaction needs one reserved client. For a checked-out client, release in finally after the work completes. Set an appropriate pool size and timeout; adding connections cannot fix slow queries or leaked clients."
+          ],
+          "gate": {
+            "status": "ambiguous_question",
+            "reason": "conversation_reference_unresolved",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "that"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:194",
+      "query": "How does that work?",
+      "kind": "followup",
+      "baselineDecision": "ambiguous_question",
+      "baselineReason": "multiple_distinct_answers",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "composition",
+      "targets": [
+        {
+          "id": "qa:node-express:express-router",
+          "exists": true,
+          "rank": null,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "express.Router creates a modular, mountable set of middleware and routes. A router can be mounted at a path prefix so related endpoints share a boundary. Middleware order still matters: matching handlers must either end the response or pass control onward with next."
+          ],
+          "gate": {
+            "status": "ambiguous_question",
+            "reason": "conversation_reference_unresolved",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [
+              "that"
+            ],
+            "unsupportedFacets": [],
+            "matchedTopic": [],
+            "conceptIds": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "quality:198",
+      "query": "How does that work?",
+      "kind": "followup",
+      "baselineDecision": "insufficient_local_knowledge",
+      "baselineReason": "intent_mismatch,topic_anchor_not_covered",
+      "factsPresentInPinnedSpans": true,
+      "oracleAccepts": false,
+      "cause": "composition",
+      "targets": [
+        {
+          "id": "qa:legacy:rag-002",
+          "exists": true,
+          "rank": null,
+          "requestedFormatAvailable": true,
+          "spans": [
+            "Retrieval-Augmented Generation (RAG) is a technique that enhances an LLM's answers by retrieving factual information from external sources to use as context."
+          ],
+          "gate": {
+            "status": "ambiguous_question",
+            "reason": "conversation_reference_unresolved",
+            "answerIds": []
+          },
+          "qualifierAudit": {
+            "covered": false,
+            "missing": [],
+            "unsupportedFacets": [],
+            "matchedTopic": [],
+            "conceptIds": []
+          }
+        }
+      ]
+    }
+  ],
+  "method": "Direct governed candidates evaluated with unchanged sufficiency. Exact FAQ matching is never fabricated. Composed and follow-up questions are classified separately because their raw query is not the resolved subquestion. Span coverage measures labelled verbatim spans, with no independent factual adjudication."
+}
