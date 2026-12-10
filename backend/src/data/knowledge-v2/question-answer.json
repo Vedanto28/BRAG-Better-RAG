@@ -30,7 +30,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:javascript-typescript:const-binding",
+        "aliases": [
+          "const binding",
+          "const binding"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:javascript-typescript:const-scope",
@@ -63,7 +77,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:javascript-typescript:const-scope",
+        "aliases": [
+          "const block scope",
+          "const scope"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:javascript-typescript:const-initializer",
@@ -96,7 +124,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:javascript-typescript:const-initializer",
+        "aliases": [
+          "const initializer",
+          "const initializer"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "cause": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:javascript-typescript:type-guard",
@@ -129,7 +171,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:javascript-typescript:type-guard",
+        "aliases": [
+          "TypeScript type guard",
+          "type guard"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:javascript-typescript:discriminated-union",
@@ -162,7 +218,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:javascript-typescript:discriminated-union",
+        "aliases": [
+          "TypeScript discriminated union",
+          "discriminated union"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:javascript-typescript:never-exhaustiveness",
@@ -195,7 +265,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:javascript-typescript:never-exhaustiveness",
+        "aliases": [
+          "TypeScript never exhaustiveness",
+          "never exhaustiveness"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:node-express:stream-backpressure",
@@ -231,7 +315,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:node-express:stream-backpressure",
+        "aliases": [
+          "Node stream backpressure",
+          "stream backpressure"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:node-express:pipeline-errors",
@@ -267,7 +365,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:node-express:pipeline-errors",
+        "aliases": [
+          "Node stream.pipeline",
+          "pipeline errors"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:node-express:readable-iteration",
@@ -303,7 +415,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:node-express:readable-iteration",
+        "aliases": [
+          "Node readable async iteration",
+          "readable iteration"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:node-express:express-default-status",
@@ -338,7 +464,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:node-express:express-default-status",
+        "aliases": [
+          "Express default error status",
+          "express default status"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:node-express:express-headers-sent",
@@ -373,7 +513,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:node-express:express-headers-sent",
+        "aliases": [
+          "Express headersSent error",
+          "express headers sent"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "cause": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:node-express:express-production-stack",
@@ -408,7 +562,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:node-express:express-production-stack",
+        "aliases": [
+          "Express production stack traces",
+          "express production stack"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:react-frontend:effect-purpose",
@@ -441,7 +609,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:react-frontend:effect-purpose",
+        "aliases": [
+          "React Effect synchronization",
+          "effect purpose"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:react-frontend:effect-dependencies",
@@ -474,7 +656,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:react-frontend:effect-dependencies",
+        "aliases": [
+          "React Effect dependencies",
+          "effect dependencies"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:react-frontend:strict-effect-probe",
@@ -507,7 +703,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:react-frontend:strict-effect-probe",
+        "aliases": [
+          "React Strict Mode Effect probe",
+          "strict effect probe"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:react-frontend:stable-list-key",
@@ -540,7 +750,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:react-frontend:stable-list-key",
+        "aliases": [
+          "React list key identity",
+          "stable list key"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:react-frontend:list-index-key",
@@ -573,7 +797,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:react-frontend:list-index-key",
+        "aliases": [
+          "React index key reordering",
+          "list index key"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "cause": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:react-frontend:key-not-prop",
@@ -607,7 +845,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:react-frontend:key-not-prop",
+        "aliases": [
+          "React key prop visibility",
+          "key not prop"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:python-fastapi:append-extend",
@@ -643,7 +895,21 @@
       "Python append",
       "extend"
     ],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:python-fastapi:append-extend",
+        "aliases": [
+          "Python append versus extend",
+          "append extend"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "comparison": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:python-fastapi:dict-set",
@@ -679,7 +945,21 @@
       "Python set",
       "dictionary"
     ],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:python-fastapi:dict-set",
+        "aliases": [
+          "Python set versus dictionary",
+          "dict set"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "comparison": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:python-fastapi:mutating-list-return",
@@ -712,7 +992,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:python-fastapi:mutating-list-return",
+        "aliases": [
+          "Python list sort return",
+          "mutating list return"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "cause": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:python-fastapi:async-route",
@@ -745,7 +1039,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:python-fastapi:async-route",
+        "aliases": [
+          "FastAPI asynchronous route",
+          "async route"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "implementation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:python-fastapi:def-threadpool",
@@ -778,7 +1086,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:python-fastapi:def-threadpool",
+        "aliases": [
+          "FastAPI def thread pool",
+          "def threadpool"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:python-fastapi:utility-direct-call",
@@ -811,7 +1133,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:python-fastapi:utility-direct-call",
+        "aliases": [
+          "FastAPI helper function execution",
+          "utility direct call"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:postgresql-sql:read-committed",
@@ -846,7 +1182,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:postgresql-sql:read-committed",
+        "aliases": [
+          "PostgreSQL Read Committed",
+          "read committed"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:postgresql-sql:repeatable-read",
@@ -881,7 +1231,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:postgresql-sql:repeatable-read",
+        "aliases": [
+          "PostgreSQL Repeatable Read",
+          "repeatable read"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:postgresql-sql:serializable-retry",
@@ -916,7 +1280,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:postgresql-sql:serializable-retry",
+        "aliases": [
+          "PostgreSQL SQLSTATE 40001",
+          "serializable retry"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:postgresql-sql:btree-leading",
@@ -951,7 +1329,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:postgresql-sql:btree-leading",
+        "aliases": [
+          "PostgreSQL leading index columns",
+          "btree leading"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:postgresql-sql:gin-columns",
@@ -986,7 +1378,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:postgresql-sql:gin-columns",
+        "aliases": [
+          "PostgreSQL multicolumn GIN",
+          "gin columns"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:postgresql-sql:include-distinction",
@@ -1021,7 +1427,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:postgresql-sql:include-distinction",
+        "aliases": [
+          "PostgreSQL INCLUDE columns",
+          "include distinction"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:mongodb-redis:document-atomicity",
@@ -1054,7 +1474,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:mongodb-redis:document-atomicity",
+        "aliases": [
+          "MongoDB single document atomicity",
+          "document atomicity"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:mongodb-redis:conditional-update",
@@ -1087,7 +1521,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:mongodb-redis:conditional-update",
+        "aliases": [
+          "MongoDB conditional update",
+          "conditional update"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:mongodb-redis:transaction-boundary",
@@ -1120,7 +1568,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:mongodb-redis:transaction-boundary",
+        "aliases": [
+          "MongoDB transaction modeling",
+          "transaction boundary"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:mongodb-redis:key-expiration",
@@ -1153,7 +1615,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:mongodb-redis:key-expiration",
+        "aliases": [
+          "Redis EXPIRE timeout",
+          "key expiration"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:mongodb-redis:expiry-update",
@@ -1186,7 +1662,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:mongodb-redis:expiry-update",
+        "aliases": [
+          "Redis timeout preservation",
+          "expiry update"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:mongodb-redis:expire-conditions",
@@ -1219,7 +1709,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:mongodb-redis:expire-conditions",
+        "aliases": [
+          "Redis conditional EXPIRE",
+          "expire conditions"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "implementation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:http-rest:safe-idempotent",
@@ -1255,7 +1759,21 @@
       "HTTP safety",
       "idempotency"
     ],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:http-rest:safe-idempotent",
+        "aliases": [
+          "HTTP safety versus idempotency",
+          "safe idempotent"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "comparison": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:http-rest:put-post",
@@ -1291,7 +1809,21 @@
       "HTTP PUT",
       "POST"
     ],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:http-rest:put-post",
+        "aliases": [
+          "HTTP PUT versus POST",
+          "put post"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "comparison": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:http-rest:head-response",
@@ -1324,7 +1856,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:http-rest:head-response",
+        "aliases": [
+          "HTTP HEAD response",
+          "head response"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:http-rest:no-cache-no-store",
@@ -1360,7 +1906,21 @@
       "HTTP no-cache",
       "no-store"
     ],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:http-rest:no-cache-no-store",
+        "aliases": [
+          "HTTP no-cache versus no-store",
+          "no cache no store"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "comparison": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:http-rest:private-cache",
@@ -1393,7 +1953,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:http-rest:private-cache",
+        "aliases": [
+          "HTTP private cache control",
+          "private cache"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "implementation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:http-rest:etag-revalidation",
@@ -1426,7 +2000,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:http-rest:etag-revalidation",
+        "aliases": [
+          "HTTP ETag revalidation",
+          "etag revalidation"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:authentication-security:password-hashing",
@@ -1459,7 +2047,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:authentication-security:password-hashing",
+        "aliases": [
+          "password hashing",
+          "password hashing"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:authentication-security:password-salt",
@@ -1492,7 +2094,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:authentication-security:password-salt",
+        "aliases": [
+          "password salt",
+          "password salt"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:authentication-security:salt-pepper",
@@ -1528,7 +2144,21 @@
       "password salt",
       "pepper"
     ],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:authentication-security:salt-pepper",
+        "aliases": [
+          "password salt versus pepper",
+          "salt pepper"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "comparison": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:authentication-security:deny-default",
@@ -1561,7 +2191,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:authentication-security:deny-default",
+        "aliases": [
+          "authorization deny by default",
+          "deny default"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "implementation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:authentication-security:every-request",
@@ -1594,7 +2238,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:authentication-security:every-request",
+        "aliases": [
+          "authorization every request",
+          "every request"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:authentication-security:object-ownership",
@@ -1627,7 +2285,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:authentication-security:object-ownership",
+        "aliases": [
+          "resource ownership authorization",
+          "object ownership"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "cause": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:docker-containers:multi-stage-build",
@@ -1660,7 +2332,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:docker-containers:multi-stage-build",
+        "aliases": [
+          "Docker multi-stage build",
+          "multi stage build"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:docker-containers:copy-from-stage",
@@ -1693,7 +2379,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:docker-containers:copy-from-stage",
+        "aliases": [
+          "Docker COPY --from",
+          "copy from stage"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "implementation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:docker-containers:build-target",
@@ -1726,7 +2426,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:docker-containers:build-target",
+        "aliases": [
+          "Docker build target",
+          "build target"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "implementation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:docker-containers:volume-lifecycle",
@@ -1759,7 +2473,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:docker-containers:volume-lifecycle",
+        "aliases": [
+          "Docker volume lifecycle",
+          "volume lifecycle"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:docker-containers:volume-bind",
@@ -1795,7 +2523,21 @@
       "Docker volume",
       "bind mount"
     ],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:docker-containers:volume-bind",
+        "aliases": [
+          "Docker volume versus bind mount",
+          "volume bind"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "comparison": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:docker-containers:mount-obscures",
@@ -1828,7 +2570,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:docker-containers:mount-obscures",
+        "aliases": [
+          "Docker mount obscured files",
+          "mount obscures"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "cause": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:git-github:restore-index",
@@ -1861,7 +2617,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:git-github:restore-index",
+        "aliases": [
+          "Git restore staged",
+          "restore index"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:git-github:restore-source",
@@ -1894,7 +2664,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:git-github:restore-source",
+        "aliases": [
+          "Git restore source",
+          "restore source"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:git-github:restore-loss",
@@ -1927,7 +2711,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:git-github:restore-loss",
+        "aliases": [
+          "Git restore uncommitted edits",
+          "restore loss"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "cause": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:git-github:revert-commit",
@@ -1960,7 +2758,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:git-github:revert-commit",
+        "aliases": [
+          "Git revert commit",
+          "revert commit"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:git-github:merge-mainline",
@@ -1993,7 +2805,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:git-github:merge-mainline",
+        "aliases": [
+          "Git merge revert mainline",
+          "merge mainline"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:git-github:revert-remerge",
@@ -2026,7 +2852,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:git-github:revert-remerge",
+        "aliases": [
+          "Git merge revert ancestry",
+          "revert remerge"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:linux-terminal:pipe-eof",
@@ -2059,7 +2899,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:linux-terminal:pipe-eof",
+        "aliases": [
+          "Linux pipe EOF",
+          "pipe eof"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:linux-terminal:pipe-closed-reader",
@@ -2092,7 +2946,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:linux-terminal:pipe-closed-reader",
+        "aliases": [
+          "Linux SIGPIPE EPIPE",
+          "pipe closed reader"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "cause": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:linux-terminal:pipe-capacity",
@@ -2125,7 +2993,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:linux-terminal:pipe-capacity",
+        "aliases": [
+          "Linux pipe capacity",
+          "pipe capacity"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:linux-terminal:uncatchable-signals",
@@ -2158,7 +3040,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:linux-terminal:uncatchable-signals",
+        "aliases": [
+          "Linux SIGKILL SIGSTOP",
+          "uncatchable signals"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:linux-terminal:signal-mask",
@@ -2191,7 +3087,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:linux-terminal:signal-mask",
+        "aliases": [
+          "Linux signal mask",
+          "signal mask"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:linux-terminal:pending-signals",
@@ -2224,7 +3134,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:linux-terminal:pending-signals",
+        "aliases": [
+          "Linux pending signals",
+          "pending signals"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:networking-dns:domain-hierarchy",
@@ -2257,7 +3181,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:networking-dns:domain-hierarchy",
+        "aliases": [
+          "DNS domain hierarchy",
+          "domain hierarchy"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:networking-dns:name-resolution",
@@ -2290,7 +3228,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:networking-dns:name-resolution",
+        "aliases": [
+          "DNS name resolution",
+          "name resolution"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:networking-dns:dns-cache-delay",
@@ -2323,7 +3275,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:networking-dns:dns-cache-delay",
+        "aliases": [
+          "DNS cached record delay",
+          "dns cache delay"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "cause": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:networking-dns:tls-goals",
@@ -2356,7 +3322,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:networking-dns:tls-goals",
+        "aliases": [
+          "TLS connection protection",
+          "tls goals"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:networking-dns:certificate-auth",
@@ -2389,7 +3369,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:networking-dns:certificate-auth",
+        "aliases": [
+          "TLS certificate validation",
+          "certificate auth"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:networking-dns:tls-authorization",
@@ -2425,7 +3419,21 @@
       "TLS",
       "application authorization"
     ],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:networking-dns:tls-authorization",
+        "aliases": [
+          "TLS versus application authorization",
+          "tls authorization"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "comparison": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:cloud-deployment:tcp-http-health",
@@ -2462,7 +3470,21 @@
       "Render TCP",
       "HTTP health check"
     ],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:cloud-deployment:tcp-http-health",
+        "aliases": [
+          "Render TCP versus HTTP health check",
+          "tcp http health"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "comparison": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:cloud-deployment:http-health-status",
@@ -2496,7 +3518,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:cloud-deployment:http-health-status",
+        "aliases": [
+          "Render HTTP health status",
+          "http health status"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "implementation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:cloud-deployment:service-probe-types",
@@ -2530,7 +3566,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:cloud-deployment:service-probe-types",
+        "aliases": [
+          "Render service health probe types",
+          "service probe types"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:cloud-deployment:preview-production",
@@ -2566,7 +3616,21 @@
       "Vercel Preview",
       "Production"
     ],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:cloud-deployment:preview-production",
+        "aliases": [
+          "Vercel Preview versus Production",
+          "preview production"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "comparison": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:cloud-deployment:preview-trigger",
@@ -2599,7 +3663,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:cloud-deployment:preview-trigger",
+        "aliases": [
+          "Vercel preview trigger",
+          "preview trigger"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:cloud-deployment:environment-values",
@@ -2632,7 +3710,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:cloud-deployment:environment-values",
+        "aliases": [
+          "Vercel environment scope",
+          "environment values"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "implementation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:architecture-patterns:circuit-states",
@@ -2665,7 +3757,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:architecture-patterns:circuit-states",
+        "aliases": [
+          "circuit breaker states",
+          "circuit states"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:architecture-patterns:retry-breaker",
@@ -2701,7 +3807,21 @@
       "retry",
       "circuit breaker"
     ],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:architecture-patterns:retry-breaker",
+        "aliases": [
+          "retry versus circuit breaker",
+          "retry breaker"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "comparison": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:architecture-patterns:breaker-scope",
@@ -2734,7 +3854,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:architecture-patterns:breaker-scope",
+        "aliases": [
+          "circuit breaker scope",
+          "breaker scope"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "implementation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:architecture-patterns:cache-aside-flow",
@@ -2767,7 +3901,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:architecture-patterns:cache-aside-flow",
+        "aliases": [
+          "cache-aside lookup",
+          "cache aside flow"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:architecture-patterns:cache-invalidation",
@@ -2800,7 +3948,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:architecture-patterns:cache-invalidation",
+        "aliases": [
+          "cache-aside invalidation",
+          "cache invalidation"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "implementation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:architecture-patterns:local-cache-consistency",
@@ -2833,7 +3995,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:architecture-patterns:local-cache-consistency",
+        "aliases": [
+          "local cache consistency",
+          "local cache consistency"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:testing-debugging:await-subtests",
@@ -2869,7 +4045,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:testing-debugging:await-subtests",
+        "aliases": [
+          "Node asynchronous subtests",
+          "await subtests"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "implementation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:testing-debugging:test-cleanup",
@@ -2905,7 +4095,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:testing-debugging:test-cleanup",
+        "aliases": [
+          "Node test cleanup hooks",
+          "test cleanup"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "implementation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:testing-debugging:mock-restoration",
@@ -2941,7 +4145,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:testing-debugging:mock-restoration",
+        "aliases": [
+          "Node scoped mocks",
+          "mock restoration"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:testing-debugging:fixture-injection",
@@ -2974,7 +4192,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:testing-debugging:fixture-injection",
+        "aliases": [
+          "pytest fixture injection",
+          "fixture injection"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:testing-debugging:fixture-scope",
@@ -3007,7 +4239,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:testing-debugging:fixture-scope",
+        "aliases": [
+          "pytest fixture scope",
+          "fixture scope"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "implementation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:testing-debugging:yield-teardown",
@@ -3040,7 +4286,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:testing-debugging:yield-teardown",
+        "aliases": [
+          "pytest yield teardown",
+          "yield teardown"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "implementation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:generative-ai:schema-json",
@@ -3076,7 +4336,21 @@
       "JSON",
       "schema adherence"
     ],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:generative-ai:schema-json",
+        "aliases": [
+          "JSON versus schema adherence",
+          "schema json"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "comparison": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:generative-ai:schema-facts",
@@ -3109,7 +4383,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:generative-ai:schema-facts",
+        "aliases": [
+          "structured output factual validation",
+          "schema facts"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:generative-ai:schema-refusal",
@@ -3142,7 +4430,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:generative-ai:schema-refusal",
+        "aliases": [
+          "structured output refusal",
+          "schema refusal"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "implementation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:generative-ai:input-token-count",
@@ -3175,7 +4477,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:generative-ai:input-token-count",
+        "aliases": [
+          "Gemini input token count",
+          "input token count"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:generative-ai:multimodal-tokens",
@@ -3208,7 +4524,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:generative-ai:multimodal-tokens",
+        "aliases": [
+          "Gemini multimodal token accounting",
+          "multimodal tokens"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:generative-ai:usage-versus-estimate",
@@ -3244,7 +4574,21 @@
       "token estimate",
       "usage"
     ],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:generative-ai:usage-versus-estimate",
+        "aliases": [
+          "token estimate versus usage",
+          "usage versus estimate"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "comparison": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:rag-vectors:cosine-distance",
@@ -3277,7 +4621,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:rag-vectors:cosine-distance",
+        "aliases": [
+          "pgvector cosine distance",
+          "cosine distance"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:rag-vectors:approximate-recall",
@@ -3313,7 +4671,21 @@
       "pgvector exact",
       "approximate search"
     ],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:rag-vectors:approximate-recall",
+        "aliases": [
+          "pgvector exact versus approximate search",
+          "approximate recall"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "comparison": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:rag-vectors:ann-filtering",
@@ -3346,7 +4718,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:rag-vectors:ann-filtering",
+        "aliases": [
+          "pgvector filtered ANN",
+          "ann filtering"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:rag-vectors:bm25-saturation",
@@ -3379,7 +4765,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:rag-vectors:bm25-saturation",
+        "aliases": [
+          "BM25 term saturation",
+          "bm25 saturation"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:rag-vectors:bm25-length",
@@ -3412,7 +4812,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:rag-vectors:bm25-length",
+        "aliases": [
+          "BM25 length normalization",
+          "bm25 length"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:rag-vectors:bm25-defaults",
@@ -3445,7 +4859,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:rag-vectors:bm25-defaults",
+        "aliases": [
+          "BM25 default parameters",
+          "bm25 defaults"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "implementation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:agents-mcp:tool-schema",
@@ -3478,7 +4906,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:agents-mcp:tool-schema",
+        "aliases": [
+          "MCP tool schema",
+          "tool schema"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:agents-mcp:tool-execution-error",
@@ -3511,7 +4953,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:agents-mcp:tool-execution-error",
+        "aliases": [
+          "MCP isError result",
+          "tool execution error"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:agents-mcp:tool-human-control",
@@ -3544,7 +5000,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:agents-mcp:tool-human-control",
+        "aliases": [
+          "MCP tool control",
+          "tool human control"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:agents-mcp:resource-uri",
@@ -3577,7 +5047,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:agents-mcp:resource-uri",
+        "aliases": [
+          "MCP resource URI",
+          "resource uri"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:agents-mcp:resource-tool",
@@ -3613,7 +5097,21 @@
       "MCP resources",
       "tools"
     ],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:agents-mcp:resource-tool",
+        "aliases": [
+          "MCP resources versus tools",
+          "resource tool"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "comparison": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:agents-mcp:resource-subscription",
@@ -3646,7 +5144,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:agents-mcp:resource-subscription",
+        "aliases": [
+          "MCP resource subscriptions",
+          "resource subscription"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "implementation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:langchain-langgraph:agent-harness",
@@ -3679,7 +5191,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:langchain-langgraph:agent-harness",
+        "aliases": [
+          "LangChain agent harness",
+          "agent harness"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:langchain-langgraph:create-agent",
@@ -3713,7 +5239,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:langchain-langgraph:create-agent",
+        "aliases": [
+          "LangChain createAgent",
+          "create agent"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "implementation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:langchain-langgraph:agent-middleware",
@@ -3746,7 +5286,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:langchain-langgraph:agent-middleware",
+        "aliases": [
+          "LangChain agent middleware",
+          "agent middleware"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:langchain-langgraph:checkpoint-store",
@@ -3782,7 +5336,21 @@
       "LangGraph checkpointer",
       "store"
     ],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:langchain-langgraph:checkpoint-store",
+        "aliases": [
+          "LangGraph checkpointer versus store",
+          "checkpoint store"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "comparison": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:langchain-langgraph:thread-identity",
@@ -3815,7 +5383,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:langchain-langgraph:thread-identity",
+        "aliases": [
+          "LangGraph thread identity",
+          "thread identity"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "implementation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:langchain-langgraph:memory-lifetime",
@@ -3848,7 +5430,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:langchain-langgraph:memory-lifetime",
+        "aliases": [
+          "LangGraph memory lifetime",
+          "memory lifetime"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:performance-concurrency:worker-shared-memory",
@@ -3887,7 +5483,21 @@
       "Node worker copy",
       "transfer"
     ],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:performance-concurrency:worker-shared-memory",
+        "aliases": [
+          "Node worker copy versus transfer",
+          "worker shared memory"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "comparison": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:performance-concurrency:transfer-detachment",
@@ -3923,7 +5533,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:performance-concurrency:transfer-detachment",
+        "aliases": [
+          "Node ArrayBuffer transfer detachment",
+          "transfer detachment"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "cause": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:performance-concurrency:worker-pool-overhead",
@@ -3959,7 +5583,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:performance-concurrency:worker-pool-overhead",
+        "aliases": [
+          "Node worker pool reuse",
+          "worker pool overhead"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "implementation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:performance-concurrency:regex-blocking",
@@ -3995,7 +5633,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:performance-concurrency:regex-blocking",
+        "aliases": [
+          "Node regular expression blocking",
+          "regex blocking"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "cause": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:performance-concurrency:task-partition",
@@ -4031,7 +5683,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:performance-concurrency:task-partition",
+        "aliases": [
+          "Node task partitioning",
+          "task partition"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "implementation": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:performance-concurrency:worker-pool-fairness",
@@ -4067,7 +5733,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:performance-concurrency:worker-pool-fairness",
+        "aliases": [
+          "Node worker pool fairness",
+          "worker pool fairness"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:brag-project:snapshot-brand",
@@ -4100,7 +5780,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:brag-project:snapshot-brand",
+        "aliases": [
+          "BRAG snapshot branding",
+          "snapshot brand"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:brag-project:candidate-hashes",
@@ -4133,7 +5827,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:brag-project:candidate-hashes",
+        "aliases": [
+          "BRAG candidate integrity",
+          "candidate hashes"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:brag-project:owned-fast-path",
@@ -4166,7 +5874,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:brag-project:owned-fast-path",
+        "aliases": [
+          "BRAG immutable candidate fast path",
+          "owned fast path"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:brag-project:owned-turn-transaction",
@@ -4199,7 +5921,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:brag-project:owned-turn-transaction",
+        "aliases": [
+          "BRAG owned turn transaction",
+          "owned turn transaction"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:brag-project:history-citation-link",
@@ -4232,7 +5968,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:brag-project:history-citation-link",
+        "aliases": [
+          "BRAG citation history association",
+          "history citation link"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:brag-project:redacted-span",
@@ -4265,7 +6015,21 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:brag-project:redacted-span",
+        "aliases": [
+          "BRAG redacted source spans",
+          "redacted span"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "mechanism": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:legacy:ai-001",
@@ -4298,7 +6062,21 @@
     ],
     "comparisonTargets": [],
     "relatedQuestions": [],
-    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified",
+    "concepts": [
+      {
+        "id": "ai-001",
+        "aliases": [
+          "artificial intelligence",
+          "artificial intelligence"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:legacy:ml-001",
@@ -4331,7 +6109,21 @@
     ],
     "comparisonTargets": [],
     "relatedQuestions": [],
-    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified",
+    "concepts": [
+      {
+        "id": "ml-001",
+        "aliases": [
+          "machine learning",
+          "machine learning"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:legacy:llm-001",
@@ -4364,7 +6156,21 @@
     ],
     "comparisonTargets": [],
     "relatedQuestions": [],
-    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified",
+    "concepts": [
+      {
+        "id": "llm-001",
+        "aliases": [
+          "large language models",
+          "large language models"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:legacy:rag-002",
@@ -4397,7 +6203,21 @@
     ],
     "comparisonTargets": [],
     "relatedQuestions": [],
-    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified",
+    "concepts": [
+      {
+        "id": "rag-002",
+        "aliases": [
+          "RAG",
+          "RAG"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:legacy:retrieval-001",
@@ -4430,7 +6250,21 @@
     ],
     "comparisonTargets": [],
     "relatedQuestions": [],
-    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified",
+    "concepts": [
+      {
+        "id": "retrieval-001",
+        "aliases": [
+          "retrieval",
+          "retrieval"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:legacy:augmentation-001",
@@ -4463,7 +6297,21 @@
     ],
     "comparisonTargets": [],
     "relatedQuestions": [],
-    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified",
+    "concepts": [
+      {
+        "id": "augmentation-001",
+        "aliases": [
+          "augmentation",
+          "augmentation"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:legacy:generation-001",
@@ -4496,7 +6344,21 @@
     ],
     "comparisonTargets": [],
     "relatedQuestions": [],
-    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified",
+    "concepts": [
+      {
+        "id": "generation-001",
+        "aliases": [
+          "generation",
+          "generation"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:legacy:hallucination-001",
@@ -4529,7 +6391,21 @@
     ],
     "comparisonTargets": [],
     "relatedQuestions": [],
-    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified",
+    "concepts": [
+      {
+        "id": "hallucination-001",
+        "aliases": [
+          "hallucination",
+          "hallucination"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:legacy:prompt-eng-001",
@@ -4562,7 +6438,21 @@
     ],
     "comparisonTargets": [],
     "relatedQuestions": [],
-    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified",
+    "concepts": [
+      {
+        "id": "prompt-eng-001",
+        "aliases": [
+          "prompt engineering",
+          "prompt engineering"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:legacy:tokens-001",
@@ -4595,7 +6485,21 @@
     ],
     "comparisonTargets": [],
     "relatedQuestions": [],
-    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified",
+    "concepts": [
+      {
+        "id": "tokens-001",
+        "aliases": [
+          "tokens",
+          "tokens"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:legacy:embeddings-001",
@@ -4628,7 +6532,21 @@
     ],
     "comparisonTargets": [],
     "relatedQuestions": [],
-    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified",
+    "concepts": [
+      {
+        "id": "embeddings-001",
+        "aliases": [
+          "embeddings",
+          "embeddings"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:legacy:semantic-001",
@@ -4661,7 +6579,21 @@
     ],
     "comparisonTargets": [],
     "relatedQuestions": [],
-    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified",
+    "concepts": [
+      {
+        "id": "semantic-001",
+        "aliases": [
+          "semantic search",
+          "semantic search"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:legacy:vector-db-001",
@@ -4694,7 +6626,21 @@
     ],
     "comparisonTargets": [],
     "relatedQuestions": [],
-    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified",
+    "concepts": [
+      {
+        "id": "vector-db-001",
+        "aliases": [
+          "vector database",
+          "vector database"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:legacy:chunking-001",
@@ -4727,7 +6673,21 @@
     ],
     "comparisonTargets": [],
     "relatedQuestions": [],
-    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified",
+    "concepts": [
+      {
+        "id": "chunking-001",
+        "aliases": [
+          "chunking",
+          "chunking"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:legacy:general:node-001",
@@ -4760,7 +6720,21 @@
     ],
     "comparisonTargets": [],
     "relatedQuestions": [],
-    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified",
+    "concepts": [
+      {
+        "id": "general:node-001",
+        "aliases": [
+          "Node.js",
+          "Node.js"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:legacy:express-001",
@@ -4793,7 +6767,21 @@
     ],
     "comparisonTargets": [],
     "relatedQuestions": [],
-    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified",
+    "concepts": [
+      {
+        "id": "express-001",
+        "aliases": [
+          "Express.js",
+          "Express.js"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:legacy:rest-api-001",
@@ -4826,7 +6814,21 @@
     ],
     "comparisonTargets": [],
     "relatedQuestions": [],
-    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified",
+    "concepts": [
+      {
+        "id": "rest-api-001",
+        "aliases": [
+          "REST API",
+          "REST API"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:legacy:middleware-001",
@@ -4859,7 +6861,21 @@
     ],
     "comparisonTargets": [],
     "relatedQuestions": [],
-    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified",
+    "concepts": [
+      {
+        "id": "middleware-001",
+        "aliases": [
+          "middleware",
+          "middleware"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:legacy:env-vars-001",
@@ -4892,7 +6908,21 @@
     ],
     "comparisonTargets": [],
     "relatedQuestions": [],
-    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified",
+    "concepts": [
+      {
+        "id": "env-vars-001",
+        "aliases": [
+          "environment variables",
+          "environment variables"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:legacy:api-keys-001",
@@ -4925,7 +6955,21 @@
     ],
     "comparisonTargets": [],
     "relatedQuestions": [],
-    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified",
+    "concepts": [
+      {
+        "id": "api-keys-001",
+        "aliases": [
+          "API keys",
+          "API keys"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:legacy:http-req-001",
@@ -4958,7 +7002,21 @@
     ],
     "comparisonTargets": [],
     "relatedQuestions": [],
-    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified",
+    "concepts": [
+      {
+        "id": "http-req-001",
+        "aliases": [
+          "HTTP request",
+          "HTTP request"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:legacy:http-res-001",
@@ -4991,7 +7049,21 @@
     ],
     "comparisonTargets": [],
     "relatedQuestions": [],
-    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified",
+    "concepts": [
+      {
+        "id": "http-res-001",
+        "aliases": [
+          "HTTP response",
+          "HTTP response"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:legacy:json-001",
@@ -5024,7 +7096,21 @@
     ],
     "comparisonTargets": [],
     "relatedQuestions": [],
-    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified",
+    "concepts": [
+      {
+        "id": "json-001",
+        "aliases": [
+          "JSON",
+          "JSON"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:legacy:react-001",
@@ -5057,7 +7143,21 @@
     ],
     "comparisonTargets": [],
     "relatedQuestions": [],
-    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified"
+    "reviewStatus": "Inherited Phase 2/3 source governance, not newly source-verified",
+    "concepts": [
+      {
+        "id": "react-001",
+        "aliases": [
+          "React",
+          "React"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:react-frontend:state-snapshot",
@@ -5090,7 +7190,20 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:react-frontend:state-snapshot",
+        "aliases": [
+          "State snapshot"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:react-frontend:state-updater",
@@ -5123,7 +7236,20 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:react-frontend:state-updater",
+        "aliases": [
+          "Queued state updaters"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:react-frontend:ref-storage",
@@ -5156,7 +7282,20 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:react-frontend:ref-storage",
+        "aliases": [
+          "React ref storage"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:react-frontend:memo-calculation",
@@ -5189,7 +7328,20 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:react-frontend:memo-calculation",
+        "aliases": [
+          "React calculation memoization"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:react-frontend:callback-identity",
@@ -5222,7 +7374,20 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:react-frontend:callback-identity",
+        "aliases": [
+          "React callback memoization"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:react-frontend:controlled-input",
@@ -5255,7 +7420,20 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:react-frontend:controlled-input",
+        "aliases": [
+          "React controlled input"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:react-frontend:context-provider",
@@ -5288,7 +7466,20 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:react-frontend:context-provider",
+        "aliases": [
+          "React context provider"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:react-frontend:conditional-zero",
@@ -5321,7 +7512,20 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:react-frontend:conditional-zero",
+        "aliases": [
+          "React conditional rendering and zero"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:react-frontend:lift-state",
@@ -5354,7 +7558,20 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:react-frontend:lift-state",
+        "aliases": [
+          "Lifting React state"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:react-frontend:state-initializer",
@@ -5387,7 +7604,20 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:react-frontend:state-initializer",
+        "aliases": [
+          "React state initializer"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:javascript-typescript:closures",
@@ -5420,7 +7650,20 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:javascript-typescript:closures",
+        "aliases": [
+          "JavaScript closures"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:javascript-typescript:promise-chaining",
@@ -5453,7 +7696,20 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:javascript-typescript:promise-chaining",
+        "aliases": [
+          "Promise chaining"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:javascript-typescript:strict-equality",
@@ -5486,7 +7742,20 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:javascript-typescript:strict-equality",
+        "aliases": [
+          "JavaScript strict equality"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:javascript-typescript:nullish-default",
@@ -5519,7 +7788,20 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:javascript-typescript:nullish-default",
+        "aliases": [
+          "Nullish coalescing"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:javascript-typescript:optional-chain",
@@ -5552,7 +7834,20 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:javascript-typescript:optional-chain",
+        "aliases": [
+          "Optional chaining"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:javascript-typescript:spread-shallow",
@@ -5585,7 +7880,20 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:javascript-typescript:spread-shallow",
+        "aliases": [
+          "Spread shallow copying"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:javascript-typescript:async-return",
@@ -5618,7 +7926,20 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:javascript-typescript:async-return",
+        "aliases": [
+          "Async function results"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:javascript-typescript:promise-all",
@@ -5651,7 +7972,20 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:javascript-typescript:promise-all",
+        "aliases": [
+          "Promise.all behavior"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:javascript-typescript:module-bindings",
@@ -5684,7 +8018,20 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:javascript-typescript:module-bindings",
+        "aliases": [
+          "JavaScript module imports"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:javascript-typescript:let-tdz",
@@ -5717,7 +8064,20 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:javascript-typescript:let-tdz",
+        "aliases": [
+          "JavaScript let temporal dead zone"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:node-express:event-loop-phases",
@@ -6573,7 +8933,20 @@
       }
     ],
     "comparisonTargets": [],
-    "relatedQuestions": []
+    "relatedQuestions": [],
+    "concepts": [
+      {
+        "id": "ki:postgresql-sql:transaction-rollback",
+        "aliases": [
+          "PostgreSQL transaction rollback"
+        ]
+      }
+    ],
+    "facetRefs": {
+      "definition": [
+        0
+      ]
+    }
   },
   {
     "id": "qa:postgresql-sql:btree-range",
@@ -7542,7 +9915,15 @@
       "remediation": [
         3
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "node-003",
+        "aliases": [
+          "EADDRINUSE"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:pg-002",
@@ -7609,7 +9990,15 @@
       "remediation": [
         3
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "pg-002",
+        "aliases": [
+          "SQLSTATE 40P01"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:auth-002",
@@ -7676,7 +10065,15 @@
       "remediation": [
         3
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "auth-002",
+        "aliases": [
+          "expired token"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:rest-001",
@@ -7806,7 +10203,18 @@
       "remediation": [
         9
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "rest-001",
+        "aliases": [
+          "HTTP 413 Payload Too Large / Request Entity Too Large",
+          "413 Payload Too Large",
+          "request entity too large",
+          "PayloadTooLargeError: request entity too large"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:rest-002",
@@ -7935,7 +10343,18 @@
       "remediation": [
         9
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "rest-002",
+        "aliases": [
+          "Non-Idempotent Retry Storms & Duplicate Side Effects",
+          "Duplicate payment charges",
+          "Multiple database records created from single user click",
+          "Unique constraint violation on retried POST"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:auth-005",
@@ -8167,7 +10586,22 @@
       "remediation": [
         20
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "auth-005",
+        "aliases": [
+          "JWT Token Signature Verification Failure / Secret Mismatch",
+          "JsonWebTokenError: invalid signature",
+          "jwt signature is invalid",
+          "401 Unauthorized token verification failed",
+          "jwt verification failure",
+          "invalid signature",
+          "jwt malformed",
+          "jsonwebtokenerror"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:auth-006",
@@ -8294,7 +10728,16 @@
       "remediation": [
         9
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "auth-006",
+        "aliases": [
+          "CORS Preflight (OPTIONS) 401/403 Blocking Authenticated Requests",
+          "No 'Access-Control-Allow-Origin' header is present"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:pg-001",
@@ -8526,7 +10969,21 @@
       "remediation": [
         20
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "pg-001",
+        "aliases": [
+          "PostgreSQL Connection Pool Exhaustion & Client Timeout",
+          "error: timeout exceeded when trying to connect",
+          "pool.connect() timeout after 10000ms",
+          "connection pool exhaustion",
+          "too many connections",
+          "postgres pool timeout",
+          "db pool empty"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:pg-003",
@@ -8658,7 +11115,18 @@
       "remediation": [
         9
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "pg-003",
+        "aliases": [
+          "PostgreSQL DNS Resolution & SSL SNI Failure (ENOTFOUND / Servername)",
+          "getaddrinfo ENOTFOUND *.aws.neon.tech",
+          "SSL error: certificate verify failed / Hostname mismatch",
+          "Connection terminated unexpectedly during SSL handshake"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:redis-001",
@@ -8796,7 +11264,18 @@
       "remediation": [
         10
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "redis-001",
+        "aliases": [
+          "Redis Connection Refused / Command Timeout / ECONNREFUSED",
+          "Error: connect ECONNREFUSED 127.0.0.1:6379",
+          "Command timed out after 5000ms",
+          "Redis connection is not open (enableOfflineQueue is false)"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:redis-002",
@@ -8924,7 +11403,17 @@
       "remediation": [
         9
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "redis-002",
+        "aliases": [
+          "Cache Stampede / Thundering Herd on TTL Expiration",
+          "Spike in API latency for popular endpoint every hour",
+          "Cascading timeouts across backend microservices"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:mongo-001",
@@ -9061,7 +11550,17 @@
       "remediation": [
         10
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "mongo-001",
+        "aliases": [
+          "MongoDB Write Concern Timeout / Buffering Timed Out",
+          "MongoServerError: waiting for replication timed out",
+          "wtimeout exceeded"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:node-001",
@@ -9190,7 +11689,18 @@
       "remediation": [
         9
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "node-001",
+        "aliases": [
+          "Node.js Event Loop Lag & CPU-Bound Blocking Operations",
+          "High API latency under load despite low database latency",
+          "Heartbeat/Health check timeouts during request processing",
+          "WebSocket ping timeouts"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:node-002",
@@ -9326,7 +11836,16 @@
       "remediation": [
         10
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "node-002",
+        "aliases": [
+          "Process Heap Out of Memory (OOM) & Garbage Collection Thrashing",
+          "Container killed with Exit Code 137 (OOMKilled)"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:async-001",
@@ -9519,7 +12038,19 @@
       "remediation": [
         16
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "async-001",
+        "aliases": [
+          "Unhandled Promise Rejections in Background Tasks & Process Crash",
+          "Uncaught exception inside async function",
+          "unhandled promise rejection",
+          "unhandledrejection",
+          "unhandled rejection"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:async-002",
@@ -9648,7 +12179,18 @@
       "remediation": [
         9
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "async-002",
+        "aliases": [
+          "Concurrent Async State Mutation Race Conditions",
+          "Inventory count negative despite check",
+          "Account balance overwritten by concurrent transaction",
+          "Lost updates in read-modify-write workflows"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:net-001",
@@ -9787,7 +12329,18 @@
       "remediation": [
         10
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "net-001",
+        "aliases": [
+          "ECONNRESET / Socket Hang Up on Upstream HTTP Service",
+          "Error: socket hang up",
+          "FetchError: request to ... failed, reason: read ECONNRESET",
+          "502 Bad Gateway / 504 Gateway Timeout"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:docker-001",
@@ -9915,7 +12468,17 @@
       "remediation": [
         9
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "docker-001",
+        "aliases": [
+          "Container Exit Code 137 (OOMKilled) & Memory Limit Exceeded",
+          "Container exited with code 137",
+          "Kubernetes pod terminating with reason OOMKilled"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:docker-002",
@@ -10044,7 +12607,18 @@
       "remediation": [
         9
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "docker-002",
+        "aliases": [
+          "Docker Host Resolution Failure (Connecting to localhost inside Container)",
+          "connect ECONNREFUSED 127.0.0.1:5432 inside Docker container",
+          "getaddrinfo ENOTFOUND host.docker.internal",
+          "Database unreachable from containerized backend"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:ws-001",
@@ -10173,7 +12747,18 @@
       "remediation": [
         9
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "ws-001",
+        "aliases": [
+          "WebSocket Connection Drops & Heartbeat Timeout (Silent Disconnect)",
+          "WebSocket is closed before the connection is established",
+          "WebSocket connection to 'ws://...' failed",
+          "Client stays connected in UI but receives no live events"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:frontend:effect-race",
@@ -10283,7 +12868,17 @@
       "remediation": [
         7
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "frontend:effect-race",
+        "aliases": [
+          "React Effect request race and cleanup",
+          "Stale response overwrites newer selection",
+          "Duplicate subscriptions during development"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:frontend:asset-base",
@@ -10393,7 +12988,17 @@
       "remediation": [
         7
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "frontend:asset-base",
+        "aliases": [
+          "Vite deployed asset path failure",
+          "JavaScript asset returns 404 after deployment",
+          "Blank page with module load failure"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:infra:ci-cache-drift",
@@ -10493,7 +13098,16 @@
       "remediation": [
         6
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "infra:ci-cache-drift",
+        "aliases": [
+          "Dependency cache and lockfile drift in CI",
+          "CI dependency resolution differs from local build"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:retrieval:empty-vector",
@@ -10611,7 +13225,16 @@
       "remediation": [
         8
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "retrieval:empty-vector",
+        "aliases": [
+          "Empty vector retrieval versus unavailable vector store",
+          "Vector candidates are empty while keyword results exist"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:auth-003",
@@ -10759,7 +13382,19 @@
       "remediation": [
         11
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "auth-003",
+        "aliases": [
+          "Missing Authentication Token",
+          "missing authentication token",
+          "no token provided",
+          "authorization header missing",
+          "unauthorized token extraction failed"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:auth-004",
@@ -10898,7 +13533,19 @@
       "remediation": [
         10
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "auth-004",
+        "aliases": [
+          "Authorization Middleware Failure",
+          "authorization middleware failure",
+          "unauthorized access denied",
+          "roles check failed",
+          "forbidden route access"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:db-001",
@@ -11046,7 +13693,19 @@
       "remediation": [
         11
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "db-001",
+        "aliases": [
+          "Econnrefused Database Connection",
+          "econnrefused database connection",
+          "database connection failed",
+          "could not connect to database",
+          "mongo network error"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:db-002",
@@ -11194,7 +13853,19 @@
       "remediation": [
         11
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "db-002",
+        "aliases": [
+          "Database Connection Timeout",
+          "database connection timeout",
+          "connection timeout exceeded",
+          "mongo timeout",
+          "postgres connection timeout"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:db-004",
@@ -11314,7 +13985,18 @@
       "remediation": [
         8
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "db-004",
+        "aliases": [
+          "Client Used Before Initialization",
+          "client used before initialization",
+          "cannot read property query of undefined",
+          "connection not established"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:cors-001",
@@ -11452,7 +14134,18 @@
       "remediation": [
         10
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "cors-001",
+        "aliases": [
+          "Missing Allow-Origin Header",
+          "missing allow-origin header",
+          "blocked by cors policy",
+          "no access-control-allow-origin header"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:cors-002",
@@ -11581,7 +14274,18 @@
       "remediation": [
         9
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "cors-002",
+        "aliases": [
+          "Origin Mismatch Cors",
+          "origin mismatch cors",
+          "cors blocked origin",
+          "invalid cors origin"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:cors-003",
@@ -11719,7 +14423,18 @@
       "remediation": [
         10
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "cors-003",
+        "aliases": [
+          "Failed Options Preflight Cors",
+          "failed options preflight cors",
+          "preflight request failed",
+          "options preflight blocked"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:cors-004",
@@ -11838,7 +14553,17 @@
       "remediation": [
         8
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "cors-004",
+        "aliases": [
+          "Credentials Mismatch Cors",
+          "credentials mismatch cors",
+          "access-control-allow-credentials missing"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:env-001",
@@ -11967,7 +14692,18 @@
       "remediation": [
         9
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "env-001",
+        "aliases": [
+          "Missing Env Variable",
+          "missing env variable",
+          "undefined env variable",
+          "process.env empty"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:env-002",
@@ -12087,7 +14823,18 @@
       "remediation": [
         8
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "env-002",
+        "aliases": [
+          "Incorrect Env Path",
+          "incorrect env path",
+          "dotenv not loading",
+          "env file missing"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:env-003",
@@ -12198,7 +14945,18 @@
       "remediation": [
         7
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "env-003",
+        "aliases": [
+          "Dotenv Loaded Too Late",
+          "dotenv loaded too late",
+          "port undefined",
+          "server start crash"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:env-004",
@@ -12318,7 +15076,18 @@
       "remediation": [
         8
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "env-004",
+        "aliases": [
+          "Variable-Name Mismatch Env",
+          "variable-name mismatch env",
+          "configuration typo",
+          "mismatched env prefix"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:debugging:async-002",
@@ -12438,7 +15207,18 @@
       "remediation": [
         8
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "debugging:async-002",
+        "aliases": [
+          "Missing Await In Async Function",
+          "missing await in async function",
+          "promise pending",
+          "cannot read property then of pending promise"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:async-003",
@@ -12548,7 +15328,17 @@
       "remediation": [
         7
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "async-003",
+        "aliases": [
+          "Rejected Promise Not Propagated",
+          "rejected promise not propagated",
+          "swallowed error"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:async-004",
@@ -12687,7 +15477,18 @@
       "remediation": [
         10
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "async-004",
+        "aliases": [
+          "Async Express Handler Failure",
+          "async Express handler failure",
+          "express app hanging on error",
+          "unhandled route error"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:mid-001",
@@ -12807,7 +15608,18 @@
       "remediation": [
         8
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "mid-001",
+        "aliases": [
+          "Incorrect Middleware Order",
+          "incorrect middleware order",
+          "body parser not working",
+          "req.body is undefined"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:mid-002",
@@ -12927,7 +15739,18 @@
       "remediation": [
         8
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "mid-002",
+        "aliases": [
+          "Invalid Error-Handler Signature",
+          "invalid error-handler signature",
+          "error middleware ignored",
+          "express error handler not called"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:mid-003",
@@ -13028,7 +15851,17 @@
       "remediation": [
         6
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "mid-003",
+        "aliases": [
+          "Auth Middleware On Wrong Route",
+          "auth middleware on wrong route",
+          "unauthorized check blocked public routes"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:diagnostic:mid-004",
@@ -13148,7 +15981,18 @@
       "remediation": [
         8
       ]
-    }
+    },
+    "concepts": [
+      {
+        "id": "mid-004",
+        "aliases": [
+          "Missing Late Body Parser",
+          "missing late body parser",
+          "json body parse error",
+          "payload too large"
+        ]
+      }
+    ]
   },
   {
     "id": "qa:postgresql-sql:pool-lifecycle",

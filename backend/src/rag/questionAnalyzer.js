@@ -9,7 +9,7 @@ export function analyzeQuestion(query,{history=[]}={}){
   const technologies=Object.entries(TECHNOLOGIES).filter(([,aliases])=>aliases.some(a=>tokens.has(a))).map(([name])=>name);
   const currentInformation=/\b(latest|newest|current version|today|this week|release date|pricing|prices|currently supported)\b/i.test(query);
   const repositoryEvidence=/\b(my|our|this|current)\s+(?:\w+\s+)?(repository|repo|codebase|app|project|server|backend|deployment)\b|\b(inspect|investigate|read|search)\b.*\b(repository|src\/|\.js\b|\.py\b|runtime|console logs|network requests)/i.test(query);
-  const historyDependent=/^(?:and\b|what about\b|how about\b|(?:why|how) (?:is|does) (?:that|it)\b|can you (?:expand|elaborate)\b|explain (?:that|it)\b|give me an example[?.]?$)|\b(previous answer|above code|you said|that approach)\b/i.test(query);
+  const historyDependent=/^(?:and\b|what about\b|how about\b|(?:why|how) (?:is|does) (?:that|it)\b|can you (?:expand|elaborate|compare it)\b|explain (?:that|it)\b|give me an example[?.]?$)|\b(previous answer|above code|you said|that approach)\b/i.test(query);
   let intent='unknown';
   if(/^(?:troubleshoot|investigate|diagnose)\b/i.test(query))intent='troubleshooting';
   else if(/\b(versus|vs\.?|comparison|difference|distinguish)\b|^compare\b/i.test(query))intent='comparison';
