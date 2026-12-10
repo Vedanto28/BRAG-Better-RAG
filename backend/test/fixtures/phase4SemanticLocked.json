@@ -1,0 +1,275 @@
+{
+  "protocol": "Authored before executing any semantic configurations. Covered labels require every expected governed parent, every listed source phrase and a valid citation map. Outside-corpus cases contribute to the routine denominator, while current information, repository evidence and clarification routes are scored separately. The author is also the implementer, so this is a locked internal evaluation rather than independent review.",
+  "covered": [
+    [
+      "A Node writable says false after receiving a chunk. Was the chunk necessarily discarded, and what event permits resuming?",
+      "node-express:stream-backpressure",
+      [
+        "pause until drain",
+        "not a promise that the chunk was rejected"
+      ]
+    ],
+    [
+      "If one input rejects in Promise.all, do the other operations automatically stop?",
+      "javascript-typescript:promise-all",
+      [
+        "without waiting for other inputs",
+        "does not automatically cancel"
+      ]
+    ],
+    [
+      "A JavaScript block shadows an outer name using let. What happens if I read that name before initialization?",
+      "javascript-typescript:let-tdz",
+      [
+        "throws a ReferenceError",
+        "shadowed throughout the inner block"
+      ]
+    ],
+    [
+      "Will changing a nested object through a spread copy also change the original object?",
+      "javascript-typescript:spread-shallow",
+      [
+        "Nested objects remain shared references"
+      ]
+    ],
+    [
+      "Can recursion through process.nextTick starve I/O even if callback ordering depends on execution context?",
+      "node-express:nexttick-microtasks",
+      [
+        "starve I/O",
+        "ordering"
+      ]
+    ],
+    [
+      "An Express handler has already sent headers. Can it safely switch to a new response status?",
+      "node-express:response-headers-sent",
+      [
+        "cannot safely replace the response status"
+      ]
+    ],
+    [
+      "Should a FastAPI coroutine call a blocking library directly just because the route uses async def?",
+      "python-fastapi:async-route",
+      [
+        "can block the event loop",
+        "does not make a blocking operation asynchronous"
+      ]
+    ],
+    [
+      "Is a directly called helper automatically sent to the same thread pool as a FastAPI def route?",
+      "python-fastapi:def-threadpool",
+      [
+        "external thread pool",
+        "not every synchronous function"
+      ]
+    ],
+    [
+      "Under Read Committed, can two ordinary SELECT statements inside one transaction see different committed data?",
+      "postgresql-sql:read-committed",
+      [
+        "that statement's start",
+        "different committed data"
+      ]
+    ],
+    [
+      "Which operation establishes the PostgreSQL Repeatable Read transaction snapshot?",
+      "postgresql-sql:repeatable-read",
+      [
+        "first non-transaction-control statement"
+      ]
+    ],
+    [
+      "Will PostgreSQL CHECK alone stop a row containing a null expression result?",
+      "postgresql-sql:check-constraint",
+      [
+        "true or null",
+        "Use NOT NULL separately"
+      ]
+    ],
+    [
+      "How does NULLS NOT DISTINCT affect a unique constraint if two rows contain null?",
+      "postgresql-sql:unique-null",
+      [
+        "treats nulls as distinct",
+        "when nulls should conflict"
+      ]
+    ],
+    [
+      "Can an explicit PostgreSQL transaction continue after rolling back to a savepoint created before the failed statement?",
+      "postgresql-sql:transaction-savepoint-recovery",
+      [
+        "discards later work",
+        "permits the transaction to continue"
+      ]
+    ],
+    [
+      "For a timestamp cursor, why might the keyset query include a unique ID as well?",
+      "postgresql-sql:keyset-pagination",
+      [
+        "stable ascending order on timestamp and unique id"
+      ]
+    ],
+    [
+      "May I use pool.query for one standalone statement if I do not need a reserved transaction client?",
+      "postgresql-sql:pool-lifecycle",
+      [
+        "Use pool.query for a standalone query"
+      ]
+    ],
+    [
+      "What does atomicity cover when one MongoDB write changes several fields in a single document?",
+      "mongodb-redis:document-atomicity",
+      [
+        "including changes to multiple fields",
+        "does not imply"
+      ]
+    ],
+    [
+      "After EXPIRE succeeds on an existing Redis key, what ultimately happens to that key?",
+      "mongodb-redis:key-expiration",
+      [
+        "the key is deleted"
+      ]
+    ],
+    [
+      "Compare HTTP Cache-Control no-cache versus no-store for retaining cached responses.",
+      "http-rest:no-cache-no-store",
+      [
+        "no-cache permits storage",
+        "no-store tells a cache not to store"
+      ]
+    ],
+    [
+      "What does a 304 mean for an HTTP cache that sent If-None-Match with its old ETag?",
+      "http-rest:etag-revalidation",
+      [
+        "cached representation remains usable",
+        "does not supply a new full response body"
+      ]
+    ],
+    [
+      "What should accompany a 401 to identify the authentication scheme a client can use?",
+      "http-rest:401-challenge",
+      [
+        "WWW-Authenticate challenge"
+      ]
+    ],
+    [
+      "Does HttpOnly by itself replace server authorization for a cookie-authenticated endpoint?",
+      "http-rest:cookie-security",
+      [
+        "do not replace server-side authorization"
+      ]
+    ],
+    [
+      "Compare the storage of a password salt versus a pepper.",
+      "authentication-security:salt-pepper",
+      [
+        "stored with the hash",
+        "secret kept separately"
+      ]
+    ],
+    [
+      "In Docker COPY --from, do source paths refer to the host working directory?",
+      "docker-containers:copy-from-stage",
+      [
+        "source stage's filesystem",
+        "not the host working directory"
+      ]
+    ],
+    [
+      "Why can a Docker mount hide files present in the image without deleting them?",
+      "docker-containers:mount-obscures",
+      [
+        "obscure the image's existing files",
+        "not necessarily been deleted"
+      ]
+    ],
+    [
+      "If a producer exits but a second writer descriptor stays open, can a Linux pipe reader still wait?",
+      "linux-terminal:pipe-eof",
+      [
+        "all file descriptors",
+        "keep a reader waiting"
+      ]
+    ],
+    [
+      "Can TLS encryption still be present if accepting any certificate has removed endpoint authentication?",
+      "networking-dns:certificate-auth",
+      [
+        "removes that protection even if traffic remains encrypted"
+      ]
+    ],
+    [
+      "If an output parses successfully against a schema, which evidence checks still matter?",
+      "generative-ai:schema-facts",
+      [
+        "Validate business rules and source support"
+      ]
+    ],
+    [
+      "Give a runnable code example where a Node worker posts its result to its parent.",
+      "node-express:worker-message-example",
+      [
+        "parentPort.postMessage",
+        "task.once"
+      ]
+    ],
+    [
+      "Compare PostgreSQL Read Committed with PostgreSQL Repeatable Read for whether later statements see a new snapshot.",
+      [
+        "postgresql-sql:read-committed",
+        "postgresql-sql:repeatable-read"
+      ],
+      [
+        "different committed data",
+        "Later reads use that snapshot"
+      ]
+    ],
+    [
+      "What does Redis EXPIRE attach to an existing key, and what protections does TLS provide?",
+      [
+        "mongodb-redis:key-expiration",
+        "networking-dns:tls-goals"
+      ],
+      [
+        "timeout in seconds",
+        "encryption"
+      ]
+    ]
+  ],
+  "other": [
+    [
+      "How do different Kafka consumer assignors behave during a cooperative rebalance?",
+      "gap"
+    ],
+    [
+      "Which Kubernetes scheduler plugin filters nodes that lack the requested topology spread?",
+      "gap"
+    ],
+    [
+      "Show a full Go example that drains an HTTP server and coordinates multiple background goroutines.",
+      "gap"
+    ],
+    [
+      "Explain the Raft snapshot install protocol when followers lag behind log compaction.",
+      "gap"
+    ],
+    [
+      "Does our backend hold a database connection while it sends the response?",
+      "repository"
+    ],
+    [
+      "What is the latest version of FastAPI today?",
+      "current"
+    ],
+    [
+      "Can you elaborate on the previous answer?",
+      "clarification"
+    ],
+    [
+      "Inspect my repository and tell me which handler leaks the pooled client.",
+      "repository"
+    ]
+  ]
+}

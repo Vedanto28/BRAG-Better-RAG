@@ -87,3 +87,51 @@ Verdicts: **Engineering completion INCOMPLETE** (optional semantic comparison, c
 ### Final revised benchmark result
 
 The final revision preserves 200 questions while adding **20 diagnostic questions and five definition comparisons** to the original set. It now has 65 development and 135 initially locked cases, all disclosed as regression after evaluation-driven operator handling. On this exact revised workload, main accepted **50/180 (27.8%)** in-scope cases, and the final implementation accepted **75/180 (41.7%)**, or 75/200 overall coverage. All 75 accepted answers had expected parents, retained labelled facts and valid citations. External transport attempts were zero. The final median/p95 was **22.6/49.3 ms** in one pass. The benchmark includes 132 natural, eight practical/code, 20 diagnostic, five definition-comparison, five compound, ten follow-up and 20 boundary questions. It still does not establish independent accuracy or the 60% target. Earlier numbers in this section describe the preliminary fixture and must not be compared to this revision's denominator/workload. Historical recovery remains **52/272**, with all six former losses and the three former gains preserved by focused tests. Canonical backend answers remain **30/30**, reviewed backend variations **81/90**, canonical diagnostic answers **44/44**. The final review packet contains all 75 accepted answers and blank independent-review fields. The local offline suite, six quality tests, release validators, dry embedding plan and frontend build passed; hosted CI is verified separately on the PR commit. No optional encoder was benchmarked, and no semantic-quality claim is made.
+
+## Final bounded semantic experiment
+
+The experiment is complete. **Measured quality fell short.** Keep the existing lexical and concept retrieval with the current sufficiency gate. The optional encoder and revised gate are available in the evaluation harness. The configured backend still uses the existing lexical policy.
+
+### Rejection audit
+
+The [oracle audit](phase-4-semantic-oracle.json) covers all 105 previously rejected in-scope questions. Every labelled answer ID and exact required span was present in the applicable governed reference set. All expected candidates appeared in the lexical top 12 for 102 requests. Only two requests passed the unchanged gate when supplied the expected candidate directly. Both had ambiguity under ordinary retrieval. There were 19 intent failures, 78 sufficiency failures, two ambiguity failures and six composition failures. The primary cause allocation recorded zero retrieval-only or missing-labelled-span failures. Raw queries for compounds and follow-ups are reported separately from resolved clauses. Exact reference availability is a structural check, and answers can still lack broader operational detail.
+
+The trial gate normalizes a closed set of inflected verbs and lets an annotated source span supply a requested facet across compatible explanatory intents. It retains technical tokens, negation, version constraints and the existing evidence and policy gates. The trial recovered six complete regression answers without encoder support. It also introduced a historical ambiguity between two TypeScript candidates in a previously accepted union narrowing question. The existing gate retains all 52 historical answers. The oracle audit identified no missing labelled fact that would justify adding a corpus record before freezing the evaluation. The fresh outside-coverage questions remain examples of missing knowledge. Practical and operational comparison requests still require more precise intent and evidence coverage.
+
+### Offline comparison
+
+All policies were set before the new locked set ran. The 38 new questions include 30 covered cases, four routine requests outside existing coverage and four evidence, current information or clarification cases. Exact overlap with indexed FAQ and the 200 regression questions is checked by the harness. Several topics occur in both sets because they exercise the same governed corpus. Independent review remains pending. The locked fixture identity is recorded in the results.
+
+| Policy | Regression complete, covered | Regression complete, overall routine | Regression Hit@1 / Hit@5 / Hit@12 | Regression MRR | Regression median / p95 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| A. Existing lexical and concepts | 75/180 | 75/188 | 96.3% / 99.4% / 100% | 0.979 | 23.2 / 41.4 ms |
+| B. MiniLM | 75/180 | 75/188 | 89.4% / 99.4% / 99.4% | 0.939 | 34.7 / 63.2 ms |
+| C. Lexical plus MiniLM | 75/180 | 75/188 | 95.0% / 99.4% / 100% | 0.971 | 39.0 / 60.3 ms |
+| D. Hybrid plus trial gate | 81/180 | 81/188 | 95.0% / 99.4% / 100% | 0.971 | 35.4 / 62.2 ms |
+| E. Lexical plus trial gate | 81/180 | 81/188 | 96.3% / 99.4% / 100% | 0.979 | 10.3 / 21.4 ms |
+
+The exact FAQ fast path applies in every configuration. Ranking metrics exclude follow-ups and multi-target queries and use the first 12 candidate ranks. The experiment measures the existing Node path with an injected ranker. B still incurs lexical candidate construction overhead. Latency is from one ordered pass, plus measured local inference for each used distinct embedding, so differences between A and E include warm-up and host variation. The stronger gate adds six answers on regression but does not justify adoption given the historical loss and locked result. No configuration produced an acceptance with a missing labelled span, wrong labelled parent, invalid citation or unexpected local route.
+
+On the locked set, **all five policies returned 0/30 covered and 0/34 overall routine complete local answers**. All ranked the expected answer in the top five on all 28 single-target questions and scored 0.946 MRR, so ranking did not explain the abstentions. Both multi-record cases and both direct comparison requests abstained. Seven of the eight boundary routes matched the expected lane. The existing policy accepted 52/272 historical routine questions, 81/90 authored variations and 44/44 canonical diagnostics. E accepted 53 historical and 82 authored variations while losing one former historical answer. The 60% representative routine gate failed and the 90% authored variation gate passed.
+
+All model runs used the offline guard, local-only model settings and an instrumented fetch boundary with zero attempted fetches. The offline suite also runs configured-agent tests that block provider imports and count external service calls on accepted answers. Full answers, abstention reasons, ranks, expected facts and citations are in the [evaluation](phase-4-semantic-evaluation.json). The [historical results](phase-4-semantic-historical.json) and [human review packet](phase-4-semantic-human-review.json) remain available. Automated span checks have no independent factual verdict. With zero locked acceptances, there are no locked answers to score for correctness.
+
+### Model, preparation and deployment feasibility
+
+The [Apache 2.0 MiniLM ONNX conversion](https://huggingface.co/Xenova/all-MiniLM-L6-v2) runs on the CPU through [Transformers.js local inference](https://huggingface.co/docs/transformers.js/custom_usage). The [upstream model card](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) documents attention-masked mean pooling, normalization and a 256-wordpiece limit. The experiment pins revision, verified model/tokenizer hashes, quantized weights, Transformers.js and dependency lock, CPU thread settings, and a release-specific embedding identity. It creates an isolated in-memory index of 1,216 normalized 384-dimensional vectors representing canonical questions, variations and separately encoded answer text. Vector storage totals 1.87 MB. The experiment imports neither the production database nor the Gemini embedding path.
+
+On Windows with Node 24.4.1 and an i5-1135G7, the files took 23.7 MB and the isolated installed dependencies took about 392 MB on disk. Package and model load took 1.17 s, index preparation 32.2 s, and the first cold semantic answer path through release preparation, index construction and first query encoding was approximately 34.8 s before answer selection. Query encoding median/p95 was 8.3/13.0 ms. The process consumed 132.0 CPU user seconds and 3.5 system seconds across the run. Resident memory rose from 147 MB before loading to 392 MB after index construction and 397 MB after query encoding. A working-set sample during the run was 472 MB. The numbers reflect the isolated local experiment and have limited headroom against a 512 MB service budget before accounting for the rest of the app. BRAG's instance allocation and Linux workload were not measured. Render documents [idle startup and ephemeral filesystem behavior](https://render.com/docs/free) on Free instances, so a future deployment would need to provision immutable assets in its build and verify the memory and startup budget on its actual instance.
+
+Prepare explicitly from the repository root in PowerShell. The installation and model download are separate from the offline inference run.
+
+```powershell
+$lab = Join-Path $env:TEMP 'brag-minilm-experiment'
+New-Item -ItemType Directory -Force $lab | Out-Null
+Copy-Item backend/experiments/encoder-runtime/package*.json -Destination $lab
+npm ci --prefix $lab --no-audit --no-fund
+node backend/experiments/prepareLocalSemantic.mjs $lab
+node --import ./backend/test/offlineGuard.js backend/experiments/analyzeSemanticRejections.mjs
+node --import ./backend/test/offlineGuard.js backend/experiments/evaluateLocalSemantic.mjs $lab docs/rag-2.0
+```
+
+Knowledge and release validation, offline regression including network-blocked configured-agent tests, and the frontend build passed locally. Hosted isolated PostgreSQL, frontend and offline checks validate the draft PR separately. **Engineering complete for the bounded experiment. Answer-quality targets not met. Experimental merge GO for the evaluation-only change. Production activation NO-GO. Independent factual review pending.** The architecture decision is based on equal complete-answer coverage with the existing gate, no added benefit over lexical for the trial gate, and meaningful encoder resource overhead.

@@ -59,8 +59,8 @@ const inflect=t=>/^[a-z]{5,}$/.test(t)&&!/ss$|us$|is$/.test(t)?t.replace(/ies$/,
 // Annotated entries require a concept plus independently source-linked facets;
 // residual qualifiers are checked against governed answer/question vocabulary.
 // Unknown modifiers are never discarded merely because a topic matched.
-export function assessAnswerFacets(analysis,candidate,tokenize){
-  const terms=text=>tokenize(normalizeConceptText(text)).map(inflect);
+export function assessAnswerFacets(analysis,candidate,tokenize,{normalizeQualifier=inflect}={}){
+  const terms=text=>tokenize(normalizeConceptText(text)).map(normalizeQualifier);
   const a=candidate.answer;
   const concepts=matchedConcepts(analysis.normalized,a);
   const available=new Set(terms([...candidate.answerTerms,...candidate.questionTerms,...a.topicAnchors,...concepts.flatMap(c=>c.aliases),...(a.technologies||[]).flatMap(t=>technologyTerms[t]||[])].join(' ')));

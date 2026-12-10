@@ -2,7 +2,7 @@ import {tokenizeTechnical} from './lexicalRetrieval.js';
 import {assessAnswerFacets} from './answerConcepts.js';
 const language=new Set('please could would tell me about define describe give explain explanation work works mean means used use when where which why what is are does do how i we you a an the to in of for with and or on difference between briefly brief concise short detailed step by guide help understanding understand affect affects need needs correct purpose role behavior behaviour'.split(' '));
 const semanticForm=token=>/^[a-z]{5,}$/.test(token)&&!/ss$|us$|is$/.test(token)?token.replace(/ies$/,'y').replace(/s$/,''):token;
-export function decideAnswerSufficiency(analysis,candidates,release){
+export function decideAnswerSufficiency(analysis,candidates,release,{assess=assessAnswerFacets,compatibleIntent=()=>false}={}){
   const decision=(status,reason,accepted=[])=>({status,reason,answerIds:accepted.map(c=>c.answer.id)});
   if(!analysis.valid)return decision('ambiguous_question','invalid_question');
   if(analysis.repositoryEvidence)return decision('external_evidence_required','repository_or_runtime_facts_needed');
@@ -19,7 +19,7 @@ export function decideAnswerSufficiency(analysis,candidates,release){
     const a=candidate.answer,intents=a.supportedIntents||[a.intent];
     const reviewedWhy=candidate.matchType==='reviewed_question'&&analysis.intent==='troubleshooting'&&/^why\b/i.test(analysis.normalized)&&intents.includes('concept');
     const explanatoryDiagnostic=analysis.intent==='concept'&&a.facetRefs?.mechanism?.length&&intents.includes('troubleshooting');
-    if(!intents.includes(analysis.intent)&&!reviewedWhy&&!explanatoryDiagnostic){rejected.add('intent_mismatch');return false;}
+    if(!intents.includes(analysis.intent)&&!reviewedWhy&&!explanatoryDiagnostic&&!compatibleIntent(analysis,a)){rejected.add('intent_mismatch');return false;}
     if(analysis.codeRequired&&!a.codeRefs?.length){rejected.add('unsupported_code');return false;}
     if(analysis.detail==='detailed'&&!a.detailedRefs?.length){rejected.add('unsupported_detail');return false;}
     if(analysis.technologies.some(t=>!(a.technologies||[]).includes(t))){rejected.add('technology_mismatch');return false;}
@@ -30,7 +30,7 @@ export function decideAnswerSufficiency(analysis,candidates,release){
     // coverage independently determine whether an answer is complete.
     const anchorCovered=a.topicAnchors.some(anchor=>tokenizeTechnical(anchor).every(t=>queryTerms.has(semanticForm(t))));
     const rareTopicCovered=candidate.topicSignals.some(t=>queryTerms.has(semanticForm(t)))&&candidate.answerTerms.filter(t=>queryTerms.has(semanticForm(t))).length>=2;
-    const coverage=assessAnswerFacets(analysis,candidate,tokenizeTechnical);
+    const coverage=assess(analysis,candidate,tokenizeTechnical);
     const sourceOverlap=candidate.answerTerms.filter(t=>queryTerms.has(semanticForm(t))).length;
     if(!anchorCovered&&!rareTopicCovered&&!candidate.conceptIds?.length&&!(coverage.covered&&sourceOverlap>=2)){rejected.add('topic_anchor_not_covered');return false;}
     if(!coverage.covered)rejected.add(coverage.unsupportedFacets.length?'required_answer_facet_missing':'answer_qualifier_not_supported');return coverage.covered;
