@@ -1,0 +1,57 @@
+{
+  "releaseIdentity": "85325120ce2ff22c6509380a646de4e957e721b79659b2961e4d6f156c6541cc",
+  "corpusIdentity": "b100a8ce42057f962705119b3c774aecae44b91616fef182c3ab4ffb4f968e4b",
+  "environment": {
+    "node": "v24.4.1",
+    "platform": "win32",
+    "cpu": "11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz",
+    "logicalCpus": 8
+  },
+  "preparation": {
+    "samples": 5,
+    "medianMs": 610.3958999999995,
+    "p95Ms": 745.2573999999986
+  },
+  "indexBuildMs": 62.0788,
+  "coldLoadMs": 688.7681,
+  "warmResponses": {
+    "uncached": {
+      "samples": 120,
+      "medianMs": 0.32369999999900756,
+      "p95Ms": 1.326599999998507
+    },
+    "cached": {
+      "samples": 120,
+      "medianMs": 0.21779999999853317,
+      "p95Ms": 0.5622000000003027
+    }
+  },
+  "memory": {
+    "before": {
+      "rss": 71454720,
+      "heapTotal": 17612800,
+      "heapUsed": 7959216,
+      "external": 3868482,
+      "arrayBuffers": 79325
+    },
+    "afterRelease": {
+      "rss": 115019776,
+      "heapTotal": 54312960,
+      "heapUsed": 14586552,
+      "external": 3903139,
+      "arrayBuffers": 79325
+    },
+    "afterIndex": {
+      "rss": 116449280,
+      "heapTotal": 52215808,
+      "heapUsed": 17488992,
+      "external": 3862179,
+      "arrayBuffers": 79325
+    },
+    "gcAvailable": true,
+    "releaseHeapDelta": 6627336,
+    "indexHeapDelta": 2902440,
+    "limitation": "Process heap deltas are approximate retained allocations, not an exact exclusive object-size measurement."
+  },
+  "limitations": "Local lexical and answer processing only. No provider latency or paid-provider cost measured."
+}

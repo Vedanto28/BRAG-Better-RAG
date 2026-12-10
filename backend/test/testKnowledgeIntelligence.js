@@ -20,9 +20,9 @@ const fixture=(records=[structuredClone(baseRecord)],answers=[structuredClone(ba
 const vector=()=>[1,...Array(767).fill(0)];
 
 test('manifest loads 21 domains, owns immutable source data and preserves the original 88/120 baseline',async()=>{
-  assert.equal(release.report.parentCount,264);assert.equal(release.report.newParents,176);assert.equal(release.report.answers,200);assert.equal(release.report.questionVariations,776);
+  assert.equal(release.report.parentCount,268);assert.equal(release.report.newParents,180);assert.equal(release.report.answers,248);assert.equal(release.report.questionVariations,968);
   assert.equal(new Set(release.records.filter(r=>r.domain).map(r=>r.domain)).size,21);assert.equal(release.vectorGeneration,null);
-  assert.equal((await createSnapshotLoader()()).chunks.length,120);assert.equal(release.snapshot.chunks.length,296);
+  assert.equal((await createSnapshotLoader()()).chunks.length,120);assert.equal(release.snapshot.chunks.length,300);
   assert.throws(()=>{release.records[0].title='mutated';},TypeError);assert.throws(()=>assertKnowledgeRelease({...release}),/Validated/);
 });
 test('every expanded chunk cites its actual governed domain manifest file',async()=>{
@@ -85,6 +85,53 @@ test('intent recognizes definitions, API concepts, comparisons, configuration, i
 test('sufficiency refuses partial multi-question coverage, unknown versions, current information and private-repo diagnosis',()=>{
   for(const [query,status]of [['What is a const binding and how do volcanoes erupt?','synthesis_required'],['How does PostgreSQL 42 isolation work?','current_information_required'],['What is the latest Node.js version?','current_information_required'],['Investigate my repository database timeout','external_evidence_required'],['What about that approach?','ambiguous_question'],['Explain medieval Latin poetry','insufficient_local_knowledge']])assert.equal(engine.answer(query).metadata.localAnswer.decision,status,query);
 });
+test('natural explanatory question forms do not become false ambiguity or troubleshooting',()=>{
+  for(const query of ['When should Node worker threads be used?','How are Node EventEmitter listeners executed?','When is a PostgreSQL B-tree index useful?','Why can a Node timer run later than its delay?'])assert.equal(engine.answer(query).metadata.localAnswer.decision,'local_answer_accepted',query);
+  assert.equal(analyzeQuestion('Why does a pipe write fail?').intent,'troubleshooting');
+  assert.equal(engine.answer('Why is my repository failing?').metadata.localAnswer.decision,'external_evidence_required');
+  assert.notEqual(engine.answer('Can Node worker threads guarantee exactly once payments?').metadata.localAnswer.decision,'local_answer_accepted');
+});
+test('governed diagnostics preserve actual source spans and explicitly avoid observed-root-cause claims',()=>{
+  for(const query of ['Why does EADDRINUSE happen?','Why does SQLSTATE 40P01 occur?','Why does a token expired error happen?']){
+    const result=engine.answer(query);assert.equal(result.metadata.localAnswer.decision,'local_answer_accepted',query);assert.match(result.answer,/no repository defect has been observed/i);assert.ok(result.metadata.contextAssembly.selectedContextUnits.length>=3);assert.equal(result.metadata.localAnswer.zeroExternalCalls,true);
+    for(const unit of result.metadata.contextAssembly.selectedContextUnits){assert.equal(unit.evidenceType,'diagnostic_hypothesis');const chunk=release.snapshot.getChunk(unit.id);assert.equal(unit.text,unit.spans.map(s=>chunk.chunk_text.slice(s.start,s.end)).join('\n'));}
+  }
+});
+test('bounded composition requires all independently supported facets and remaps citations',()=>{
+  const r=engine.answer('What is a const binding and what is RAG?');
+  assert.equal(r.metadata.localAnswer.decision,'local_answer_accepted');assert.equal(r.metadata.localAnswer.facetCount,2);
+  assert.equal(r.metadata.localAnswer.answerIds.length,2);assert.equal(Object.keys(r.metadata.contextAssembly.citationMap).length,2);assert.match(r.answer,/Part 2/);
+  assert.notEqual(engine.answer('What is RAG and how do volcanoes erupt?').metadata.localAnswer.decision,'local_answer_accepted');
+});
+test('all 44 diagnostic parents have reconstructable governed answer references',()=>{
+  const diagnostic=release.records.filter(r=>Array.isArray(r.symptoms));assert.equal(diagnostic.length,44);
+  for(const record of diagnostic){const a=release.answers.find(a=>a.id==='qa:diagnostic:'+record.id);assert.ok(a,record.id);
+    // Query the governed entry directly; intent/technology may still abstain.
+    for(const ref of a.refs){const parent=release.getRecord(ref.parentRecordId);const value=ref.index===undefined?parent[ref.field]:parent[ref.field][ref.index];assert.ok(release.snapshot.index.getChildren(parent.id).some(c=>c.chunk_text.includes(value.slice(ref.start,ref.end))),record.id);}
+  }
+});
+test('all diagnostic QA questions return only curated hypotheses with validated citations',()=>{
+  for(const a of release.answers.filter(a=>a.id.startsWith('qa:diagnostic:'))){
+    const result=engine.answer(a.question);assert.equal(result.metadata.localAnswer.decision,'local_answer_accepted',a.id);
+    assert.equal(result.metadata.contextCitationValidation.valid,true,a.id);
+    assert.match(result.answer,/no repository defect has been observed/i,a.id);
+  }
+});
+test('source-backed concepts require their annotated facets and preserve version boundaries',()=>{
+  assert.equal(engine.answer('What is PostgreSQL connection pooling?').metadata.localAnswer.decision,'local_answer_accepted');
+  assert.equal(engine.answer('What is PostgreSQL connection pooling in PostgreSQL 99?').metadata.localAnswer.decision,'current_information_required');
+  assert.equal(engine.answer('Give a code example for Node worker messages').metadata.localAnswer.decision,'local_answer_accepted');
+  assert.notEqual(engine.answer('Give a code example for PostgreSQL connection pooling').metadata.localAnswer.decision,'local_answer_accepted');
+  const invalid=structuredClone(release.answers.find(a=>a.facetRefs));invalid.facetRefs={example:[999]};
+  assert.throws(()=>validateQuestionAnswers([invalid],release.records),/Invalid facet source references/);
+});
+test('follow-up context is request-local and never supplies private repository facts',()=>{
+  const cache=createLocalAnswerEngine(release,{cacheSize:4});
+  assert.equal(cache.answer('How does that work?').metadata.localAnswer.decision,'ambiguous_question');
+  const r=cache.answer('How does that work?',{history:[{role:'user',content:'What is a JavaScript closure?'}]});
+  assert.equal(r.metadata.localAnswer.decision,'local_answer_accepted');
+  assert.equal(cache.answer('How does that work?',{history:[{role:'user',content:'Inspect my repository'}]}).metadata.localAnswer.decision,'ambiguous_question');
+});
 test('explicit filters do not silently broaden, including cached queries and unknown applicability',()=>{
   const cached=createLocalAnswerEngine(release,{cacheSize:2});cached.answer(baseAnswer.question);
   assert.equal(cached.answer(baseAnswer.question,{filters:{technology:'PostgreSQL'}}).metadata.localAnswer.decision,'insufficient_local_knowledge');
@@ -137,7 +184,7 @@ test('local metadata uses the actual V2 persistence projection and historical hy
 });
 test('embedding dry-run reports added chunks without connecting or invoking a provider',async()=>{
   const old=await createSnapshotLoader()(),plan=planKnowledgeEmbeddings(release,{previousManifest:old.manifest});
-  assert.equal(plan.requestsWithoutRetries,296);assert.equal(plan.changes.added.length,176);assert.equal(plan.changes.unchanged.length,120);assert.equal(plan.providerCalled,false);assert.equal(plan.databaseConnected,false);
+  assert.equal(plan.requestsWithoutRetries,300);assert.equal(plan.changes.added.length,180);assert.equal(plan.changes.unchanged.length,120);assert.equal(plan.providerCalled,false);assert.equal(plan.databaseConnected,false);
 });
 test('resumable embeddings require explicit budgets and associate cache with exact text and full request specification',async()=>{
   const small=fixture(),cache={};let requests=0,checkpoints=0;

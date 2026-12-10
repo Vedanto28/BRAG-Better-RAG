@@ -9,14 +9,48 @@ import {sha256,deepFreeze} from './retrievalSnapshot.js';
 import {checkContextCitations} from './contextCitations.js';
 import {filterExperimentalChunks} from './metadataFilters.js';
 import {answerSourceText} from './answerSource.js';
+import {splitQuestionFacets,ANSWER_POLICY_VERSION} from './answerConcepts.js';
+import {composeLocalAnswers} from './answerComposition.js';
 export function createLocalAnswerEngine(release,{cacheSize=0}={}){
   assertKnowledgeRelease(release);if(!Number.isInteger(cacheSize)||cacheSize<0||cacheSize>512)throw new Error('Invalid local cache bound');
   const index=buildQuestionAnswerIndex(release),cache=new Map(),counters=new Map();
   const recordCounter=(decision,domain='unknown')=>{const key=`${domain}:${decision}`;counters.set(key,(counters.get(key)||0)+1);};
-  return Object.freeze({release,index,
-    answer(query,{history=[],filters={},filterOptions={},signal}={}){
+  const engine=Object.freeze({release,index,
+    answer(query,{history=[],filters={},filterOptions={},signal,_facet=false}={}){
       const start=performance.now();if(signal?.aborted)throw new Error('request_cancelled');
-      const analysis=analyzeQuestion(query,{history}),key=sha256({question:normalizeQuestion(query),intent:analysis.intent,release:release.releaseIdentity,filters,filterOptions,detail:analysis.detail,code:analysis.codeRequired});
+      const analysis=analyzeQuestion(query,{history});
+      if(analysis.historyDependent&&history.length<=20&&/^(?:how does (?:that|it) work\??|what about (?:its|the) limitations\??|give me an example\.?|explain that\??)$/i.test(query.trim())){
+        const previous=[...history].reverse().find(m=>m.role==='user'&&typeof m.content==='string');
+        if(previous){const p=analyzeQuestion(previous.content),matches=index.search(previous.content,{filters,filterOptions}).filter(c=>c.matchType==='reviewed_question');
+          if(p.valid&&!p.repositoryEvidence&&!p.currentInformation&&!p.historyDependent&&matches.length===1){
+            const prior=decideAnswerSufficiency(p,matches,release);
+            if(prior.status==='local_answer_accepted'){
+              const topic=release.getRecord(matches[0].answer.refs[0].parentRecordId).title;
+              const resolved=/limitations/i.test(query)?`What are the limitations of ${topic}?`:/example/i.test(query)?`Give a code example for ${topic}`:`Explain ${topic}`;
+              return engine.answer(resolved,{history:[],filters,filterOptions,signal,_facet:true});
+            }
+          }
+        }
+      }
+      const facets=splitQuestionFacets(query);
+      if(!_facet&&analysis.valid&&!analysis.repositoryEvidence&&!analysis.currentInformation&&!analysis.historyDependent&&facets.length>1&&facets.length<=3){
+        const parts=[];
+        for(let q of facets){
+          // A pronoun inside a compound may refer only to its first, independently
+          // accepted concept. It never inherits facts from a different request.
+          if(parts.length&&/\b(it|its)\b/i.test(q)&&parts[0].metadata.localAnswer.answerIds.length===1){
+            const first=release.answers.find(a=>a.id===parts[0].metadata.localAnswer.answerIds[0]);
+            if(first){const topic=release.getRecord(first.refs[0].parentRecordId).title;q=q.replace(/\bits\b/gi,`${topic}'s`).replace(/\bit\b/gi,topic);}
+          }
+          parts.push(engine.answer(q,{history,filters,filterOptions,signal,_facet:true}));
+        }
+        // Cross-technology questions are fine, but explicit contradictory versions
+        // are not silently combined. Each facet still passes its own applicability gate.
+        const versions=facets.flatMap(q=>analyzeQuestion(q).versions);
+        const compatible=!versions.some((v,i)=>versions.some((w,j)=>i!==j&&v.split(' ')[0]===w.split(' ')[0]&&v!==w));
+        const composed=compatible&&composeLocalAnswers(parts,facets);if(composed)return composed;
+      }
+      const key=sha256({question:normalizeQuestion(query),intent:analysis.intent,release:release.releaseIdentity,policy:ANSWER_POLICY_VERSION,filters,filterOptions,detail:analysis.detail,code:analysis.codeRequired});
       let cached=cache.get(key),candidates,decision;
       if(cached&&!analysis.historyDependent&&!analysis.repositoryEvidence&&!analysis.currentInformation){decision=cached.decision;candidates=cached.candidates;}
       else{candidates=analysis.valid?index.search(query,{filters,filterOptions,refKind:analysis.codeRequired?'codeRefs':analysis.detail==='detailed'?'detailedRefs':'refs'}):[];decision=decideAnswerSufficiency(analysis,candidates,release);}
@@ -27,7 +61,7 @@ export function createLocalAnswerEngine(release,{cacheSize=0}={}){
         for(const ref of refs){const parent=release.getRecord(ref.parentRecordId),text=answerSourceText(parent,ref).slice(ref.start,ref.end),chunk=release.snapshot.index.getChildren(parent.id).find(c=>eligibleIds.has(c.id)&&c.chunk_text.includes(text));
           if(!chunk)throw new Error('Answer span is not reconstructable from the pinned corpus');
           const offset=chunk.chunk_text.indexOf(text),label=`[R${units.length+1}]`,provenance={chunkId:chunk.id,parentRecordId:parent.id,corpusIdentity:release.corpusIdentity,knowledgeReleaseIdentity:release.releaseIdentity,answerId:chosen.id,answerVersion:chosen.answerVersion,sectionType:chunk.metadata.sectionType,sourceFile:chunk.source,sourceReferences:parent.sourceReferences,contentHash:chunk.metadata.contentHash,metadataHash:chunk.metadata.metadataHash,retainedSourceSpans:[{start:offset,end:offset+text.length}],origin:'local_answer'};
-          units.push({id:chunk.id,label,text,source:chunk.source,title:parent.title,evidenceType:chunk.metadata.recordType==='diagnostic'?'diagnostic_hypothesis':'curated_general',provenance,spans:provenance.retainedSourceSpans});citationMap[label]=provenance;
+          units.push({id:chunk.id,label,text,source:chunk.source,title:parent.title,answerField:ref.field,evidenceType:chunk.metadata.recordType==='diagnostic'?'diagnostic_hypothesis':'curated_general',provenance,spans:provenance.retainedSourceSpans});citationMap[label]=provenance;
         }
         if(cacheSize&&!cached){if(cache.size>=cacheSize)cache.delete(cache.keys().next().value);cache.set(key,deepFreeze({decision:structuredClone(decision),candidates}));}
       }
@@ -44,6 +78,7 @@ export function createLocalAnswerEngine(release,{cacheSize=0}={}){
     },
     diagnostics:()=>({releaseIdentity:release.releaseIdentity,cacheEntries:cache.size,aggregateCounters:Object.fromEntries(counters)})
   });
+  return engine;
 }
 const load=createKnowledgeReleaseLoader();let prepared;
 export function getConfiguredLocalEngine(){

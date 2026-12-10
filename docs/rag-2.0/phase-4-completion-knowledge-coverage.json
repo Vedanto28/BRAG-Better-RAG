@@ -1,0 +1,31 @@
+{
+  "baseline": {
+    "parents": 264,
+    "chunks": 296,
+    "qa": 203,
+    "phrasings": 788
+  },
+  "current": {
+    "parents": 268,
+    "chunks": 300,
+    "qa": 248,
+    "phrasings": 968,
+    "diagnosticParents": 44,
+    "diagnosticQA": 44
+  },
+  "sourceReview": {
+    "agentReviewedSources": 96,
+    "quarantined": 4,
+    "independentHuman": false
+  },
+  "identities": {
+    "release": "85325120ce2ff22c6509380a646de4e957e721b79659b2961e4d6f156c6541cc",
+    "corpus": "b100a8ce42057f962705119b3c774aecae44b91616fef182c3ab4ffb4f968e4b"
+  },
+  "addedParents": [
+    "ki:postgresql-sql:pool-lifecycle",
+    "ki:postgresql-sql:transaction-savepoint-recovery",
+    "ki:node-express:worker-message-example",
+    "ki:node-express:router-mount-example"
+  ]
+}
